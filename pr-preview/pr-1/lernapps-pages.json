@@ -61,6 +61,39 @@
       "competencies": [
         "innerer-monolog"
       ]
+    },
+    {
+      "path": "schildern/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/spannend-erzaehlen"
+    },
+    {
+      "path": "schildern/sinne/",
+      "title": "Mit allen Sinnen",
+      "competencies": [
+        "schildern"
+      ]
+    },
+    {
+      "path": "schildern/bericht-oder-schilderung/",
+      "title": "Bericht oder Schilderung",
+      "competencies": [
+        "schildern"
+      ]
+    },
+    {
+      "path": "schildern/treffend/",
+      "title": "Treffend und bildhaft",
+      "competencies": [
+        "schildern"
+      ]
+    },
+    {
+      "path": "schildern/schreiben/",
+      "title": "Schildern schreiben",
+      "competencies": [
+        "schildern"
+      ]
     }
   ]
 }
