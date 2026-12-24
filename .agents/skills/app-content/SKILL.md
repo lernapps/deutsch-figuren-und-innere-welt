@@ -64,6 +64,8 @@ Eigene Texte (CC BY 4.0). Grimm, „Der alte Großvater und der Enkel“ (KHM 78
 
 1. Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `src/app.yaml` eintragen. 2. Texte nach `src/texts/`, Aufgaben nach `src/data/`. 3. Komponenten nur in `src/components/`, Texte über Props. 4. `npx vp check --fix`, `npx vp test run`, `npx --no -- lernapps check`, Seite bei 360 px und 1280 px ansehen.
 
+5. 1 bis 3 ihrer Übungen in `selfAssessment` im `chapter.yaml` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
+
 ## Rules learned from mistakes
 
 - Jede vertretbare Zeile muss gelten (abgelehnte Belege fand die Prüfung: Z. 18 „atmete tief ein“).

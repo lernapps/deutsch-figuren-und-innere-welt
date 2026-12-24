@@ -212,8 +212,8 @@ blocks:
         props:
           modus: eigenschaft
           figuren: { data: figurenkarte-charakterisierung }
-          texte: &karte
-            aufgabe: "Die Figurenkarte für {name}"
+          texte:
+            aufgabe: "Welche Eigenschaft von {name} zeigt diese Handlung?"
             haupt: Hauptfigur
             neben: Nebenfigur
             felder:
@@ -239,7 +239,23 @@ blocks:
           modus: felder
           figuren: { data: figurenkarte-charakterisierung }
           anzahl: 6
-          texte: *karte
+          texte:
+            aufgabe: "Die Figurenkarte für {name}"
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            felder:
+              - { id: aussehen, name: Aussehen, frage: Wie sieht sie aus?, zeichen: "◼" }
+              - { id: eigenschaften, name: Eigenschaften, frage: Wie ist sie?, zeichen: "●" }
+              - { id: wuensche, name: Wünsche, frage: Was will sie?, zeichen: "★" }
+              - { id: beziehungen, name: Beziehungen, frage: Zu wem steht sie wie?, zeichen: "⇄" }
+            ablegen: hier ablegen
+            vorrat: Textstellen
+            feld: "Feld {feld}, {n} Kärtchen"
+            gelegt: "„{karte}“ liegt jetzt im Feld {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Textstellen."
+            falschFeld: "„{stelle}“ passt nicht ins Feld {gewaehlt}. {grund}"
+            falschEigenschaft: "„{wort}“ passt nicht zu dem, was sie tut: {handlung} {grund}"
+            unbeantwortet: Wähle zuerst aus.
         examples:
           accepted:
             [

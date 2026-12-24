@@ -115,7 +115,7 @@ blocks:
         given:
           e: { pick: 1, from: { data: monolog-merkmale } }
         task:
-          text: "{{e.lage}}\n\nSo steht es im Entwurf: „{{e.text}}“\n\nWelche Regel verletzt der Entwurf?"
+          text: "{{e.lage}}\n\nSo steht es im Entwurf:\n\n{{e.text}}\n\nWelche Regel verletzt der Entwurf?"
         answer:
           value: e.merkmal
           compare: { choice: [Ich-Form, Präsens, kein Redebegleitsatz, sprunghafte Gedanken] }

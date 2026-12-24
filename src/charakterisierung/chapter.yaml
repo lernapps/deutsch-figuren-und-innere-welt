@@ -2,3 +2,11 @@ title: Figuren charakterisieren
 summary: Du zeigst mit Belegen, wie eine Figur ist, und schreibst daraus eine Charakterisierung.
 pages: [direkt-indirekt, treppe, aufbau, schreiben]
 scope: Eine Charakterisierung beschreibt eine Figur mit Eigenschaften, die der Text sagt oder zeigt, und belegt jede Eigenschaft mit einer Stelle und der Zeile.
+selfAssessment:
+  pages:
+    - exercises:
+        - /charakterisierung/direkt-indirekt/#direkt-sortieren
+        - /charakterisierung/treppe/#treppe-bauen
+    - exercises:
+        - /charakterisierung/treppe/#karte-eigenschaft
+        - /charakterisierung/aufbau/#fahrplan
