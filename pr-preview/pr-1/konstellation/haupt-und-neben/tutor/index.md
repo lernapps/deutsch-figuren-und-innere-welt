@@ -170,9 +170,9 @@ Interaktiv: Am Samstag stand Rosa früh vor der Werkstatt von Herrn Brandt. Nur 
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „Ihre Knie waren weich.“ (Z. 26) – Du erfährst, wie es ihr im entscheidenden Augenblick geht.
-  - ✗ „Aylin wurde rot, als Jonas zu ihr herübersah.“ (Z. 18) – Hier geht es um Aylin und Jonas, nicht um Rosa.
+  - ✗ „‚Wenn du größer bist‘, sagte Rosa“ (Z. 23) – Rosa steht da, aber die Stelle sagt nichts über ihr Ziel oder Gefühl beim Rennen.
   - ✓ „Am Samstag stand Rosa früh vor der Werkstatt“ (Z. 1) – Mit ihrem Vorhaben beginnt die Geschichte.
-  - ✗ „Seit dem Streit um den Zaun gönnten sich die beiden“ (Z. 8) – Der Streit betrifft zwei Nachbarn und nicht Rosas Ziel.
+  - ✗ „Dann gingen die Geschwister zusammen nach Hause“ (Z. 24) – Hier geht es um die Geschwister, nicht um Rosas Ziel oder Gefühl.
 - Lösung: „Ihre Knie waren weich.“ (Z. 26); „Am Samstag stand Rosa früh vor der Werkstatt“ (Z. 1)
 - Erklärung: Stellen über Rosas Ziel und ihre Gefühle zeigen, dass sie im Mittelpunkt steht.
 - Link: [../?via=tutor#warum-rosa](../?via=tutor#warum-rosa)

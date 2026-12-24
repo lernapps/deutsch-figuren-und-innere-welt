@@ -74,13 +74,13 @@ Interaktiv: Im Gang hinter der Bühne war es eng und warm. Tim saß auf einer Ki
 
 ### Aufgabe eigener-beleg
 
-- Aufgabe: Schreib eine Aussage darüber, wie es Tim oder Nele geht, und belege sie mit einem Zitat und der Zeile. Ein Satz oder zwei.
+- Aufgabe: Wie geht es Tim am Ende? Schreib eine Aussage darüber und belege sie mit einem Zitat aus den Zeilen 15 bis 19. Ein Satz oder zwei.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Die Aussage sagt etwas über Tim oder Nele, das die Stelle zeigt. Quelle: [/belege/zeile-waehlen/#einstieg](../../../belege/zeile-waehlen/#einstieg)
   - P2 (Inhalt) Das Zitat steht genau so im Text und in Anführungszeichen. Quelle: [/belege/selbst-belegen/#einstieg](../../../belege/selbst-belegen/#einstieg)
   - P3 (Inhalt) Die Zeilenangabe stimmt und steht in Klammern hinter dem Zitat. Quelle: [/belege/zeile-waehlen/#beispiel](../../../belege/zeile-waehlen/#beispiel)
   - P4 (Form) Ein ganzer Satz mit Begründung (denn …, weil …, das sieht man daran, dass …).
-- Musterantwort: Zum Beispiel: Tim ist sehr aufgeregt, denn er „knetete seine Mütze“ (Z. 2). Oder: Nele will Tim helfen, weil sie ihm „die Hand auf die Schulter“ legt (Z. 10).
+- Musterantwort: Zum Beispiel: Tim nimmt sich zusammen, denn er „atmete dreimal tief ein“ (Z. 18). Oder: Tim traut sich nun, denn „Dann trat er als Erster auf die Bühne“ (Z. 19).
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigener-beleg](../?via=tutor#eigener-beleg)

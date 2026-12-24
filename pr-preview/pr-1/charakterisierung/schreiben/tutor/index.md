@@ -76,6 +76,13 @@ charakterisiert. Die Sätze sind nummeriert.
 
 - Aufgabe `schluss-verbessern` (unten)
 
+Deine Figurenkarte zu Mira, als Plan:
+- Feld | Stellen
+- Aussehen | grüner Pullover, lange Ärmel (Z. 2–3)
+- Eigenschaften | still (Z. 1); Haken auf dem Zettel (Z. 7–8); Steine (Z. 17); fragt trotz Rotwerden (Z. 21–22)
+- Wünsche | Alles soll noch grün sein (Z. 9)
+- Beziehungen | Frau Aydin (Z. 4–5), Bruder Jaro (Z. 12), Herr Wenzel (Z. 22–24)
+
 - Aufgabe `mira-charakterisieren` (unten)
 
 ### Aufgabe fehler-zuordnen
@@ -132,8 +139,9 @@ charakterisiert. Die Sätze sind nummeriert.
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Die Einleitung nennt Titel, Autorin oder Autor und die Figur. Quelle: [/charakterisierung/aufbau/#bauplan](../../../charakterisierung/aufbau/#bauplan)
   - P2 (Inhalt) Jede Eigenschaft hat einen Beleg mit Zeile. Quelle: [/charakterisierung/treppe/#prinzip](../../../charakterisierung/treppe/#prinzip)
-  - P3 (Form) Der Text steht im Präsens.
-  - P4 (Inhalt) Der Schluss trennt deine eigene Einschätzung vom Text. Quelle: [/charakterisierung/aufbau/#bauplan](../../../charakterisierung/aufbau/#bauplan)
-- Musterantwort: In der Erzählung „Die Bohnenstangen“, die für diese App geschrieben wurde, lernt man das Mädchen Mira kennen. Mira trägt fast immer einen grünen Pullover, dessen Ärmel über ihre Hände hängen (vgl. Z. 2–3). Sie ist still, denn sie ist ein Mädchen, „das lieber zuhörte als redete“ (Z. 1). Außerdem ist sie gewissenhaft: „Kein einziges Mal fehlte ein Haken“ (Z. 8). Sie ist hartnäckig, denn als die Stange zum dritten Mal kippt, holt sie Steine (vgl. Z. 17). Trotz ihrer Scheu ist sie mutig: Sie holt tief Luft und fragt Herrn Wenzel um Hilfe (vgl. Z. 22). Mira hat ein gutes Verhältnis zu ihrer Nachbarin Frau Aydin, für die sie die Beete gießt (vgl. Z. 4–5). Über Herrn Wenzel heißt es, er sei ein Brummbär (vgl. Z. 19). Ich finde Mira besonders rücksichtsvoll, weil sie Frau Aydin die umgefallenen Stangen verschweigt, damit sie sich keine Sorgen macht (vgl. Z. 28–29).
+  - P3 (Inhalt) Auch das Äußere und die Beziehungen kommen vor. Quelle: [/charakterisierung/aufbau/#bauplan](../../../charakterisierung/aufbau/#bauplan)
+  - P4 (Form) Der Text steht im Präsens.
+  - P5 (Inhalt) Der Schluss trennt deine eigene Einschätzung vom Text. Quelle: [/charakterisierung/aufbau/#bauplan](../../../charakterisierung/aufbau/#bauplan)
+- Musterantwort: In der Erzählung „Die Bohnenstangen“, die für diese App geschrieben wurde, lernt man das Mädchen Mira kennen. Mira trägt fast immer einen grünen Pullover, dessen Ärmel über ihre Hände hängen (vgl. Z. 2–3). Sie ist still, denn sie ist ein Mädchen, „das lieber zuhörte als redete“ (Z. 1). Außerdem ist sie gewissenhaft: „Kein einziges Mal fehlte ein Haken“ (Z. 8). Sie ist hartnäckig, denn als die Stange zum dritten Mal kippt, holt sie Steine (vgl. Z. 17). Trotz ihrer Scheu ist sie mutig: Sie holt tief Luft und fragt Herrn Wenzel um Hilfe (vgl. Z. 22). Mira hat ein gutes Verhältnis zu ihrer Nachbarin Frau Aydin, für die sie die Beete gießt (vgl. Z. 4–5). Ihr Bruder Jaro nimmt die Sache leichter als sie (vgl. Z. 12). Den Nachbarn Herrn Wenzel traut sie sich um Hilfe zu bitten, und er hilft ihr (vgl. Z. 22–24). Ich finde Mira besonders rücksichtsvoll, weil sie Frau Aydin die umgefallenen Stangen verschweigt, damit sie sich keine Sorgen macht (vgl. Z. 28–29).
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#mira-charakterisieren](../?via=tutor#mira-charakterisieren)
