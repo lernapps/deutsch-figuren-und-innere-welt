@@ -5,59 +5,50 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
-
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Kein Lehrplan: die Lernlandkarte Deutsch gibt die Reihenfolge (deutsch.json). Vorlage: Issue lernapps/apps#1496 (Spiegel in `lernapps/app-templates`, Branch `konzepte/deutsch`, `docs/konzepte/epic/issues/1496.md`) und die gemeinsamen Regeln dort (`regeln.md`). Keine Klassenstufe in Texten der App.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+| Kapitel (Ordner) | Baustein | Ich kann … |
+|---|---|---|
+| `belege` | textbelege-angeben | eine Aussage über einen Text mit einer Textstelle und Zeilenangabe belegen. |
+| `konstellation` | figurenkonstellation | die Beziehungen zwischen den Figuren in einem Schaubild darstellen und erklären. |
+| `charakterisierung` | figur-charakterisieren | eine literarische Figur mit Belegen charakterisieren. |
+| `monolog` | innerer-monolog | zu einer Figur einen inneren Monolog schreiben. |
+| `schildern` | schildern | eine Situation oder Stimmung mit Sinneseindrücken anschaulich schildern. |
+
+Gebaut: `belege/zeile-waehlen` (Musterseite), Übungen `zeile-woertlich`, `zeile-indirekt`, `zeile-gemischt`, `aussage-waehlen`, `beleg-begriff`.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Seite: `einstieg` (Ich-Satz, Modell als Treppe), `beispiel` (richtig und falsch belegt, typischer Fehler), `uebung` (von wörtlich über indirekt zu „kein Beleg“, dann umgekehrt, dann eine Frage). Das Kapitel endet mit einer offenen Aufgabe (`open-task`) mit Checkliste und Musterlösung. Jedes Kapitel beginnt mit einer Wiederholung (`recap`), wo eine Voraussetzung von außen kommt. Beispiele nutzen Aussagen, die in keiner Übung vorkommen.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+„du“. Beobachtung, Beleg, Zeile („Z. 3“), Absatz, Figur, innere Welt. Zitate in „…“, Zeilenangabe in Klammern dahinter. Absurde Sätze nur in generierten Übungen, selten.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Belegsuche (`src/components/Belegsuche.*`, eigene Komponente): Modi `zeile` (Zeile oder „Kein Beleg“; alle vertretbaren Zeilen gelten), `aussage` (eine richtige von vier, Ablenker aus demselben Text), `pruefen` (passt / Zeile falsch / zeigt etwas anderes). Daten `src/data/belege-*.yaml`, Text `src/texts/*.md`. Beispiel: `belege/zeile-waehlen`, `zeile-indirekt`.
+- Runtime-Fragen für die Pflichtübung jeder Seite.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Treppe als Tabelle (unten Beobachtung). Keine Bilder bisher.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Eigene Texte (CC BY 4.0). Amtliches Regelwerk 2024, § 79 (Zitate). „(Z. 3)“ ist Schulkonvention.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `src/app.yaml` eintragen. 2. Texte nach `src/texts/`, Aufgaben nach `src/data/`. 3. Komponenten nur in `src/components/`, Texte über Props. 4. `npx vp check --fix`, `npx vp test run`, `npx --no -- lernapps check`, Seite bei 360 px und 1280 px ansehen.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Jede vertretbare Zeile muss gelten (abgelehnte Belege fand die Prüfung: Z. 18 „atmete tief ein“).
+- Beispiele verraten keine Übung.
+- Ablenker stehen im selben Text und sind nicht abwegig.
+- Auf breiten Bildschirmen zeigt die Laufzeit je Abschnitt: eine Komponente darf beim Mounten nicht scrollen wollen.
