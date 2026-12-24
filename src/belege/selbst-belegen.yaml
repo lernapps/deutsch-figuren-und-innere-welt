@@ -1,0 +1,69 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Selbst belegen
+description: Eine eigene Aussage über eine Figur aufschreiben und mit Zitat und Zeilenangabe belegen.
+competencies: [textbelege-angeben]
+scope: |
+  Die eigene Aussage, dazu ein wörtliches Zitat in Anführungszeichen und die Zeile in Klammern.
+blocks:
+  - type: section
+    id: einstieg
+    title: So schreibst du einen Beleg
+    blocks:
+      - type: text
+        text: |
+          Ich kann eine eigene Aussage mit Zitat und Zeilenangabe aufschreiben.
+
+          Ein Beleg im Satz hat drei Teile: deine **Aussage**, das **Zitat** in Anführungszeichen und die **Zeile** in Klammern. Zum Beispiel: Nele bereitet den Auftritt mit vor, denn sie „ordnete … die Kostüme“ (Z. 3).
+
+          Das Zitat schreibst du genau so ab, wie es im Text steht. Lässt du Wörter weg, setzt du drei Punkte …
+      - type: single-choice
+        id: schreibweise
+        text: Welcher Satz belegt richtig?
+        options:
+          - text: Nele ist nicht allein, denn Tim sitzt auf einer Kiste (Z. 2).
+            correct: false
+            info: Hier fehlt das Zitat. Ohne Anführungszeichen sieht man nicht, was aus dem Text stammt.
+          - text: Tim wartet, denn er „saß auf einer Kiste“ (Z. 2).
+            correct: true
+            info: Aussage, wörtliches Zitat in Anführungszeichen und Zeile in Klammern.
+          - text: Tim wartet, denn er „sitzt auf einem Karton“ (Z. 2).
+            correct: false
+            info: Im Text steht etwas anderes. Ein Zitat ändert keine Wörter.
+          - text: Tim wartet, denn er „saß auf einer Kiste“.
+            correct: false
+            info: Die Zeilenangabe fehlt. So findet niemand die Stelle.
+        explanation: Zitat in Anführungszeichen, unverändert, dahinter die Zeile. Der Satzpunkt steht nach der Klammer.
+  - type: section
+    id: text
+    title: Der Text
+    blocks:
+      - type: vue-component
+        id: lesetext
+        component: TextReader
+        props:
+          id: auftritt-lesen
+          name: Vor dem Auftritt
+          text: { file: vor-dem-auftritt }
+          categories:
+            - { id: verhalten, name: Verhalten }
+            - { id: gefuehl, name: Gefühl }
+          credit: { file: vor-dem-auftritt, as: credit }
+        nojs: { file: vor-dem-auftritt }
+  - type: section
+    id: schreiben
+    title: Dein Beleg
+    blocks:
+      - type: open-task
+        id: eigener-beleg
+        task: Schreib eine Aussage darüber, wie es Tim oder Nele geht, und belege sie mit einem Zitat und der Zeile. Ein Satz oder zwei.
+        points:
+          - text: Die Aussage sagt etwas über Tim oder Nele, das man an der Stelle sehen kann.
+            source: /belege/zeile-waehlen/#einstieg
+          - text: Das Zitat steht genau so im Text und in Anführungszeichen.
+            source: /belege/selbst-belegen/#einstieg
+          - text: Die Zeilenangabe stimmt und steht in Klammern hinter dem Zitat.
+            source: /belege/zeile-waehlen/#beispiel
+          - text: Ein ganzer Satz mit Begründung (denn …, weil …, das sieht man daran, dass …).
+            kind: form
+        solution: |
+          Zum Beispiel: Tim ist sehr aufgeregt, denn er „knetete seine Mütze“ (Z. 2). Oder: Nele will Tim helfen, weil sie ihm „die Hand auf die Schulter“ legt (Z. 10).

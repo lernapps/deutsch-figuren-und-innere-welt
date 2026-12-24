@@ -3,8 +3,8 @@
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
 phase: code
-prePushFailures: 0
-failedChecks: {}
+prePushFailures: 2
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: deutsch-figuren-und-innere-welt, first version
@@ -189,9 +189,10 @@ page, which a link. -->
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-- [ ] Kapitel 1 Textbelege: recap, belege-pruefen, selbst-belegen
+      Creator: Orchestrator: Ja, die anderen Seiten folgen diesem Muster. In der zweiten Runde soll kein Wort der Aussage in der Zeile vorkommen; das DOM-Ereignis im Content-Guide nennen.
+- [x] Kapitel 1 Textbelege: recap, belege-pruefen, selbst-belegen
 - [ ] Kapitel 2 Figurenkonstellation: Komponente Figurenkonstellation und 4 Seiten
 - [ ] Kapitel 3 Charakterisierung: Deutungstreppe (K-09), Sortieren, Schreibfahrplan und 4 Seiten
 - [ ] Kapitel 4 Innerer Monolog: Figurenkarte mit Rückseite, Markieren und 5 Seiten

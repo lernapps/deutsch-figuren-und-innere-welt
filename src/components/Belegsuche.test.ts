@@ -53,6 +53,7 @@ test.each([
   ["zeile", "indirekt"],
   ["zeile", "woertlich,indirekt,keiner"],
   ["aussage", undefined],
+  ["pruefen", undefined],
 ] as const)("%s %s: Lösung richtig, falsche Antwort falsch mit Grund", (modus, auswahl) => {
   const p = props(modus, auswahl);
   for (let seed = 1; seed <= 60; seed++) {
@@ -89,5 +90,34 @@ test("alle vertretbaren Zeilen gelten, „kein Beleg“ erklärt sich in der Lö
     const t = generate(seed, p);
     if (t.richtig === 0) expect(describe(t, p).solution.length).toBeGreaterThan(30);
     if (t.aufgabe === "angespannt") expect(check(t, 18)).toBe(true);
+  }
+});
+
+test("pruefen: das Zitat steht in seiner Zeile, und das Urteil passt zur Angabe", () => {
+  const z = zeilen(text);
+  for (const a of vorrat(props("pruefen"))) {
+    expect(z[(a.zeile ?? 0) - 1]?.text, a.id).toContain(a.zitat);
+    if (a.urteil === "zeile") {
+      expect(a.angabe, a.id).not.toBe(a.zeile);
+      expect(z[(a.angabe ?? 0) - 1]?.text, a.id).not.toContain(a.zitat);
+    } else expect(a.angabe, a.id).toBe(a.zeile);
+  }
+});
+
+test("indirekt: die Aussage teilt kein Wort mit ihrer Zeile", () => {
+  const z = zeilen(text);
+  const fuell = new Set(
+    "tim nele der die das den dem ein eine einen er sie es ist hat und zu auf an in im am mit dass nicht sich seine seinen noch schon für von".split(
+      " ",
+    ),
+  );
+  const woerter = (s: string) =>
+    (s.toLowerCase().match(/\p{L}+/gu) ?? []).filter((w) => !fuell.has(w)).map((w) => w.slice(0, 5));
+  for (const a of aufgaben) {
+    if (a.art !== "indirekt") continue;
+    for (const nr of a.zeilen ?? []) {
+      const gleich = woerter(a.aussage ?? "").filter((w) => woerter(z[nr - 1]?.text ?? "").includes(w));
+      expect(gleich, `${a.id} Z. ${nr}`).toEqual([]);
+    }
   }
 });

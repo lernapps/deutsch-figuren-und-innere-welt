@@ -32,7 +32,7 @@ export interface Aufgabe {
   angabe?: number | undefined;
   urteil?: Urteil | undefined;
   grund: string;
-  /** modus zeile, art keiner: was die Lösung erklärt. */
+  /** modus zeile (art keiner) und pruefen: was die Lösung erklärt. */
   loesung?: string | undefined;
 }
 
@@ -217,7 +217,7 @@ export function describe(task: Task, props: Props, _lang?: string): { task: stri
         : task.zeilen.map((z) => `- ${zeile(z)}`).join("\n")
       : task.modus === "aussage"
         ? `${aussageVon(a, "r")} (${zeile(a.zeile ?? 1)})`
-        : `${props.texte.urteile.find((u) => u.id === a.urteil)?.name ?? ""}. ${a.grund}`;
+        : `${props.texte.urteile.find((u) => u.id === a.urteil)?.name ?? ""} ${a.loesung ?? a.grund}`;
   return { task: [auftrag(task, props), "", ...text, "", ...liste].join("\n"), solution: loesung };
 }
 

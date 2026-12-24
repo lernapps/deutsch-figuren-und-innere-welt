@@ -1,0 +1,84 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Belege prüfen
+description: Einen Beleg daraufhin prüfen, ob die Zeile stimmt und ob die Stelle die Aussage trägt.
+competencies: [textbelege-angeben]
+scope: |
+  Ein Beleg kann auf zwei Arten scheitern: Die Zeilenangabe ist falsch, oder die Stelle zeigt etwas anderes als die
+  Aussage behauptet.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Fragen an jeden Beleg
+    blocks:
+      - type: text
+        text: |
+          Ich kann prüfen, ob ein Beleg zu seiner Aussage passt.
+
+          Frag zuerst: **Steht das Zitat wirklich in dieser Zeile?** Frag dann: **Zeigt die Stelle das, was die Aussage behauptet?** Erst wenn beides stimmt, trägt der Beleg.
+  - type: section
+    id: beispiel
+    title: Zwei Fehler
+    blocks:
+      - type: example
+        title: So kann ein Beleg scheitern
+        blocks:
+          - type: text
+            text: |
+              **Falsche Zeile:** Nele ordnet Kleidung, denn neben Tim „ordnete Nele die Kostüme“ (Z. 6). Die Stelle steht in Zeile 3.
+
+              **Andere Sache:** Tim fürchtet sich vor den Eltern, denn „Herr Yilmaz öffnete die Tür“ (Z. 15). Von Tims Furcht steht in dieser Zeile nichts.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Prüf jeden Beleg am Text und wähle dein Urteil.
+      - type: vue-component
+        id: belege-urteilen
+        component: Belegsuche
+        props:
+          text: { file: vor-dem-auftritt }
+          credit: { file: vor-dem-auftritt, as: credit }
+          aufgaben: { data: belege-auftritt }
+          modus: pruefen
+          texte:
+            zeile: "Welche Zeile belegt diese Aussage? „{aussage}“"
+            aussage: "Welche Aussage kannst du mit Zeile {zeile} belegen?"
+            pruefen: "Jemand schreibt: {aussage} Als Beleg steht da: „{zitat}“ (Z. {zeile}). Stimmt der Beleg?"
+            keiner: Kein Beleg im Text
+            gewaehlt: "Gewählt: Zeile {zeile}"
+            nichts: Noch nichts gewählt.
+            zeilename: "Zeile {zeile}"
+            belegmarke: Hier steht das Zitat
+            zeilen: Text mit Zeilennummern
+            scrollen: Der Text geht im Kasten weiter. Schieb ihn mit dem Finger oder der Maus.
+            jede: Jede markierte Zeile gilt.
+            urteile:
+              - { id: passt, name: Der Beleg passt. }
+              - { id: zeile, name: Die Zeilenangabe ist falsch. }
+              - { id: anderes, name: Die Stelle zeigt etwas anderes. }
+            falschZeile: "Steht das hier? {grund}"
+            falschIndirekt: "Zeigt Zeile {zeile} das? {grund}"
+            falschKeiner: "Steht das hier? {grund}"
+            falschNicht: "Es gibt eine Stelle. {grund}"
+            ort: "Schau im {absatz} Absatz."
+            falschAussage: "Steht das in Zeile {zeile}? {grund}"
+            falschPruefen: "Lies Zeile {zeile} noch einmal. {grund}"
+            unbeantwortet: Wähle erst ein Urteil.
+        examples:
+          accepted: [{ seed: 1, answer: zeile }]
+          rejected: [{ seed: 1, answer: passt }]
+      - type: single-choice
+        id: beleg-fehler
+        text: Jemand schreibt, Tim habe Durst, und belegt das mit „Im Gang hinter der Bühne war es eng und warm“ (Z. 1). Was ist falsch?
+        options:
+          - text: Die Zeilenangabe stimmt nicht.
+            correct: false
+            info: Sieh nach. Der Satz steht in Zeile 1.
+          - text: Die Stelle zeigt etwas anderes.
+            correct: true
+            info: Die Stelle beschreibt den Gang. Von Tims Durst steht dort nichts.
+          - text: Nichts, denn wem warm ist, der hat Durst.
+            correct: false
+            info: Das schließt du selbst. Im Text steht es nicht.
+        explanation: Ein Beleg muss zeigen, was behauptet wird, nicht nur dazu passen können.

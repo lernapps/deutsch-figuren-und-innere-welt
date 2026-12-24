@@ -38,7 +38,7 @@
 - id: "angst"
   modus: "zeile"
   art: "indirekt"
-  aussage: "Tim hat Angst, seinen Text zu vergessen."
+  aussage: "Tim fürchtet, auf der Bühne nicht weiterzuwissen."
   zeilen: [8, 9, 12]
   grund: "Der Text nennt die Angst nicht. Such, was Tim tut oder fragt."
 - id: "angespannt"
@@ -147,3 +147,112 @@
       "Tim will noch nicht auf die Bühne.",
     ]
   grund: "Frag: Wozu atmet jemand vor einem Auftritt tief ein?"
+# modus pruefen: `zeile` ist die Zeile, in der das Zitat wirklich steht, `angabe` die, die angegeben wird.
+- id: "p1"
+  modus: "pruefen"
+  aussage: "Tim ist nervös."
+  zitat: "knetete seine Mütze"
+  zeile: 2
+  angabe: 2
+  urteil: "passt"
+  grund: "Frag: Was verrät das, was Tim mit der Mütze macht?"
+  loesung: "Das Zitat steht in Zeile 2, und wer seine Mütze knetet, ist unruhig."
+- id: "p2"
+  modus: "pruefen"
+  aussage: "Tim hat sich gut vorbereitet."
+  zitat: "Tim kannte seinen ganzen Text auswendig"
+  zeile: 7
+  angabe: 7
+  urteil: "passt"
+  grund: "Frag: Was muss jemand tun, um einen Text auswendig zu können?"
+  loesung: "Das Zitat steht in Zeile 7. Wer den ganzen Text auswendig kann, hat viel geübt."
+- id: "p3"
+  modus: "pruefen"
+  aussage: "Nele hat an Tims ersten Satz gedacht."
+  zitat: "Darauf stand in großen Buchstaben sein erster Satz"
+  zeile: 14
+  angabe: 14
+  urteil: "passt"
+  grund: "Frag: Wer hat den Zettel, und wessen Satz steht darauf?"
+  loesung: "Das Zitat steht in Zeile 14. Der Zettel aus Neles Tasche trägt Tims ersten Satz."
+- id: "p4"
+  modus: "pruefen"
+  aussage: "Die Eltern sind schon im Saal."
+  zitat: "Draußen klatschten die Eltern schon"
+  zeile: 16
+  angabe: 16
+  urteil: "passt"
+  grund: "Frag: Was hört man, und von wem?"
+  loesung: "Das Zitat steht in Zeile 16. Wer draußen klatscht, ist schon da."
+- id: "p5"
+  modus: "pruefen"
+  aussage: "Nele will Tim Mut machen."
+  zitat: "Du kannst das doch"
+  zeile: 11
+  angabe: 10
+  urteil: "zeile"
+  grund: "Vergleich das Zitat Wort für Wort mit der Zeile."
+  loesung: "Die Stelle trägt die Aussage, sie steht aber in Zeile 11."
+- id: "p6"
+  modus: "pruefen"
+  aussage: "Tim hat Sorge, etwas zu vergessen."
+  zitat: "Und wenn ich es vergesse?"
+  zeile: 12
+  angabe: 9
+  urteil: "zeile"
+  grund: "Vergleich das Zitat Wort für Wort mit der Zeile."
+  loesung: "Die Stelle trägt die Aussage, sie steht aber in Zeile 12."
+- id: "p7"
+  modus: "pruefen"
+  aussage: "Tim geht trotz seiner Angst auf die Bühne."
+  zitat: "trat er als Erster auf die Bühne"
+  zeile: 19
+  angabe: 17
+  urteil: "zeile"
+  grund: "Vergleich das Zitat Wort für Wort mit der Zeile."
+  loesung: "Die Stelle trägt die Aussage, sie steht aber in Zeile 19."
+- id: "p8"
+  modus: "pruefen"
+  aussage: "Tim ist mit seinen Gedanken woanders."
+  zitat: "Tim nickte, aber er sah nicht hoch"
+  zeile: 5
+  angabe: 4
+  urteil: "zeile"
+  grund: "Vergleich das Zitat Wort für Wort mit der Zeile."
+  loesung: "Die Stelle trägt die Aussage, sie steht aber in Zeile 5."
+- id: "p9"
+  modus: "pruefen"
+  aussage: "Tim ist unsicher."
+  zitat: "Tim kannte seinen ganzen Text auswendig"
+  zeile: 7
+  angabe: 7
+  urteil: "anderes"
+  grund: "Frag: Was sagt die Stelle über Tims Können?"
+  loesung: "Die Stelle zeigt, dass Tim den Text kann. Unsicherheit zeigt sie nicht."
+- id: "p10"
+  modus: "pruefen"
+  aussage: "Nele hilft Tim."
+  zitat: "Neben ihm ordnete Nele die Kostüme"
+  zeile: 3
+  angabe: 3
+  urteil: "anderes"
+  grund: "Frag: Für wen tut Nele hier etwas?"
+  loesung: "Die Stelle zeigt nur, dass Nele neben Tim die Kostüme ordnet. Für Tim tut sie hier nichts."
+- id: "p11"
+  modus: "pruefen"
+  aussage: "Herr Yilmaz ist streng."
+  zitat: "Herr Yilmaz öffnete die Tür zum Saal einen Spalt"
+  zeile: 15
+  angabe: 15
+  urteil: "anderes"
+  grund: "Frag: Was erfährst du hier über die Art von Herrn Yilmaz?"
+  loesung: "Die Stelle zeigt nur, dass Herr Yilmaz die Tür öffnet. Ob er streng ist, sagt sie nicht."
+- id: "p12"
+  modus: "pruefen"
+  aussage: "Tim ist sehr angespannt."
+  zitat: "Im Gang hinter der Bühne war es eng und warm"
+  zeile: 1
+  angabe: 1
+  urteil: "anderes"
+  grund: "Frag: Von wem oder wovon handelt der Satz?"
+  loesung: "Der Satz beschreibt den Gang, nicht Tim."

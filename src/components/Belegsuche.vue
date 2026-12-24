@@ -2,7 +2,7 @@
 // Belegsuche: eigene Komponente dieser App, siehe Belegsuche.ts. Der Text steht mit Zeilennummern da (Zahl alle 5
 // Zeilen). Im Modus zeile ist jede Zeile ein Knopf, dazu „kein Beleg“; im Modus aussage ist eine Zeile hervorgehoben und
 // vier Aussagen stehen darunter; im Modus pruefen steht ein Beleg mit drei Urteilen. Nach „Lösung zeigen“ springt die
-// Ansicht zur ersten richtigen Zeile (Ereignis „explainer-revealed“ der Laufzeit). „Prüfen“ zeichnet der Explainer.
+// Ansicht zur ersten richtigen Zeile, im Modus pruefen zur Zeile des Zitats (Ereignis „explainer-revealed“ der Laufzeit). „Prüfen“ zeichnet der Explainer.
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import { aufgabeVon, auftrag, aussageVon, generate, zeilen, type Answer, type Urteil } from "./Belegsuche.ts";
 import { fuellen } from "./Zufall.ts";
@@ -113,9 +113,16 @@ const stand = computed(() => {
 });
 
 function zeige(): void {
-  if (task.value.modus !== "zeile" || task.value.richtig === 0) return;
-  beleg.value = task.value.zeilen;
-  void nextTick(() => insBild(task.value.zeilen[0] ?? 1));
+  // modus zeile: alle tragenden Zeilen; modus pruefen: die Zeile, in der das Zitat wirklich steht
+  const nr =
+    task.value.modus === "pruefen"
+      ? [aufgabe.value?.zeile ?? 1]
+      : task.value.modus === "zeile" && task.value.richtig !== 0
+        ? task.value.zeilen
+        : [];
+  if (nr.length === 0) return;
+  beleg.value = nr;
+  void nextTick(() => insBild(nr[0] ?? 1));
 }
 
 let huelle: Element | null = null;
@@ -132,7 +139,7 @@ onBeforeUnmount(() => huelle?.removeEventListener("explainer-revealed", zeige));
     <div
       ref="kasten"
       class="beleg-text"
-      :class="{ 'beleg-kasten': modus === 'zeile' }"
+      :class="{ 'beleg-kasten': modus !== 'aussage' }"
       role="group"
       :tabindex="modus === 'zeile' ? undefined : 0"
       :aria-label="texte.zeilen"
@@ -163,7 +170,7 @@ onBeforeUnmount(() => huelle?.removeEventListener("explainer-revealed", zeige));
         </template>
       </div>
     </div>
-    <p v-if="modus === 'zeile'" class="beleg-hinweis">{{ texte.scrollen }}</p>
+    <p v-if="modus !== 'aussage'" class="beleg-hinweis">{{ texte.scrollen }}</p>
     <p v-if="beleg.length > 1" class="beleg-hinweis">{{ texte.jede }}</p>
     <p class="beleg-credit">{{ credit }}</p>
     <template v-if="modus === 'zeile'">
