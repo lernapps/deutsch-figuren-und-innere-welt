@@ -30,6 +30,8 @@ Kinder zeigen mit Belegen aus dem Text, wie eine Figur ist, mit wem sie verbunde
 
 - Archetyp: Explainer, Format 2, Einheiten-App (`subject: deutsch`). Vorgabe des Issues: Erklärseiten mit Übungen und Komponenten.
 - Texte: eigene, zusammenhängende Erzählungen, dazu Grimm „Der alte Großvater und der Enkel“ (KHM 78, gemeinfrei). Vom Orchestrator bestätigt.
+- `scope` je Seite: die App hat offene Aufgaben, der Tutor braucht Grenzen.
+- Belegsuche eigene Komponente, weil K-16 `markingExercise` und TextMarker „Aussage ↔ Zeile, auch kein Beleg“ nicht abdecken.
 - K-09 Deutungstreppe wird hier zuerst gebaut; `Figurenkonstellation` ist eine eigene Komponente. Vom Orchestrator bestätigt.
 - Rückseite „innere Welt“: „Ziele“ ist der Plan, den die Figur jetzt verfolgt; „Wünsche“ (vorn) ist allgemein. Vom Orchestrator bestätigt.
 
@@ -176,17 +178,17 @@ page, which a link. -->
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite belege/zeile-waehlen mit Komponente Belegsuche (Text mit Zeilennummern, Aussage zu Zeile und Zeile zu Aussage), app.yaml und Kapitel Textbelege
+- [x] Musterseite belege/zeile-waehlen mit Komponente Belegsuche (Text mit Zeilennummern, Aussage zu Zeile und Zeile zu Aussage), app.yaml und Kapitel Textbelege
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Kapitel 1 Textbelege: recap, belege-pruefen, selbst-belegen
