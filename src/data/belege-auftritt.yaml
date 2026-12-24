@@ -1,0 +1,138 @@
+# Aufgaben der Belegsuche zum Text „Vor dem Auftritt“. Für diese App geschrieben (CC BY 4.0).
+- id: "eng"
+  modus: "zeile"
+  art: "woertlich"
+  aussage: "Hinter der Bühne ist wenig Platz."
+  zeilen: [1]
+  grund: "Ein Wort im Text sagt dasselbe wie „wenig Platz“."
+- id: "auswendig"
+  modus: "zeile"
+  art: "woertlich"
+  aussage: "Tim kann seinen Text auswendig."
+  zeilen: [7]
+  grund: "Der Text sagt es fast mit denselben Worten."
+- id: "schulter"
+  modus: "zeile"
+  art: "woertlich"
+  aussage: "Nele berührt Tim an der Schulter."
+  zeilen: [10]
+  grund: "Such, was Nele mit der Hand tut."
+- id: "klatschen"
+  modus: "zeile"
+  art: "woertlich"
+  aussage: "Das Publikum klatscht schon vor dem Auftritt."
+  zeilen: [16]
+  grund: "Such die Stelle, an der man die Leute draußen hört."
+- id: "erster"
+  modus: "zeile"
+  art: "woertlich"
+  aussage: "Tim geht als Erster auf die Bühne."
+  zeilen: [19]
+  grund: "Such, wer zuerst auf die Bühne tritt."
+- id: "tuer"
+  modus: "zeile"
+  art: "woertlich"
+  aussage: "Ein Lehrer schaut in den Saal."
+  zeilen: [15]
+  grund: "Such, wer die Tür öffnet."
+- id: "angst"
+  modus: "zeile"
+  art: "indirekt"
+  aussage: "Tim hat Angst, seinen Text zu vergessen."
+  zeilen: [8, 12]
+  grund: "Der Text nennt die Angst nicht. Such, was Tim tut oder fragt."
+- id: "angespannt"
+  modus: "zeile"
+  art: "indirekt"
+  aussage: "Tim ist sehr angespannt."
+  zeilen: [2, 5, 8, 9, 12]
+  grund: "Das Wort „angespannt“ steht nirgends. Such, was Tim tut."
+- id: "mut"
+  modus: "zeile"
+  art: "indirekt"
+  aussage: "Nele will Tim Mut machen."
+  zeilen: [10, 11, 13, 14]
+  grund: "Such, was Nele für Tim tut oder sagt."
+- id: "vorbereitet"
+  modus: "zeile"
+  art: "indirekt"
+  aussage: "Nele hat damit gerechnet, dass Tim den Anfang vergessen könnte."
+  zeilen: [13, 14]
+  grund: "Such eine Sache, die Nele schon vorher gemacht haben muss."
+- id: "geuebt"
+  modus: "zeile"
+  art: "indirekt"
+  aussage: "Die beiden haben sich gründlich vorbereitet."
+  zeilen: [6, 7]
+  grund: "Such, was die beiden schon lange vorher gemacht haben."
+- id: "mutig"
+  modus: "zeile"
+  art: "indirekt"
+  aussage: "Tim überwindet am Ende seine Angst."
+  zeilen: [17, 18, 19]
+  grund: "Such, was Tim tut, obwohl er sich fürchtet."
+- id: "erstmals"
+  modus: "zeile"
+  art: "keiner"
+  aussage: "Tim spielt zum ersten Mal in einem Theaterstück."
+  zeilen: []
+  grund: "Steht irgendwo, ob Tim früher schon gespielt hat?"
+- id: "neleangst"
+  modus: "zeile"
+  art: "keiner"
+  aussage: "Nele hat selbst große Angst vor dem Auftritt."
+  zeilen: []
+  grund: "Steht irgendwo, wie es Nele selbst geht?"
+- id: "streng"
+  modus: "zeile"
+  art: "keiner"
+  aussage: "Herr Yilmaz ist ein strenger Lehrer."
+  zeilen: []
+  grund: "Was erfährst du wirklich über Herrn Yilmaz?"
+- id: "schwester"
+  modus: "zeile"
+  art: "keiner"
+  aussage: "Nele ist Tims Schwester."
+  zeilen: []
+  grund: "Steht irgendwo, wie die beiden verwandt sind?"
+- id: "ungern"
+  modus: "zeile"
+  art: "keiner"
+  aussage: "Tim spielt nicht gern Theater."
+  zeilen: []
+  grund: "Angst haben und etwas nicht mögen sind nicht dasselbe. Wo stünde das?"
+- id: "a2"
+  modus: "aussage"
+  zeile: 2
+  richtig: "Tim ist unruhig."
+  falsch: ["Tim friert.", "Tim will nach Hause.", "Tim ist wütend auf Nele."]
+  grund: "Frag: Was verrät das, was Tim mit der Mütze macht?"
+- id: "a5"
+  modus: "aussage"
+  zeile: 5
+  richtig: "Tim ist mit seinen Gedanken woanders."
+  falsch: ["Tim hört Nele nicht.", "Tim ist mit Nele zerstritten.", "Tim ist müde und schläft gleich ein."]
+  grund: "Frag: Was tut Tim hier, und was tut er nicht?"
+- id: "a8"
+  modus: "aussage"
+  zeile: 8
+  richtig: "Tim ist sich nicht sicher."
+  falsch: ["Tim hat seinen Text nicht gelernt.", "Tim will Nele stören.", "Tim findet das Stück langweilig."]
+  grund: "„Trotzdem“ verrät: Er kann es eigentlich, aber …"
+- id: "a13"
+  modus: "aussage"
+  zeile: 14
+  richtig: "Nele hat an Tims Anfang gedacht."
+  falsch:
+    [
+      "Nele hat ihren eigenen Text vergessen.",
+      "Nele will Tim den Zettel wegnehmen.",
+      "Nele findet, dass Tim schlecht spielt.",
+    ]
+  grund: "Frag: Wessen Satz steht auf dem Zettel?"
+- id: "a18"
+  modus: "aussage"
+  zeile: 18
+  richtig: "Tim will sich beruhigen."
+  falsch: ["Tim ist außer Atem vom Rennen.", "Tim ist krank.", "Tim hat den Auftritt abgesagt."]
+  grund: "Frag: Wozu atmet jemand vor einem Auftritt tief ein?"

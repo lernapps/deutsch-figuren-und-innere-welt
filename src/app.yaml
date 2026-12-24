@@ -1,10 +1,13 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+subject: deutsch
+title: Figuren und innere Welt
+intro: Du zeigst mit Stellen aus dem Text, wie eine Figur ist, mit wem sie verbunden ist und was in ihr vorgeht. Und du schreibst selbst aus ihrem Inneren heraus.
 languages: [de]
-chapters: [thema]
+chapters: [belege]
+scope:
+  text: Aussagen über Erzähltexte mit Zeilenangaben belegen, Figurenbeziehungen darstellen, Figuren charakterisieren, innere Monologe schreiben und schildern.
+  out:
+    - Zitate mit Auslassungen und im eigenen Satz
+    - Deutungshypothesen zu einem ganzen Text
+    - Erzähler und Erzählperspektive als Mittel des Erzählens

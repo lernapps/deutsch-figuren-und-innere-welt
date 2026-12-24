@@ -1,0 +1,138 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die richtige Zeile finden
+description: Eine Aussage über einen Text mit der Zeile belegen, die sie wirklich trägt.
+competencies: [textbelege-angeben]
+scope: |
+  Ein Textbeleg ist eine Stelle mit ihrer Zeile, die eine Aussage trägt. Manche Aussagen stehen fast wörtlich im Text,
+  andere zeigt der Text nur durch das Verhalten einer Figur. Steht keine Stelle da, gibt es keinen Beleg.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was trägt deine Aussage?
+    blocks:
+      - type: text
+        text: |
+          Ich kann eine Aussage über einen Text mit einer Stelle und der **Zeile** belegen.
+
+          Auf deiner Treppe liegt unten die **Beobachtung**: eine Aussage über den Text. Darüber liegt der **Beleg**: die Stelle, die sie trägt. Erst mit Beleg steigt die Aussage auf.
+      - type: table
+        caption: Die Treppe mit zwei Stufen (von unten nach oben gelesen)
+        header: [Stufe, Beispiel]
+        rows:
+          - ["**2 · Beleg:** Wo steht es?", "„… knetete seine Mütze“ (Z. 2)"]
+          - ["**1 · Beobachtung:** Was behaupte ich?", "Tim ist angespannt."]
+  - type: section
+    id: beispiel
+    title: So belegst du
+    blocks:
+      - type: example
+        title: Richtig belegt und falsch belegt
+        blocks:
+          - type: text
+            text: |
+              **Richtig:** Tim ist angespannt, denn er „knetete seine Mütze“ (Z. 2). Die Stelle zeigt, was Tim tut.
+
+              **Falsch:** Tim ist ein guter Schauspieler (Z. 7). In Zeile 7 steht nur, dass er den Text auswendig kennt. Ob er gut spielt, sagt der Text nicht.
+
+              Die **Zeilenangabe** steht in Klammern hinter der Stelle: (Z. 7). Die Zeilennummern am Rand zählst du. Eine Leerzeile zählt nicht.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Erst leicht. Diese Aussagen stehen fast wörtlich im Text. Tippe die Zeile an, die sie belegt, und drück „Prüfen“.
+      - type: vue-component
+        id: zeile-woertlich
+        component: Belegsuche
+        props:
+          text: { file: vor-dem-auftritt }
+          credit: { file: vor-dem-auftritt, as: credit }
+          aufgaben: { data: belege-auftritt }
+          modus: zeile
+          auswahl: woertlich
+          texte: &texte
+            zeile: "Welche Zeile belegt: „{aussage}“"
+            aussage: "Welche Aussage trägt Zeile {zeile}?"
+            pruefen: "Jemand belegt: „{aussage}“ mit „{zitat}“ (Z. {zeile}). Stimmt das?"
+            keiner: Kein Beleg im Text
+            gewaehlt: "Gewählt: Zeile {zeile}"
+            nichts: Noch nichts gewählt.
+            zeilename: "Zeile {zeile}"
+            belegmarke: Hier steht der Beleg
+            zeilen: Text mit Zeilennummern
+            urteile:
+              - { id: passt, name: Der Beleg passt. }
+              - { id: zeile, name: Die Zeilenangabe ist falsch. }
+              - { id: anderes, name: Die Stelle zeigt etwas anderes. }
+            falschZeile: "Steht das hier, oder schließt du es nur? Lies Zeile {zeile} noch einmal. {grund} Schau im {absatz} Absatz."
+            falschKeiner: "Steht das hier, oder schließt du es nur? Lies Zeile {zeile} genau. {grund}"
+            falschNicht: "Es gibt eine Stelle, die das trägt. {grund} Schau im {absatz} Absatz."
+            falschAussage: "Steht das in Zeile {zeile}, oder liest du etwas hinein? {grund}"
+            falschPruefen: "Lies Zeile {zeile} noch einmal. {grund}"
+            unbeantwortet: Wähle erst eine Antwort.
+        examples:
+          accepted: [{ seed: 1, answer: 16 }]
+          rejected: [{ seed: 1, answer: 1 }]
+      - type: text
+        text: |
+          Jetzt schwerer. Gefühle stehen oft nicht da. Der Text zeigt sie durch das, was jemand **tut** oder **sagt**. Such dafür eine Stelle.
+      - type: vue-component
+        id: zeile-indirekt
+        component: Belegsuche
+        props:
+          text: { file: vor-dem-auftritt }
+          credit: { file: vor-dem-auftritt, as: credit }
+          aufgaben: { data: belege-auftritt }
+          modus: zeile
+          auswahl: indirekt
+          texte: *texte
+        examples:
+          accepted: [{ seed: 1, answer: 13 }]
+          rejected: [{ seed: 1, answer: 1 }]
+      - type: text
+        text: |
+          Manchmal steht gar kein Beleg da. Dann ist die Aussage nur vermutet. Wähle dann **Kein Beleg im Text**.
+      - type: vue-component
+        id: zeile-gemischt
+        component: Belegsuche
+        props:
+          text: { file: vor-dem-auftritt }
+          credit: { file: vor-dem-auftritt, as: credit }
+          aufgaben: { data: belege-auftritt }
+          modus: zeile
+          auswahl: woertlich,indirekt,keiner
+          texte: *texte
+        examples:
+          accepted: [{ seed: 1, answer: 16 }]
+          rejected: [{ seed: 1, answer: 1 }]
+      - type: text
+        text: Umgekehrt gefragt. Eine Zeile ist vorgegeben. Welche Aussage trägt sie?
+      - type: vue-component
+        id: aussage-waehlen
+        component: Belegsuche
+        props:
+          text: { file: vor-dem-auftritt }
+          credit: { file: vor-dem-auftritt, as: credit }
+          aufgaben: { data: belege-auftritt }
+          modus: aussage
+          texte: *texte
+        examples:
+          accepted: [{ seed: 1, answer: r }]
+          rejected: [{ seed: 1, answer: f0 }]
+      - type: single-choice
+        id: beleg-begriff
+        text: Jemand schreibt, Nele sei hilfsbereit, und setzt dahinter „(Z. 3)“. Was fehlt, damit du das gut nachprüfen kannst?
+        options:
+          - text: Die Stelle, die in Zeile 3 die Hilfsbereitschaft zeigt, etwa als Zitat.
+            correct: true
+            info: "Zeile 3 zeigt, was Nele tut: Sie ordnet die Kostüme. Mit dem Zitat sieht man, worauf sich die Aussage stützt."
+          - text: Die Seitenzahl des Buches, in dem die Geschichte steht.
+            correct: false
+            info: Die Zeile zeigt die Stelle im Text schon. Es fehlt, was dort steht.
+          - text: Ein zweites Adjektiv, das Nele noch genauer beschreibt.
+            correct: false
+            info: Mehr Adjektive sind noch kein Beleg. Zeig, was Nele tut.
+          - text: Der Name der Person, die die Geschichte erzählt.
+            correct: false
+            info: Wer erzählt, belegt nicht, wie Nele ist.
+        explanation: Ein guter Beleg nennt die Stelle und zeigt sie. Die Zeilenangabe allein sagt nur, wo man suchen muss.
