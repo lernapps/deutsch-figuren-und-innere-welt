@@ -1,0 +1,98 @@
+# Bausteine für die Deutungstreppe zum Text charakterisierung-bohnen (CC BY 4.0). Zeilen zählen ohne Leerzeilen.
+# Je Kette: Beobachtung (stufe 1), Beleg (stufe 2, wörtliches Zitat), Deutung (stufe 3, auch mehrere vertretbare).
+# Fehlgriffe: passt: false mit genau einem Fehlertyp; keiner lässt sich vertretbar auf eine Stufe legen.
+- id: zettel-b
+  kette: gewissenhaft
+  stufe: 1
+  text: Mira schreibt sich auf, welche Beete sie schon gegossen hat.
+- id: zettel-e
+  kette: gewissenhaft
+  stufe: 2
+  zitat: Auf einem Zettel hakte sie ab, welches Beet schon Wasser hatte.
+  zeilen: [7]
+- id: zettel-d1
+  kette: gewissenhaft
+  stufe: 3
+  text: Mira ist gewissenhaft.
+- id: zettel-d2
+  kette: gewissenhaft
+  stufe: 3
+  text: Mira nimmt ihre Aufgabe sehr ernst.
+- id: steine-b
+  kette: hartnaeckig
+  stufe: 1
+  text: Als eine Stange wieder umkippt, sucht Mira einen neuen Weg.
+- id: steine-e
+  kette: hartnaeckig
+  stufe: 2
+  zitat: Beim dritten Mal holte sie Steine und stützte sie ab.
+  zeilen: [17]
+- id: steine-d1
+  kette: hartnaeckig
+  stufe: 3
+  text: Mira ist hartnäckig.
+- id: steine-d2
+  kette: hartnaeckig
+  stufe: 3
+  text: Mira gibt nicht schnell auf.
+- id: luft-b
+  kette: mutig
+  stufe: 1
+  text: Mira wird rot und bittet Herrn Wenzel trotzdem um Hilfe.
+- id: luft-e
+  kette: mutig
+  stufe: 2
+  zitat: Dann holte sie tief Luft und fragte
+  zeilen: [22]
+- id: luft-d1
+  kette: mutig
+  stufe: 3
+  text: Mira ist mutiger, als sie wirkt.
+- id: luft-d2
+  kette: mutig
+  stufe: 3
+  text: Mira kann ihre Scheu überwinden.
+- id: karte-b
+  kette: ruecksichtsvoll
+  stufe: 1
+  text: Mira schreibt Frau Aydin nichts von den umgefallenen Stangen.
+- id: karte-e
+  kette: ruecksichtsvoll
+  stufe: 2
+  zitat: Dass die Stangen umgefallen waren, verschwieg sie, damit Frau Aydin sich im Bett keine Sorgen machte.
+  zeilen: [28, 29]
+- id: karte-d1
+  kette: ruecksichtsvoll
+  stufe: 3
+  text: Mira ist rücksichtsvoll.
+- id: karte-d2
+  kette: ruecksichtsvoll
+  stufe: 3
+  text: Mira will Frau Aydin schonen.
+- id: fehl-eifer
+  passt: false
+  fehler: ohne-grundlage
+  text: Mira ist eifersüchtig auf ihren Bruder.
+- id: fehl-angeben
+  passt: false
+  fehler: ohne-grundlage
+  text: Mira gibt gern vor anderen an.
+- id: fehl-schlampig
+  passt: false
+  fehler: ohne-grundlage
+  text: Mira ist nachlässig.
+- id: fehl-wind
+  passt: false
+  fehler: beleg-anderes
+  zitat: Der Wind hatte in der Nacht die Stangen umgeworfen.
+  zeilen: [11]
+- id: fehl-zaun
+  passt: false
+  fehler: beleg-anderes
+  zitat: Nebenan schaute Herr Wenzel über den Zaun.
+  zeilen: [18]
+- id: fehl-strasse
+  passt: false
+  fehler: beleg-anderes
+  zitat: In der Straße hieß es, er sei ein Brummbär.
+  zeilen: [19]

@@ -1,0 +1,43 @@
+# Baupläne für zusätzliche Karten (Textbaukasten). Die Wörter passen zu jedem Namen und jedem Satz.
+- runde: direktindirekt
+  fach: direkt
+  saetze:
+    - "{a} war {b}."
+    - "„{a} ist wirklich {b}“, meinte der Nachbar."
+  woerter:
+    a: [Paula, Lina, Emma, Jonas, Malik, Felix]
+    b: [geduldig, neugierig, ängstlich, ordentlich, vorsichtig, fröhlich, bescheiden]
+  hinweis: Steht ein Wort für die Eigenschaft da? Sagt es der Erzähler oder eine Figur?
+- runde: direktindirekt
+  fach: direkt
+  saetze:
+    - "Alle wussten, dass {a} {b} war."
+  woerter:
+    a: [Paula, Lina, Emma, Jonas, Malik, Felix]
+    b: [hilfsbereit, schüchtern, vergesslich, ehrgeizig, sparsam]
+  hinweis: Steht ein Wort für die Eigenschaft da?
+- runde: direktindirekt
+  fach: indirekt
+  saetze:
+    - "{a} {b}."
+  woerter:
+    a: [Paula, Lina, Emma, Jonas, Malik, Felix]
+    b:
+      - teilte das Pausenbrot mit dem neuen Kind
+      - räumte den Tisch ab, ohne dass jemand darum bat
+      - fragte dreimal, ob die Haustür wirklich zu war
+      - zählte vor dem Bus noch einmal das Fahrgeld
+      - hob das Bonbonpapier auf, das jemand anderes fallen ließ
+  hinweis: Steht ein Wort für die Eigenschaft da, oder siehst du nur, was die Figur tut?
+- runde: direktindirekt
+  fach: indirekt
+  saetze:
+    - "Am Morgen {b}."
+  woerter:
+    a: [x]
+    b:
+      - packte Jonas schon den Ranzen für den nächsten Tag
+      - sah Emma unter jedem Stuhl nach ihrem Turnbeutel
+      - wartete Malik an der Ecke, bis auch der Letzte kam
+      - legte Lina ihre Stifte nach Farben in eine Reihe
+  hinweis: Steht ein Wort für die Eigenschaft da, oder siehst du nur, was die Figur tut?
