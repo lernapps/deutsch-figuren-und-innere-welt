@@ -121,3 +121,22 @@ test("indirekt: die Aussage teilt kein Wort mit ihrer Zeile", () => {
     }
   }
 });
+
+type Frage = { type?: string; text?: string; options?: { correct?: boolean }[] };
+const mehrfach = (o: unknown): Frage[] =>
+  o === null || typeof o !== "object"
+    ? []
+    : [...((o as Frage).type === "multiple-choice" ? [o as Frage] : []), ...Object.values(o).flatMap(mehrfach)];
+
+test("alle Mehrfachwahl-Fragen der App: ein bis drei richtige, gestreut, ohne die Zahl zu verraten", () => {
+  const seiten = import.meta.glob("../{belege,konstellation,charakterisierung,monolog,schildern}/*.yaml", {
+    query: "?raw",
+    import: "default",
+    eager: true,
+  });
+  const fragen = Object.values(seiten).flatMap((s) => mehrfach(parse(s as string)));
+  const richtige = fragen.map((f) => f.options!.filter((o) => o.correct).length);
+  for (const anzahl of [1, 2, 3]) expect(richtige.filter((n) => n === anzahl).length).toBeGreaterThanOrEqual(3);
+  expect(richtige.filter((n) => n < 1 || n > 3)).toEqual([]);
+  for (const f of fragen) expect(f.text).not.toMatch(/\b(zwei|drei) (Texte|Sätze|Gedanken|Stellen)\b/);
+});

@@ -115,14 +115,14 @@ blocks:
           rejected: [{ seed: 1, answer: { z3: gedanken } }]
       - type: multiple-choice
         id: jule-wissen
-        text: Welche zwei Gedanken kann Jule in diesem Augenblick haben?
+        text: Welche Gedanken kann Jule in diesem Augenblick haben? Kreuze alle an.
         options:
           - text: Kemal hat das Bild bestimmt für die Ausstellung nächste Woche gemalt.
             correct: false
             info: Von einer Ausstellung steht nichts im Text.
-          - text: Gestern hat er das Heft sogar vor dem Trainer weggezogen!
-            correct: true
-            info: Das steht im Text, und Jule hat es erlebt oder gehört.
+          - text: "Gestern hat er mir das Heft doch selbst gezeigt!"
+            correct: false
+            info: "Im Text zieht er das Heft weg. Gezeigt hat er es niemandem."
           - text: Er findet, dass ich gut springe?
             correct: true
             info: Die Zeichnung und der Satz darunter legen das nahe. Als Frage passt es.

@@ -98,9 +98,9 @@ blocks:
           - text: „Am Samstag stand Rosa früh vor der Werkstatt“ (Z. 1)
             correct: true
             info: Mit ihrem Vorhaben beginnt die Geschichte.
-          - text: „Dann gingen die Geschwister zusammen nach Hause“ (Z. 24)
-            correct: false
-            info: Hier geht es um die Geschwister, nicht um Rosas Ziel oder Gefühl.
+          - text: "„Rosa nickte sofort. Was blieb ihr anderes übrig?“ (Z. 5)"
+            correct: true
+            info: "Du erfährst, dass Rosa keine Wahl hat, um ihr Ziel zu erreichen."
         explanation: Stellen über Rosas Ziel und ihre Gefühle zeigen, dass sie im Mittelpunkt steht.
       - type: true-false
         id: wer-gewinnt

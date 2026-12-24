@@ -73,9 +73,9 @@ blocks:
           - text: „Er knotete ihr eine lockere Schlinge vor“ (Z. 24)
             correct: true
             info: Er zeigt ihr, wie es geht.
-          - text: „er sei ein Brummbär“ (Z. 19)
-            correct: false
-            info: Das erzählt man sich in der Straße. Von Hilfe steht da nichts.
+          - text: "„legte er weiche Schnur vor Frau Aydins Tür“ (Z. 25)"
+            correct: true
+            info: "Er bringt, was Mira zum Festbinden braucht."
         explanation: Ein Beleg trägt eine Aussage nur, wenn die Stelle genau das zeigt.
       - type: single-choice
         id: praesens-verbessern

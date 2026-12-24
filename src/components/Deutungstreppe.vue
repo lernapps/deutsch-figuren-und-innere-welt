@@ -9,6 +9,7 @@ import { computed, nextTick, onMounted, ref, watch } from "vue";
 import {
   bausteinVon,
   generate,
+  paarSchluessel,
   satz,
   stufenZahl,
   zeilen,
@@ -85,7 +86,10 @@ const props = defineProps<{
       nacherzaehlung: string;
       hypotheseEng: string;
       fehltBeleg: string;
+      paarFalsch?: string;
     };
+    paarFrage?: string;
+    paarLeer?: string;
     hypotheseKopf?: string;
     urteile?: {
       /** @verbatim */
@@ -124,6 +128,9 @@ const gewaehlt = ref<string | undefined>(undefined);
 const urteile = ref<Record<string, Urteil>>({});
 const entscheidung = ref<Entscheidung | undefined>(undefined);
 const meldung = ref("");
+const paare = ref<Record<string, string>>({});
+/** Bei zwei Ketten wählt das Kind zu jeder Deutung ihren Beleg. */
+const mitPaaren = computed(() => task.value.modus === "bauen" && task.value.paare !== undefined);
 const wurzel = ref<HTMLElement | null>(null);
 const offen = ref(true);
 // Auf schmalen Bildschirmen beginnt der Text eingeklappt, damit die Treppe nicht weit unten liegt.
@@ -135,6 +142,7 @@ watch(
   () => props.seed,
   () => {
     gelegt.value = {};
+    paare.value = {};
     gewaehlt.value = undefined;
     urteile.value = {};
     entscheidung.value = undefined;
@@ -166,7 +174,19 @@ function fokus(selektor: string): void {
 }
 
 function melden(): void {
-  emit("answer", ids.value.every((id) => gelegt.value[id] !== undefined) ? { ...gelegt.value } : undefined);
+  // Nur Paare behalten, deren Deutung und Beleg noch auf ihren Stufen liegen.
+  paare.value = Object.fromEntries(
+    Object.entries(paare.value).filter(([d, b]) => gelegt.value[d] === 3 && gelegt.value[b] === 2),
+  );
+  const offenesPaar = mitPaaren.value && auf(2).length > 0 && auf(3).some((d) => paare.value[d] === undefined);
+  if (offenesPaar || ids.value.some((id) => gelegt.value[id] === undefined)) return emit("answer", undefined);
+  const gewaehltePaare = Object.entries(paare.value).map(([d, b]) => [paarSchluessel(d), b]);
+  emit("answer", { ...gelegt.value, ...Object.fromEntries(gewaehltePaare) });
+}
+
+function paaren(deutung: string, beleg: string): void {
+  paare.value = { ...paare.value, [deutung]: beleg };
+  melden();
 }
 
 function ablegen(stufe: number): void {
@@ -245,6 +265,13 @@ function meldenPruefen(): void {
                 >
                   {{ satz(props, id) }}
                 </button>
+                <label v-if="mitPaaren && s.stufe === 3" class="treppe-paar">
+                  {{ texte.paarFrage }}
+                  <select :value="paare[id] ?? ''" @change="paaren(id, ($event.target as HTMLSelectElement).value)">
+                    <option value="" disabled>{{ texte.paarLeer }}</option>
+                    <option v-for="b in auf(2)" :key="b" :value="b">{{ satz(props, b) }}</option>
+                  </select>
+                </label>
               </li>
             </ul>
           </li>
@@ -456,6 +483,29 @@ function meldenPruefen(): void {
 .treppe-s4 .treppe-ziel {
   border-style: double;
   border-width: 5px;
+}
+
+.treppe li {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.treppe-paar {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 0.3rem;
+}
+
+.treppe-paar select {
+  min-height: 2.75rem;
+  width: 100%;
+  min-width: 0;
+  font: inherit;
+  background: var(--page-surface);
+  color: var(--page-text);
+  border: 2px solid var(--page-border);
+  border-radius: 0.4rem;
 }
 
 .treppe-raus {

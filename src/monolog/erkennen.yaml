@@ -107,7 +107,7 @@ blocks:
         explanation: Im inneren Monolog stehen die Gedanken selbst da, so als kämen sie in diesem Augenblick.
       - type: multiple-choice
         id: zwei-monologe
-        text: Welche zwei Texte sind innere Monologe?
+        text: Welche Texte sind innere Monologe? Kreuze alle an.
         options:
           - text: Hab ich die Tür abgeschlossen? Doch, bestimmt. Oder?
             correct: true
@@ -118,7 +118,7 @@ blocks:
           - text: „Ist die Tür zu?“, fragt Kim den Nachbarn.
             correct: false
             info: Die Frage geht an den Nachbarn.
-          - text: Kein Licht im Flur. Ganz ruhig, ich kenne den Weg.
-            correct: true
-            info: Die Figur beruhigt sich selbst, ohne dass jemand zuhört.
+          - text: "Ich sah im Flur nach, ob Licht brannte, und ging dann ins Bett."
+            correct: false
+            info: "Auch mit „ich“: Hier erzählt jemand hinterher, was geschah."
         explanation: Ein innerer Monolog richtet sich an niemanden außer an die Figur selbst.

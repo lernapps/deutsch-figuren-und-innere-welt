@@ -115,7 +115,8 @@ Aus Issue #1496 und den gemeinsamen Regeln (kein eigenes Interview; der Orchestr
 - Nicht behoben (bekannt): Deutungstreppe und Schreibfahrplan sind teils an der Satzform erratbar; „Text markieren“ nennt fehlende Stellen nach Zeilenbereich (Plattform); Tastaturfokus springt bei Kartenaufgaben nicht zu den Feldern (kopierte Komponenten).
 - Ungeprüft: Screenreader, echtes Touch-Gerät, Dunkelmodus, Drucken, KI-Tutor.
 - Fable-Prüfung: Übungen passen zum Inhalt (zwei Lücken), Didaktik gut, offene Aufgaben am Ende; drei Übungen waren an der Form lösbar. Behoben, danach Kind- und Fachprüfung erneut über die geänderten Seiten und deren Funde behoben.
-- Nach Fable offen: Deutungstreppe prüft nicht, welcher Beleg zu welcher Deutung gehört; Wandel-Schaubild (Beziehungsarten passen beim Märchen nur mit Erklärung); Funde 3.8, 3.9, 3.11 nicht geändert; die meisten Mehrfachwahlen haben weiter zwei richtige.
+- Nach Fable offen: Wandel-Schaubild (Beziehungsarten passen beim Märchen nur mit Erklärung); Funde 3.8, 3.9, 3.11 nicht geändert.
+- Auf Wunsch der Orchestrator-Session: Mehrfachwahl mit 1 bis 3 richtigen (Test über alle), Deutungstreppe prüft bei zwei Ketten die Zuordnung Beleg zu Deutung, dazu eine offene eigene Deutung mit Musterlösung.
 
 ## Plan
 

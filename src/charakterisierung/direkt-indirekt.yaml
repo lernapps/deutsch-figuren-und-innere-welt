@@ -147,9 +147,9 @@ blocks:
           - text: "„Sie sind aber misstrauisch“, sagte der Postbote zu Frau Kurz."
             correct: false
             info: Der Postbote nennt „misstrauisch“, also direkt.
-          - text: "„Ich lege lieber die Kette vor“, sagte Frau Kurz."
-            correct: true
-            info: Frau Kurz redet, sagt aber nicht, wie sie ist. Also indirekt.
+          - text: "„Ich bin eben vorsichtig“, sagte Frau Kurz."
+            correct: false
+            info: "Sie sagt selbst, wie sie ist. Das Wort „vorsichtig“ steht da, also direkt."
           - text: Der Nachbar nennt Frau Kurz eine freundliche Frau.
             correct: false
             info: Das Wort „freundlich“ steht da, also direkt.

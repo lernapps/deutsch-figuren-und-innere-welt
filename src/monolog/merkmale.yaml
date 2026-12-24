@@ -93,7 +93,7 @@ blocks:
               answer: [{ quote: Bestimmt }]
       - type: multiple-choice
         id: monolog-saetze
-        text: Mara steht im Dunkeln vor ihrer Haustür. Welche zwei Sätze passen in ihren inneren Monolog?
+        text: Mara steht im Dunkeln vor ihrer Haustür. Welche Sätze passen in ihren inneren Monolog? Kreuze alle an.
         options:
           - text: Sie sucht in ihrer Jacke nach dem Schlüssel.
             correct: false

@@ -33,6 +33,7 @@ const meldungen = {
   nacherzaehlung: "B11 {stufe}",
   hypotheseEng: "B12 {stufe}",
   fehltBeleg: "B13 {baustein}",
+  paarFalsch: "B14 {baustein}",
 };
 const texte: Props["texte"] = {
   bauen: "Bau.",
@@ -205,4 +206,22 @@ test("pruefen: Urteile und eine Entscheidung, die zu ihnen passt", () => {
   if (t.modus !== "pruefen") throw new Error("Modus");
   expect(check(t, { urteile: t.urteile, entscheidung: "verwerfen" })).toBe(true);
   expect(reason(t, { urteile: t.urteile, entscheidung: "halten" }, p)).toBe("Z. 17 widerspricht.");
+});
+
+test("zwei Ketten: zu jeder Deutung gehört ihr Beleg", () => {
+  const p: Props = { ...bauen, ketten: 2 };
+  for (let seed = 1; seed <= 100; seed++) {
+    const t = generate(seed, p);
+    if (t.modus !== "bauen" || !t.paare) throw new Error("Paare");
+    const [a, b] = Object.keys(t.paare) as [string, string];
+    const richtig = solution(t) as Record<string, number | string>;
+    expect(check(t, richtig)).toBe(true);
+    const vertauscht = { ...richtig, [`paar:${a}`]: richtig[`paar:${b}`]!, [`paar:${b}`]: richtig[`paar:${a}`]! };
+    expect(check(t, vertauscht)).toBe(false);
+    expect(reason(t, vertauscht, p)).toBe(`B14 ${satz(p, a).replace(/\.$/, "")}`);
+    expect(check(t, t.richtig)).toBe(false);
+    expect(describe(t, p).solution).toContain("←");
+  }
+  const eine = generate(1, bauen);
+  expect(eine.modus === "bauen" && eine.paare).toBeFalsy();
 });

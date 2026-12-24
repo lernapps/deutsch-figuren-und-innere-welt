@@ -114,11 +114,11 @@ blocks:
         explanation: Ein guter Anfang steht mitten im Augenblick und bleibt bei dem, was die Figur wissen kann.
       - type: multiple-choice
         id: ueberarbeiten
-        text: "Entwurf: (A) Mein Gesicht glüht. (B) Die Tür quietschte und ich erschrak. (C) Kemal zeigt das sonst niemandem! (D) „Was jetzt?“, frage ich mich. Welche zwei Sätze musst du überarbeiten?"
+        text: "Entwurf: (A) Mein Gesicht glühte. (B) Die Tür quietschte und ich erschrak. (C) Kemal zeigt das sonst niemandem! (D) „Was jetzt?“, frage ich mich. Welche Sätze musst du überarbeiten? Kreuze alle an."
         options:
-          - text: Satz A
-            correct: false
-            info: Ich-Form, Präsens, und Jule wird heiß.
+          - text: "Satz A"
+            correct: true
+            info: "„Glühte“ ist Vergangenheit. Jule spürt die Hitze jetzt."
           - text: Satz B
             correct: true
             info: Was jetzt geschieht, steht hier in der Vergangenheit. Im Monolog klingt es etwa nach „Die Tür!“.

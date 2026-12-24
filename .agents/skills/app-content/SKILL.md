@@ -76,5 +76,6 @@ Eigene Texte (CC BY 4.0). Grimm, „Der alte Großvater und der Enkel“ (KHM 78
 - Ablenker stehen im selben Text und sind nicht abwegig.
 - Auf breiten Bildschirmen zeigt die Laufzeit je Abschnitt: eine Komponente darf beim Mounten nicht scrollen wollen.
 - Sortierrunden ziehen zufällig: kein Auftrag, der Paare voraussetzt. Länge und Zeitform dürfen die Antwort nicht verraten.
-- Zuordnungen mit Ablenker; Mehrfachwahl nicht immer mit derselben Zahl richtiger Antworten (Schildern: vier Optionen, Test).
+- Zuordnungen mit Ablenker; Mehrfachwahl mit 1 bis 3 richtigen, gestreut, ohne die Zahl zu nennen (Test in Belegsuche.test.ts).
+- Deutungstreppe mit zwei Ketten: das Kind wählt zu jeder Deutung ihren Beleg; gültige Paare ergeben sich aus `kette` in den Daten.
 - Eine Übung steht nie vor einem Schaubild, dessen Pfeile sie nennt.

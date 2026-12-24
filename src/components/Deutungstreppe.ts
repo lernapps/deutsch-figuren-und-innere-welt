@@ -7,7 +7,8 @@
 //   Antwort: je Baustein die Stufe. Eine Kette hat je Stufe höchstens einen Baustein in der Aufgabe, deshalb prüft
 //   check die Stufe je Baustein (offener Punkt 2 der Beschreibung). Für die Deutung gibt es nicht den einen richtigen
 //   Satz: Jeder Baustein der Daten, der von einem Beleg seiner Kette gestützt ist, gilt; steht dieser Beleg nicht auf
-//   Stufe 2, sagt die Rückmeldung, dass der Beleg fehlt.
+//   Stufe 2, sagt die Rückmeldung, dass der Beleg fehlt. Bei zwei Ketten wählt das Kind zusätzlich zu jeder Deutung
+//   ihren Beleg (Antwort `paar:<Deutung>`: Kennung des Belegs); welche Belege gelten, steht in den Daten (`kette`).
 // - pruefen: eine Hypothese, dazu Belege. Antwort: je Beleg ein Urteil und eine Entscheidung. Widerspricht ein Beleg,
 //   gelten „ändern“ und „verwerfen“, sonst nur „halten“.
 
@@ -76,7 +77,12 @@ export interface Texte {
     nacherzaehlung: string;
     hypotheseEng: string;
     fehltBeleg: string;
+    /** Falscher Beleg zur Deutung, mit {baustein}. Nötig bei zwei Ketten. */
+    paarFalsch?: string | undefined;
   };
+  /** Die Auswahl „Welcher Beleg stützt das?“ bei zwei Ketten. */
+  paarFrage?: string | undefined;
+  paarLeer?: string | undefined;
   hypotheseKopf?: string | undefined;
   urteile?: { id: Urteil; name: string }[] | undefined;
   entscheidungName?: string | undefined;
@@ -106,6 +112,8 @@ export type Task =
       bausteine: string[];
       /** Je Baustein die Stufe, 0 = passt nicht. */
       richtig: Record<string, number>;
+      /** Nur bei zwei Ketten: je Deutung die Belege, die zu ihr gehören. */
+      paare?: Record<string, string[]>;
     }
   | {
       modus: "pruefen";
@@ -114,7 +122,7 @@ export type Task =
       urteile: Record<string, Urteil>;
     };
 
-export type Answer = Record<string, number> | { urteile: Record<string, Urteil>; entscheidung: Entscheidung };
+export type Answer = Record<string, number | string> | { urteile: Record<string, Urteil>; entscheidung: Entscheidung };
 
 export interface Zeile {
   nr: number;
@@ -219,23 +227,38 @@ export function generate(seed: number, props: Props): Task {
     next,
   ).slice(0, 1 + Math.floor(next() * 2));
   const bausteine = mischen([...gewaehlt, ...fehl], next);
+  const paare =
+    ketten.length < 2
+      ? undefined
+      : Object.fromEntries(
+          gewaehlt
+            .filter((b) => stufeVon(b) === 3)
+            .map((d) => [d.id, gewaehlt.filter((x) => stufeVon(x) === 2 && x.kette === d.kette).map((x) => x.id)]),
+        );
   return {
     modus: "bauen",
     bausteine: bausteine.map((b) => b.id),
     richtig: Object.fromEntries(bausteine.map((b) => [b.id, stufeVon(b)])),
+    ...(paare && { paare }),
   };
 }
 
 type Bauen = Extract<Task, { modus: "bauen" }>;
 type Pruefen = Extract<Task, { modus: "pruefen" }>;
 
+export const paarSchluessel = (deutung: string) => `paar:${deutung}`;
+
+/** Die erste Deutung, der das Kind einen Beleg einer anderen Kette zugeordnet hat. */
+const falschesPaar = (task: Bauen, a: Record<string, number | string>) =>
+  Object.entries(task.paare ?? {}).find(([d, belege]) => !belege.includes(String(a[paarSchluessel(d)])))?.[0];
+
 const widerspricht = (task: Pruefen) => task.belege.some((b) => task.urteile[b] === "widerspricht");
 
 export function check(task: Task, answer: Answer | undefined): boolean {
   if (answer === undefined || answer === null || typeof answer !== "object") return false;
   if (task.modus === "bauen") {
-    const a = answer as Record<string, number>;
-    return task.bausteine.every((id) => a[id] === task.richtig[id]);
+    const a = answer as Record<string, number | string>;
+    return task.bausteine.every((id) => a[id] === task.richtig[id]) && falschesPaar(task, a) === undefined;
   }
   const a = answer as { urteile?: Record<string, Urteil>; entscheidung?: Entscheidung };
   if (!task.belege.every((b) => a.urteile?.[b] === task.urteile[b])) return false;
@@ -245,13 +268,17 @@ export function check(task: Task, answer: Answer | undefined): boolean {
 }
 
 export function solution(task: Task): Answer {
-  if (task.modus === "bauen") return { ...task.richtig };
+  if (task.modus === "bauen")
+    return {
+      ...task.richtig,
+      ...Object.fromEntries(Object.entries(task.paare ?? {}).map(([d, b]) => [paarSchluessel(d), b[0] as string])),
+    };
   return { urteile: { ...task.urteile }, entscheidung: widerspricht(task) ? "aendern" : "halten" };
 }
 
 export function wrong(task: Task): Answer {
   if (task.modus === "bauen") {
-    const antwort = { ...task.richtig };
+    const antwort = solution(task) as Record<string, number | string>;
     const erste = task.bausteine[0] as string;
     antwort[erste] = task.richtig[erste] === 1 ? 2 : 1;
     return antwort;
@@ -272,6 +299,9 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   if (answer === undefined || answer === null || check(task, answer)) return undefined;
   if (task.modus === "pruefen") return reasonPruefen(task, answer, props);
   const a = answer as Record<string, number>;
+  const paar = falschesPaar(task, a);
+  if (paar !== undefined && task.bausteine.every((id) => a[id] === task.richtig[id]))
+    return fuellen(props.texte.meldungen.paarFalsch ?? "", { baustein: satz(props, paar).replace(/\.$/, "") });
   const m = props.texte.meldungen;
   const name = (s: number) =>
     s === 0 ? props.texte.passtNicht : (props.texte.stufen.find((x) => x.stufe === s)?.name ?? String(s));
@@ -353,7 +383,10 @@ export function describe(task: Task, props: Props, _lang?: string): { task: stri
       s === 0 ? props.texte.passtNicht : (props.texte.stufen.find((x) => x.stufe === s)?.name ?? String(s));
     return {
       task: [props.texte.bauen, "", ...text, "", ...task.bausteine.map((id) => `- ${satz(props, id)}`)].join("\n"),
-      solution: task.bausteine.map((id) => `- ${satz(props, id)} → ${name(task.richtig[id] ?? 0)}`).join("\n"),
+      solution: [
+        ...task.bausteine.map((id) => `- ${satz(props, id)} → ${name(task.richtig[id] ?? 0)}`),
+        ...Object.entries(task.paare ?? {}).map(([d, b]) => `- ${satz(props, d)} ← ${satz(props, b[0] as string)}`),
+      ].join("\n"),
     };
   }
   const h = props.hypothesen?.find((x) => x.id === task.hypothese);
@@ -380,7 +413,7 @@ export const about = {
   task: "Deutungstreppe: Neben einem Text mit Zeilennummern legt das Kind Bausteine auf die Stufen Beobachtung, Beleg und Deutung (und je nach Aufgabe Hypothese) oder auf „passt nicht“. Im Modus „prüfen“ urteilt es je Beleg, ob er eine Hypothese stützt, ihr widerspricht oder nichts dazu sagt, und entscheidet: halten, ändern oder verwerfen. Dann drückt es „Prüfen“.",
   answer: "Je Baustein die Stufe (oder „passt nicht“), oder die Urteile mit Entscheidung.",
   correct:
-    "Jeder Baustein auf seiner Stufe, Fehlgriffe auf „passt nicht“. Jede Deutung, die ein Beleg der Treppe stützt, zählt. Widerspricht ein Beleg, darf die Hypothese nicht bleiben.",
+    "Jeder Baustein auf seiner Stufe, Fehlgriffe auf „passt nicht“. Jede Deutung, die ein Beleg der Treppe stützt, zählt; bei zwei Ketten muss zu jeder Deutung ihr Beleg gewählt sein. Widerspricht ein Beleg, darf die Hypothese nicht bleiben.",
   mistakes: [
     "Eine Deutung als Beobachtung gelegt, obwohl sie so nicht im Text steht.",
     "Eine Deutung ohne Grundlage im Text oder ein Beleg, der etwas anderes zeigt, auf eine Stufe gelegt.",

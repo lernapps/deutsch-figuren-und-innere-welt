@@ -142,9 +142,9 @@ blocks:
           - text: Unter jedem Schritt knirscht der Kies.
             correct: true
             info: "„Knirscht“ beschreibt ein Geräusch."
-          - text: Hinter dem Zaun kläfft ein kleiner Hund.
-            correct: true
-            info: "„Kläfft“ beschreibt ein Geräusch."
+          - text: "Neben der Schaukel sitzt ein kleiner brauner Hund."
+            correct: false
+            info: "Du siehst den Hund. Ob er bellt, sagt der Satz nicht."
         explanation: Zu hören ist, was ein Wort als Klang beschreibt.
       - type: matching
         id: pausenhof
