@@ -1,0 +1,52 @@
+# Karten für „Monolog, Bericht oder wörtliche Rede“. Für diese App geschrieben (CC BY 4.0).
+- id: monolog-erkennen
+  auftrag: Drei Arten zu erzählen. Lies jede Karte genau.
+  faecher:
+    - { id: monolog, name: Innerer Monolog }
+    - { id: bericht, name: Bericht }
+    - { id: rede, name: Wörtliche Rede }
+  karten:
+    - id: m-rueckblick
+      text: Gestern habe ich noch alles geschafft. Warum klappt heute gar nichts?
+      fach: monolog
+      hinweis: Schau auf den zweiten Satz. Wann wird die Frage gestellt, und von wem?
+      grenzfall: ist ein innerer Monolog. Der erste Satz schaut nur zurück, die Frage stellt sich die Figur jetzt.
+    - id: m-sie
+      text: Jetzt guckt sie auch noch zu mir her! Bloß nicht rot werden. Zu spät.
+      fach: monolog
+      hinweis: Über wen wird geredet, und wer redet? Hört das jemand?
+      grenzfall: ist ein innerer Monolog. „sie“ ist jemand anderes. Die Figur selbst denkt still mit.
+    - id: m-schlange
+      text: Nur noch drei Leute vor mir. Mein Bauch kribbelt. Was sage ich bloß?
+      fach: monolog
+      hinweis: Wer spricht über wen? Und wann passiert es?
+    - id: b-ich
+      text: Ich stand lange am Fenster und wartete. Dann ging ich ins Bett.
+      fach: bericht
+      hinweis: Schau auf die Verben. Erlebt die Figur das gerade, oder erzählt sie es später?
+      grenzfall: ist ein Bericht. „ich“ allein reicht nicht, denn hier wird im Rückblick erzählt, was geschah.
+    - id: b-gedanke
+      text: Er fragte sich, ob der Test wohl schwer wird.
+      fach: bericht
+      hinweis: Steht hier der Gedanke selbst, oder erzählt jemand davon?
+      grenzfall: ist ein Bericht. Es geht um einen Gedanken, aber jemand erzählt ihn in der Er-Form.
+    - id: b-schlange
+      text: Mia wartete in der Schlange und überlegte, was sie sagen sollte.
+      fach: bericht
+      hinweis: Wer redet hier über Mia?
+    - id: b-halle
+      text: Der Hausmeister schloss die Halle ab und ging nach Hause.
+      fach: bericht
+      hinweis: Wird hier gedacht, gesprochen oder erzählt, was jemand tut?
+    - id: r-mia
+      text: „Ich schaffe das nie“, sagte Mia zu ihrem Bruder.
+      fach: rede
+      hinweis: Lies den Satz bis zum Ende. Hört jemand die Worte?
+    - id: r-ole
+      text: „Kommst du mit zum Bus?“, rief Ole über den Hof.
+      fach: rede
+      hinweis: Wie kommt die Frage bei jemandem an?
+    - id: r-nora
+      text: „Mir ist ganz flau“, flüstert Nora ihrer Freundin zu.
+      fach: rede
+      hinweis: Auch leise ist nicht dasselbe wie still. Bekommt jemand die Worte zu hören?
