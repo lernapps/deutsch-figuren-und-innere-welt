@@ -269,7 +269,9 @@ function meldenPruefen(): void {
                   {{ texte.paarFrage }}
                   <select :value="paare[id] ?? ''" @change="paaren(id, ($event.target as HTMLSelectElement).value)">
                     <option value="" disabled>{{ texte.paarLeer }}</option>
-                    <option v-for="b in auf(2)" :key="b" :value="b">{{ satz(props, b) }}</option>
+                    <option v-for="b in auf(2)" :key="b" :value="b">
+                      {{ zeilenangabe(bausteinVon(props, b), texte) }} {{ satz(props, b).replace(/ \([^()]*\)$/, "") }}
+                    </option>
                   </select>
                 </label>
               </li>
