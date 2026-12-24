@@ -137,5 +137,9 @@ blocks:
           - { text: "Was gerade geschieht, steht im Präsens.", source: /monolog/merkmale/#beispiel }
           - { text: "Jeder Gedanke passt zu dem, was Jule weiß und fühlt.", source: /monolog/rueckseite/#beispiel }
           - { text: Es gibt keinen Redebegleitsatz wie „sagte sie“., source: /monolog/merkmale/#einstieg }
+          - {
+              text: "Mindestens eine Frage an sich selbst, ein Ausruf oder ein abgebrochener Satz.",
+              source: /monolog/merkmale/#einstieg,
+            }
         solution: |
           Das bin ja ich! Mein Zopf, mein Stirnband. Meint Kemal wirklich mich? Mein Gesicht glüht. Die Tür! Und ich halte sein Heft in der Hand. Schnell zurück damit? Nein, das sieht er doch. Gestern hat er es sogar vor dem Trainer weggezogen … Ganz ruhig, ich halte es ihm einfach hin.

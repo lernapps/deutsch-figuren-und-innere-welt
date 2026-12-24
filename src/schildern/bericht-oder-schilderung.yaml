@@ -67,12 +67,12 @@ blocks:
                 seed: 1,
                 answer:
                   {
-                    b41: "bericht",
-                    s41: "schilderung",
-                    b43: "bericht",
-                    s42: "schilderung",
-                    s43: "schilderung",
-                    b42: "bericht",
+                    "b49": "bericht",
+                    "b43": "bericht",
+                    "s41": "schilderung",
+                    "b42": "bericht",
+                    "s49": "schilderung",
+                    "s43": "schilderung",
                   },
               },
             ]
@@ -139,7 +139,7 @@ blocks:
           - text: Der Besuch im Museum war wirklich spannend und hat allen sehr gefallen.
             correct: false
             info: Das ist ein Urteil. Es zeigt nicht, woran man die Spannung merkt.
-          - text: Die alte Ritterrüstung riecht nach Metall, und das Glas ist eiskalt an der Stirn.
-            correct: true
-            info: Du riechst das Metall und fühlst die Kälte.
+          - text: Die alte Ritterrüstung aus dem Jahr 1450 stand in Saal drei neben der Tür.
+            correct: false
+            info: Jahr und Saal sind Angaben. Du erlebst nichts davon mit den Sinnen.
         explanation: Die Probe fragt nach Eindrücken, nicht nach Urteilen oder Zeitangaben.

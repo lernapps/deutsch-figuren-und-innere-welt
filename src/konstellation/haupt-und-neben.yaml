@@ -83,7 +83,7 @@ blocks:
             unbeantwortet: Wähle zu jeder Karte ein Fach.
             grenzfall: Darauf kommt es an
         examples:
-          accepted: [{ seed: 1, answer: { n2: neben, h3: haupt, n4: neben, n3: neben, h2: haupt } }]
+          accepted: [{ seed: 1, answer: { "n2": "neben", "h3": "haupt", "n4": "neben", "n3": "neben", "h2": "haupt" } }]
           rejected: [{ seed: 1, answer: { n2: neben, h3: neben, n4: neben, n3: neben, h2: haupt } }]
       - type: multiple-choice
         id: warum-rosa
@@ -92,15 +92,15 @@ blocks:
           - text: „Ihre Knie waren weich.“ (Z. 26)
             correct: true
             info: Du erfährst, wie es ihr im entscheidenden Augenblick geht.
-          - text: „Aylin wurde rot, als Jonas zu ihr herübersah.“ (Z. 18)
+          - text: „‚Wenn du größer bist‘, sagte Rosa“ (Z. 23)
             correct: false
-            info: Hier geht es um Aylin und Jonas, nicht um Rosa.
+            info: Rosa steht da, aber die Stelle sagt nichts über ihr Ziel oder Gefühl beim Rennen.
           - text: „Am Samstag stand Rosa früh vor der Werkstatt“ (Z. 1)
             correct: true
             info: Mit ihrem Vorhaben beginnt die Geschichte.
-          - text: „Seit dem Streit um den Zaun gönnten sich die beiden“ (Z. 8)
+          - text: „Dann gingen die Geschwister zusammen nach Hause“ (Z. 24)
             correct: false
-            info: Der Streit betrifft zwei Nachbarn und nicht Rosas Ziel.
+            info: Hier geht es um die Geschwister, nicht um Rosas Ziel oder Gefühl.
         explanation: Stellen über Rosas Ziel und ihre Gefühle zeigen, dass sie im Mittelpunkt steht.
       - type: true-false
         id: wer-gewinnt

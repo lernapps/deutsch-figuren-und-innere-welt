@@ -12,8 +12,6 @@ blocks:
     title: Zwei Wege zur Figur
     blocks:
       - type: text
-        text: Opa Rudi ist ein erfundenes Beispiel. Den Text dazu musst du nicht kennen.
-      - type: text
         text: |
           Ich kann unterscheiden, ob ein Text eine Eigenschaft **sagt** oder nur **zeigt**.
 
@@ -27,6 +25,8 @@ blocks:
       - type: definition
         term: Indirekte Charakterisierung
         explanation: Der Text zeigt, was eine Figur tut oder sagt. Die Eigenschaft schließt du selbst daraus.
+      - type: text
+        text: Opa Rudi ist ein erfundenes Beispiel. Den Text dazu musst du nicht kennen.
       - type: table
         caption: Derselbe Opa Rudi, zweimal
         header: [Satz, Weg]
@@ -80,12 +80,12 @@ blocks:
                 seed: 1,
                 answer:
                   {
-                    "dk4": "direkt",
-                    "g3-1": "indirekt",
-                    "g0-1": "direkt",
-                    "dk2": "direkt",
+                    "a2": "direkt",
                     "g1-1": "direkt",
-                    "ik2": "indirekt",
+                    "dk4": "direkt",
+                    "sa1": "direkt",
+                    "ik3": "indirekt",
+                    "g0-0": "direkt",
                   },
               },
             ]
@@ -135,6 +135,7 @@ blocks:
             right: großzügig
           - left: "Er sucht seine Brille, die auf seiner Stirn sitzt."
             right: zerstreut
+        distractors: [ehrgeizig, sparsam]
         explanation: Die Eigenschaft steht in keinem Satz. Du erschließt sie aus dem, was die Figur tut.
       - type: multiple-choice
         id: welche-indirekt
@@ -143,9 +144,9 @@ blocks:
           - text: Frau Kurz prüfte am Abend jedes Fenster zweimal.
             correct: true
             info: Nur ein Verhalten. Die Eigenschaft schließt du.
-          - text: Frau Kurz war eine vorsichtige Frau.
-            correct: false
-            info: Das Wort „vorsichtig“ steht da, also direkt.
+          - text: Frau Kurz schloss das Fenster, bevor sie zur Haustür ging.
+            correct: true
+            info: Nur ein Verhalten, kein Wort für eine Eigenschaft.
           - text: "„Sie sind aber misstrauisch“, sagte der Postbote zu Frau Kurz."
             correct: false
             info: Der Postbote nennt „misstrauisch“, also direkt.

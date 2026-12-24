@@ -55,6 +55,23 @@ blocks:
     blocks:
       - type: text
         text: Gibst du eine Stelle mit eigenen Worten wieder, setzt du keine Anführungszeichen und schreibst „vgl.“ (vergleiche) vor die Zeile, zum Beispiel (vgl. Z. 4).
+      - type: single-choice
+        id: zitat-oder-vgl
+        text: Im Text steht „Opa Rudi dreht die Heizung ab“ (Z. 6). Welcher Satz gibt die Stelle mit eigenen Worten richtig wieder?
+        options:
+          - text: Er spart an der Wärme (vgl. Z. 6).
+            correct: true
+            info: Eigene Worte, keine Anführungszeichen, dazu „vgl.“ und die Zeile.
+          - text: Er „spart an der Wärme“ (Z. 6).
+            correct: false
+            info: Anführungszeichen stehen nur um Wörter, die so im Text stehen.
+          - text: Er spart an der Wärme (Z. 6).
+            correct: false
+            info: Ohne „vgl.“ sieht es aus, als stünden diese Wörter im Text.
+          - text: Er spart an der Wärme (vgl.).
+            correct: false
+            info: Die Zeile fehlt.
+        explanation: Zitat in Anführungszeichen mit (Z. …), eigene Worte mit (vgl. Z. …).
       - type: ordering
         id: teile-ordnen
         text: Diese Sätze über Paul sind durcheinandergeraten. Ordne sie nach dem Bauplan.
@@ -102,6 +119,14 @@ blocks:
         text: |
           Bevor du schreibst, hilft der **Schreibfahrplan**: erst Ziel und Adressat, dann Plan, dann Schreiben, dann
           Überarbeiten.
+      - type: table
+        caption: "Der Schreibfahrplan: Was fragst du dich an welcher Station?"
+        header: [Station, Frage]
+        rows:
+          - ["**1 · Ziel und Adressat**", "Für wen schreibe ich, und wozu?"]
+          - ["**2 · Plan**", "Welche Ideen brauche ich, und in welcher Reihenfolge? (Figurenkarte)"]
+          - ["**3 · Schreiben**", "Wie sage ich meinen Plan in Sätzen?"]
+          - ["**4 · Überarbeiten**", "Erfüllt mein Text jede Frage der Checkliste?"]
       - type: vue-component
         id: fahrplan
         component: Schreibfahrplan

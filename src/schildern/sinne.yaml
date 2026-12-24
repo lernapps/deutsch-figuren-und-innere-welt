@@ -11,12 +11,12 @@ blocks:
     title: Womit nimmst du das wahr?
     blocks:
       - type: text
-        text: Ein Bericht sagt, was geschah. Eine **Schilderung** lässt miterleben, wie es war, und spricht dabei die Sinne an.
-      - type: text
         text: |
           Ich kann eine Situation oder Stimmung mit Sinneseindrücken anschaulich schildern.
 
           Dafür sammelst du zuerst, was man an einem Ort wahrnimmt. Dafür gibt es fünf Sinne.
+      - type: text
+        text: Ein Bericht sagt, was geschah. Eine **Schilderung** lässt miterleben, wie es war, und spricht dabei die Sinne an.
       - type: definition
         term: Sinneseindruck
         explanation: Etwas, das du siehst, hörst, riechst, schmeckst oder fühlst.
@@ -103,13 +103,13 @@ blocks:
                 seed: 1,
                 answer:
                   {
-                    zimt: "riechen",
-                    toaster: "hören",
-                    pulli: "fühlen",
-                    finger: "fühlen",
-                    suppe: "schmecken",
-                    saft: "schmecken",
-                    laterne: "sehen",
+                    "zwiebel": "hören",
+                    "sonne": "fühlen",
+                    "toaster": "hören",
+                    "koffer": "riechen",
+                    "anzeige": "sehen",
+                    "kakao": "sehen",
+                    "pulli": "fühlen",
                   },
               },
             ]
@@ -142,9 +142,9 @@ blocks:
           - text: Unter jedem Schritt knirscht der Kies.
             correct: true
             info: "„Knirscht“ beschreibt ein Geräusch."
-          - text: Jeder Kieselstein am Weg ist schneeweiß.
-            correct: false
-            info: "„Schneeweiß“ ist eine Farbe."
+          - text: Hinter dem Zaun kläfft ein kleiner Hund.
+            correct: true
+            info: "„Kläfft“ beschreibt ein Geräusch."
         explanation: Zu hören ist, was ein Wort als Klang beschreibt.
       - type: matching
         id: pausenhof

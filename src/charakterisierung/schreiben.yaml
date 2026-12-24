@@ -58,6 +58,7 @@ blocks:
             right: Zwei Eigenschaften ohne Stelle und Zeile
           - left: Satz 6
             right: Ein Urteil, das nicht als eigene Meinung erkennbar ist
+        distractors: [Falsche Zeilenangabe]
         explanation: Das sind die vier Fragen der Checkliste, je an einem Satz.
       - type: multiple-choice
         id: belege-waehlen
@@ -110,6 +111,17 @@ blocks:
             correct: false
             info: Das sind Angaben zur Figur, aber kein Schluss mit Einschätzung.
         explanation: Im Schluss steht deine begründete Einschätzung, als deine erkennbar.
+      - type: table
+        caption: Deine Figurenkarte zu Mira, als Plan
+        header: [Feld, Stellen]
+        rows:
+          - ["Aussehen", "grüner Pullover, lange Ärmel (Z. 2–3)"]
+          - [
+              "Eigenschaften",
+              "still (Z. 1); Haken auf dem Zettel (Z. 7–8); Steine (Z. 17); fragt trotz Rotwerden (Z. 21–22)",
+            ]
+          - ["Wünsche", "Alles soll noch grün sein (Z. 9)"]
+          - ["Beziehungen", "Frau Aydin (Z. 4–5), Bruder Jaro (Z. 12), Herr Wenzel (Z. 22–24)"]
       - type: open-task
         id: mira-charakterisieren
         task: |
@@ -122,6 +134,7 @@ blocks:
               source: /charakterisierung/aufbau/#bauplan,
             }
           - { text: Jede Eigenschaft hat einen Beleg mit Zeile., source: /charakterisierung/treppe/#prinzip }
+          - { text: "Auch das Äußere und die Beziehungen kommen vor.", source: /charakterisierung/aufbau/#bauplan }
           - { text: Der Text steht im Präsens., kind: form }
           - { text: Der Schluss trennt deine eigene Einschätzung vom Text., source: /charakterisierung/aufbau/#bauplan }
         solution: |
@@ -133,8 +146,9 @@ blocks:
           fehlte ein Haken“ (Z. 8). Sie ist hartnäckig, denn als die Stange zum dritten Mal kippt, holt sie Steine
           (vgl. Z. 17). Trotz ihrer Scheu ist sie mutig: Sie holt tief Luft und fragt Herrn Wenzel um Hilfe (vgl. Z. 22).
 
-          Mira hat ein gutes Verhältnis zu ihrer Nachbarin Frau Aydin, für die sie die Beete gießt (vgl. Z. 4–5). Über
-          Herrn Wenzel heißt es, er sei ein Brummbär (vgl. Z. 19).
+          Mira hat ein gutes Verhältnis zu ihrer Nachbarin Frau Aydin, für die sie die Beete gießt (vgl. Z. 4–5). Ihr
+          Bruder Jaro nimmt die Sache leichter als sie (vgl. Z. 12). Den Nachbarn Herrn Wenzel traut sie sich um Hilfe
+          zu bitten, und er hilft ihr (vgl. Z. 22–24).
 
           Ich finde Mira besonders rücksichtsvoll, weil sie Frau Aydin die umgefallenen Stangen verschweigt, damit
           sie sich keine Sorgen macht (vgl. Z. 28–29).

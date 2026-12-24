@@ -51,7 +51,7 @@ blocks:
         nojs: { file: vor-dem-auftritt }
       - type: open-task
         id: eigener-beleg
-        task: Schreib eine Aussage darüber, wie es Tim oder Nele geht, und belege sie mit einem Zitat und der Zeile. Ein Satz oder zwei.
+        task: Wie geht es Tim am Ende? Schreib eine Aussage darüber und belege sie mit einem Zitat aus den Zeilen 15 bis 19. Ein Satz oder zwei.
         points:
           - text: Die Aussage sagt etwas über Tim oder Nele, das die Stelle zeigt.
             source: /belege/zeile-waehlen/#einstieg
@@ -62,4 +62,4 @@ blocks:
           - text: Ein ganzer Satz mit Begründung (denn …, weil …, das sieht man daran, dass …).
             kind: form
         solution: |
-          Zum Beispiel: Tim ist sehr aufgeregt, denn er „knetete seine Mütze“ (Z. 2). Oder: Nele will Tim helfen, weil sie ihm „die Hand auf die Schulter“ legt (Z. 10).
+          Zum Beispiel: Tim nimmt sich zusammen, denn er „atmete dreimal tief ein“ (Z. 18). Oder: Tim traut sich nun, denn „Dann trat er als Erster auf die Bühne“ (Z. 19).

@@ -173,12 +173,13 @@ onBeforeUnmount(() => huelle?.removeEventListener("explainer-revealed", zeige));
     <p v-if="modus !== 'aussage'" class="beleg-hinweis">{{ texte.scrollen }}</p>
     <p v-if="beleg.length > 1" class="beleg-hinweis">{{ texte.jede }}</p>
     <p class="beleg-credit">{{ credit }}</p>
-    <template v-if="modus === 'zeile'">
+    <template v-if="modus === 'zeile' && (!auswahl || auswahl.includes('keiner'))">
       <button type="button" class="beleg-knopf" :aria-pressed="wahl === 0" @click="waehlen(0)">
         {{ texte.keiner }}
       </button>
       <p class="beleg-stand" aria-live="polite">{{ stand }}</p>
     </template>
+    <p v-else-if="modus === 'zeile'" class="beleg-stand" aria-live="polite">{{ stand }}</p>
     <div v-else class="beleg-angebote" role="radiogroup" :aria-label="auftrag(task, props)">
       <template v-if="modus === 'aussage'">
         <label v-for="id in task.angebote" :key="id" class="beleg-angebot">

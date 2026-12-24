@@ -206,3 +206,11 @@
   absurd: true
   sinne:
     - { sinn: "hören", wort: "schnurrt" }
+- id: "suppedampf"
+  text: "die Suppe dampft"
+  sinne:
+    - { sinn: "sehen", wort: "dampft" }
+- id: "kuchenwarm"
+  text: "der Kuchen ist noch warm"
+  sinne:
+    - { sinn: "fühlen", wort: "warm" }

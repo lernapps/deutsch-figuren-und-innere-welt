@@ -136,7 +136,7 @@ blocks:
           accepted: [{ seed: 1, answer: { "karte-d1": 3, "fehl-zaun": 0, "karte-e": 2, "karte-b": 1 } }]
           rejected: [{ seed: 1, answer: { "karte-d1": 1, "fehl-zaun": 0, "karte-e": 2, "karte-b": 1 } }]
       - type: text
-        text: Jetzt zwei Ketten auf einmal. Zu jeder Deutung gehört ihr eigener Beleg.
+        text: Jetzt zwei Ketten auf einmal. Zu jeder Deutung muss ein Beleg auf der Treppe liegen.
       - type: vue-component
         id: treppe-zwei
         component: Deutungstreppe

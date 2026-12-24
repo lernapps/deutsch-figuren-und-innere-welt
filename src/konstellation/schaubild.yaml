@@ -89,7 +89,17 @@ blocks:
               right: abhängig,
             }
           - { left: "Jan und Enno wollen beide Klassensprecher werden.", right: Rivalen }
+        distractors: [verfeindet, verliebt]
         explanation: Das Signal steht im Satz, etwa „jedes Geheimnis“, „Onkel … Nichte“, „ohne … nicht“ und „beide wollen“.
+      - type: matching
+        id: pfeil-zur-zeile
+        text: In der Seifenkiste steht zu jeder Beziehung eine Stelle. Welche Stelle gehört zu welchem Pfeil?
+        pairs:
+          - { left: Rosa ist abhängig von Herrn Brandt, right: "„Nur er hatte eine Säge und Schrauben“ (Z. 2)" }
+          - { left: Rosa und Jonas sind Rivalen, right: "„Beide wollten ihn, und nur einer konnte ihn holen.“ (Z. 17)" }
+          - { left: Rosa und Aylin sind befreundet, right: "„erzählten die beiden sich alles“ (Z. 13)" }
+        distractors: ["„Rosa nickte sofort.“ (Z. 5)"]
+        explanation: Zu jedem Pfeil gehört eine Stelle, an der die beiden etwas tun, sagen oder voneinander brauchen.
       - type: true-false
         id: richtung
         text: Steht im Schaubild „A ist verliebt in B“, dann ist B auch in A verliebt.

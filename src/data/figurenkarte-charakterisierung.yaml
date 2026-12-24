@@ -35,12 +35,12 @@
     - id: h1
       text: Mira hakt auf einem Zettel ab, welches Beet schon Wasser hatte.
       passend: [gewissenhaft, sorgfältig, ordentlich]
-      falsch: [ängstlich, neugierig, ungeduldig, großzügig]
+      falsch: [misstrauisch, ängstlich, ungeduldig, großzügig]
       grund: Sie prüft bei jedem Beet, ob es wirklich erledigt ist.
     - id: h2
       text: Als die Stange zum dritten Mal kippt, holt Mira Steine und stützt sie ab.
       passend: [hartnäckig, ausdauernd, beharrlich]
-      falsch: [ängstlich, sparsam, leichtsinnig, bequem]
+      falsch: [wütend, sparsam, leichtsinnig, bequem]
       grund: Sie gibt auch nach zwei Fehlschlägen nicht auf.
     - id: h3
       text: Mira schreibt Frau Aydin nichts von den umgefallenen Stangen, damit sie sich keine Sorgen macht.

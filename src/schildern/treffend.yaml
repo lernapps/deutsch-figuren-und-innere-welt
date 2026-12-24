@@ -94,7 +94,14 @@ blocks:
               {
                 seed: 1,
                 answer:
-                  { e25: "passtnicht", e23: "blass", e27: "treffend", e22: "passtnicht", e26: "blass", e28: "blass" },
+                  {
+                    "e25": "passtnicht",
+                    "e23": "blass",
+                    "e27": "treffend",
+                    "e22": "passtnicht",
+                    "e26": "blass",
+                    "e28": "blass",
+                  },
               },
             ]
           rejected:

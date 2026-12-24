@@ -84,15 +84,15 @@
 - id: fehl-wind
   passt: false
   fehler: beleg-anderes
-  zitat: Der Wind hatte in der Nacht die Stangen umgeworfen.
-  zeilen: [11]
+  zitat: Seit Ostern lag ihre Nachbarin, Frau Aydin, im Krankenhaus
+  zeilen: [4]
 - id: fehl-zaun
   passt: false
   fehler: beleg-anderes
-  zitat: Nebenan schaute Herr Wenzel über den Zaun.
-  zeilen: [18]
+  zitat: Sie trug fast immer einen grünen Pullover
+  zeilen: [2]
 - id: fehl-strasse
   passt: false
   fehler: beleg-anderes
-  zitat: In der Straße hieß es, er sei ein Brummbär.
-  zeilen: [19]
+  zitat: sagte ihr Bruder Jaro
+  zeilen: [12]

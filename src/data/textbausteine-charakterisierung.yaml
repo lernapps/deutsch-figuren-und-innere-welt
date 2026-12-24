@@ -12,6 +12,7 @@
   fach: direkt
   saetze:
     - "Alle wussten, dass {a} {b} war."
+    - "Alle in der Klasse fanden {a} {b}."
   woerter:
     a: [Paula, Lina, Emma, Jonas, Malik, Felix]
     b: [hilfsbereit, schüchtern, vergesslich, ehrgeizig, sparsam]
