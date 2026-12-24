@@ -1,0 +1,173 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Mit allen Sinnen
+description: Sinneseindrücke den fünf Sinnen zuordnen und das Wort finden, das den Sinn trägt.
+competencies: [schildern]
+scope: |
+  Die fünf Sinne sehen, hören, riechen, schmecken, fühlen. Ein Sinneseindruck ist etwas, das man mit einem dieser Sinne
+  wahrnimmt. Das Wort, das den Sinn trägt, zeigt, womit man wahrnimmt. Manche Wendungen sprechen zwei Sinne an.
+blocks:
+  - type: section
+    id: einstieg
+    title: Womit nimmst du das wahr?
+    blocks:
+      - type: text
+        text: |
+          Ich kann eine Situation oder Stimmung mit Sinneseindrücken anschaulich schildern.
+
+          Dafür sammelst du zuerst, was man an einem Ort wahrnimmt. Jeder Mensch hat fünf Wege dafür.
+      - type: definition
+        term: Sinneseindruck
+        explanation: Etwas, das du siehst, hörst, riechst, schmeckst oder fühlst.
+      - type: table
+        caption: Die fünf Sinne und je ein Beispiel
+        header: [Sinn, Womit, Beispiel]
+        rows:
+          - [sehen, Augen, "die Schienen **glänzen**"]
+          - [hören, Ohren, "die Bremsen **kreischen**"]
+          - [riechen, Nase, "es **duftet** nach Brezeln"]
+          - [schmecken, Zunge, "der Kaugummi ist **minzig**"]
+          - [fühlen, Haut, "der Griff ist **eisig**"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Suche das **Wort, das den Sinn trägt**, und frag: **Womit nehme ich das wahr?** Nicht das Ding entscheidet. Ein Brot kannst du sehen, riechen oder schmecken: „das **braune** Brot“, „das Brot **duftet**“.
+
+              Manche Wendungen sprechen **zwei Sinne** an: „Die **bunte** Trillerpfeife **schrillt**“ (sehen und hören).
+  - type: section
+    id: beispiel
+    title: Am Bahnsteig
+    blocks:
+      - type: example
+        title: Nur gesehen oder mit vielen Sinnen
+        blocks:
+          - type: text
+            text: |
+              **Mit vielen Sinnen:** Die Bremsen kreischen. Es duftet nach Brezeln, und der eisige Wind fährt mir unter die Jacke.
+
+              **Typischer Fehler:** Am Bahnsteig steht ein Zug. Er ist rot. Daneben stehen Leute. Hier gibt es nur etwas zu **sehen**. Wer das liest, hört und spürt nichts.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: traegerwort
+        text: "„Hinter dem Haus scheppert der Deckel der Tonne.“ Welches Wort trägt den Sinn?"
+        options:
+          - text: Haus
+            correct: false
+            info: Das Wort nennt den Ort. Es sagt nicht, womit du etwas wahrnimmst.
+          - text: Deckel
+            correct: false
+            info: Das Wort nennt ein Ding. Ein Ding kann man auf verschiedene Weise wahrnehmen.
+          - text: scheppert
+            correct: true
+            info: Das Wort sagt, wie es klingt. Du nimmst es mit den Ohren wahr.
+          - text: hinter
+            correct: false
+            info: Das Wort sagt nur, wo etwas ist.
+        explanation: Das Wort, das den Sinn trägt, sagt, womit du etwas wahrnimmst. Meist ist es ein Verb oder ein Adjektiv.
+      - type: text
+        text: Jetzt du. Tippe eine Wendung an und dann den Sinn. Bei zwei Sinnen reicht einer von beiden.
+      - type: vue-component
+        id: sinnesrad
+        component: Sinnesrad
+        props:
+          wendungen: { data: sinneswendungen }
+          texte:
+            aufgabe: Womit nimmst du das wahr? Ordne jede Wendung einem Sinn zu.
+            felder:
+              - { id: sehen, name: sehen, man: sieht man }
+              - { id: hören, name: hören, man: hört man }
+              - { id: riechen, name: riechen, man: riecht man }
+              - { id: schmecken, name: schmecken, man: schmeckt man }
+              - { id: fühlen, name: fühlen, man: fühlt man }
+            vorrat: Wendungen
+            feld: "Feld {name}, Zahl der Wendungen darin: {n}"
+            leer: noch leer
+            gelegt: "„{wendung}“ liegt jetzt bei {feld}."
+            zurueck: "„{wendung}“ ist wieder bei den Wendungen."
+            falsch: "„{wendung}“ passt nicht zu {feld}. Achte auf „{wort}“: Womit nimmst du das wahr, mit Augen, Ohren, Nase, Zunge oder Haut? (Falsch zugeordnet: {n})"
+            unbeantwortet: Ordne erst jede Wendung einem Sinn zu.
+            richtig: Diese Wörter tragen den Sinn
+            erklaerung: "„{wort}“ {man}"
+            und: und
+            oder: oder
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    zimt: "riechen",
+                    toaster: "hören",
+                    pulli: "fühlen",
+                    finger: "fühlen",
+                    suppe: "schmecken",
+                    saft: "schmecken",
+                    laterne: "sehen",
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    zimt: "hören",
+                    toaster: "hören",
+                    pulli: "fühlen",
+                    finger: "fühlen",
+                    suppe: "schmecken",
+                    saft: "schmecken",
+                    laterne: "sehen",
+                  },
+              },
+            ]
+      - type: multiple-choice
+        id: hoeren-finden
+        text: In welchen Sätzen gibt es etwas zu hören? Kreuze alle an.
+        options:
+          - text: Die Schaukel am Spielplatz ächzt im Takt.
+            correct: true
+            info: "„Ächzt“ beschreibt ein Geräusch."
+          - text: Die Schaukel am Spielplatz hängt schief.
+            correct: false
+            info: "„Hängt schief“ kann man nur sehen oder fühlen, ein Ton kommt nicht vor."
+          - text: Unter jedem Schritt knirscht der Kies.
+            correct: true
+            info: "„Knirscht“ beschreibt ein Geräusch."
+          - text: Jeder Kieselstein am Weg ist schneeweiß.
+            correct: false
+            info: "„Schneeweiß“ ist eine Farbe."
+        explanation: Zu hören ist, was ein Wort als Klang beschreibt.
+      - type: matching
+        id: pausenhof
+        text: Auf dem Pausenhof. Welcher Sinn gehört zu welchem Satz?
+        pairs:
+          - { left: Der Asphalt flimmert über dem Boden., right: sehen }
+          - { left: Ein Ball knallt gegen die Wand., right: hören }
+          - { left: Aus der Mensa weht Zwiebeldunst herüber., right: riechen }
+          - { left: Mein Apfel ist herrlich säuerlich., right: schmecken }
+          - { left: Die Bank brennt an meinen Beinen., right: fühlen }
+        explanation: "„Flimmert“ sieht man, „knallt“ hört man, „Dunst“ riecht man, „säuerlich“ schmeckt man, „brennt an den Beinen“ fühlt man."
+      - type: single-choice
+        id: sinn-fehlt
+        text: "„Am Lagerfeuer flackern die Flammen. Das Holz knackt. Es riecht nach Rauch.“ Welcher Satz bringt einen neuen Sinn dazu?"
+        options:
+          - text: Die Funken leuchten im Dunkeln rot.
+            correct: false
+            info: Funken sehen gehört zum Sehen, und das kommt mit den Flammen schon vor.
+          - text: Meine Wangen glühen von der Hitze.
+            correct: true
+            info: Die Hitze auf der Haut ist Fühlen. Das fehlte noch.
+          - text: Der Qualm riecht würzig nach Kiefern.
+            correct: false
+            info: Riechen kommt mit dem Rauch schon vor.
+          - text: Ein Ast bricht laut in der Glut.
+            correct: false
+            info: Hören kommt mit dem Knacken schon vor.
+        explanation: Zähle erst die Sinne, die schon da sind. Sehen, hören und riechen stehen im Text.

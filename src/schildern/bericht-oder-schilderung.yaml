@@ -1,0 +1,145 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Bericht oder Schilderung
+description: Unterscheiden, ob ein Satz nur sagt, was geschah, oder miterleben lässt, wie es war.
+competencies: [schildern]
+scope: |
+  Ein Bericht sagt, was geschah, wer, wann und wo. Eine Schilderung lässt miterleben, wie es war, mit
+  Sinneseindrücken. Die Miterleben-Probe fragt: Kann ich etwas sehen, hören, riechen, schmecken oder fühlen, oder
+  erfahre ich nur, was geschah? Ein Gefühl nur zu benennen reicht nicht.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was geschah oder wie war es?
+    blocks:
+      - type: text
+        text: |
+          Ich kann eine Schilderung von einem Bericht unterscheiden.
+
+          Der **Bericht** sagt, was geschah. Die **Schilderung** lässt miterleben, wie es war. Beide können dasselbe Ereignis erzählen.
+      - type: definition
+        term: Schilderung
+        explanation: Ein Text, der einen Augenblick oder eine Stimmung mit Sinneseindrücken beschreibt, sodass andere sie miterleben. Die Handlung tritt zurück.
+      - type: note
+        title: Die Miterleben-Probe
+        blocks:
+          - type: text
+            text: |
+              Frag bei jedem Satz: **Kann ich etwas sehen, hören, riechen, schmecken oder fühlen?** Oder erfahre ich nur, wer wann was tat?
+
+              Ein Adjektiv allein macht noch keine Schilderung: „ein **großer** Bus“ lässt dich wenig erleben. Und „Es war toll“ nennt nur ein Urteil.
+  - type: section
+    id: beispiel
+    title: An der Haltestelle
+    blocks:
+      - type: table
+        caption: Derselbe Morgen in zwei Fassungen
+        header: [Bericht, Schilderung]
+        rows:
+          - ["Um halb acht kam der Bus.", "Zischend klappt die Tür auf, und warme, dumpfe Luft schlägt mir entgegen."]
+      - type: example
+        title: Ein typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              „Ich stand an der Haltestelle und dann kam der Bus und dann stieg ich ein. Es war sehr ungemütlich.“
+
+              Hier werden Handlungen aufgezählt. „Sehr ungemütlich“ nennt nur das Gefühl. **Besser** zeigst du, woran man es merkt: „Der Regen läuft mir in den Kragen.“
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: paare-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-schildern }
+          auswahl: bs-1,bs-2,bs-3,bs-4,bs-5
+          anzahl: 6
+          texte:
+            karte: Wohin gehört jeder Satz?
+            falsch: "„{karte}“ passt noch nicht zu {gewaehlt}. {hinweis} (Falsch zugeordnet: {n})"
+            unbeantwortet: Ordne erst jeden Satz zu.
+            grenzfall: Was die Sätze dich miterleben lassen
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    b41: "bericht",
+                    s41: "schilderung",
+                    b43: "bericht",
+                    s42: "schilderung",
+                    s43: "schilderung",
+                    b42: "bericht",
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    b41: "schilderung",
+                    s41: "schilderung",
+                    b43: "bericht",
+                    s42: "schilderung",
+                    s43: "schilderung",
+                    b42: "bericht",
+                  },
+              },
+            ]
+      - type: matching
+        id: paare-finden
+        text: Welche Schilderung erzählt von demselben wie der Bericht?
+        pairs:
+          - {
+              left: Der Kuchen war fertig.,
+              right: "Goldbraun wölbt sich der Teig, und süßer Dampf steigt mir ins Gesicht.",
+            }
+          - {
+              left: Die Fahrt ging los.,
+              right: "Der Motor brummt unter meinem Sitz, und Häuser ziehen am Fenster vorbei.",
+            }
+          - { left: Das Licht ging aus., right: "Plötzlich ist es schwarz, und ich höre nur noch mein eigenes Atmen." }
+          - {
+              left: Wir kamen auf dem Gipfel an.,
+              right: "Der Wind zerrt an meiner Mütze, und tief unten glitzern winzige Dächer.",
+            }
+        explanation: Die Berichte nennen das Ereignis. Die Schilderungen lassen dich sehen, hören, riechen und fühlen, was dabei war.
+      - type: single-choice
+        id: schilderung-waehlen
+        text: "Der Bericht lautet: „Die Sporthalle war nach dem Turnier leer.“ Welcher Satz schildert diesen Augenblick?"
+        options:
+          - text: Nach dem großen Turnier war die ganze Halle am Abend völlig leer.
+            correct: false
+            info: Mehr Angaben, aber nichts zum Miterleben. Du erfährst nur, wann die Halle leer war.
+          - text: Es war ein seltsames Gefühl, in der leeren Halle nach dem Turnier zu stehen.
+            correct: false
+            info: "„Seltsames Gefühl“ nennt das Gefühl nur. Was man wahrnimmt, fehlt."
+          - text: Ich ging durch die Halle, räumte die Bälle weg und machte das Licht aus.
+            correct: false
+            info: Eine Reihe von Handlungen. Die Miterleben-Probe findet keinen Eindruck.
+          - text: Ein einzelner Ball rollt quietschend aus, und es riecht noch nach Schweiß.
+            correct: true
+            info: Du hörst den Ball und riechst die Halle.
+        explanation: Mehr Wörter oder ein benanntes Gefühl reichen nicht. Entscheidend ist, was du miterlebst.
+      - type: multiple-choice
+        id: miterleben-finden
+        text: Welche Sätze bestehen die Miterleben-Probe? Kreuze alle an.
+        options:
+          - text: Am Donnerstag besuchte unsere Klasse ein großes Museum in der Stadt.
+            correct: false
+            info: "„Großes“ ist ein Adjektiv, aber du erfährst nur, wer wann wohin ging."
+          - text: Unsere Schritte hallen, und von den Vitrinen blinkt kaltes Licht herüber.
+            correct: true
+            info: Du hörst die Schritte und siehst das Licht.
+          - text: Der Besuch im Museum war wirklich spannend und hat allen sehr gefallen.
+            correct: false
+            info: Das ist ein Urteil. Es zeigt nicht, woran man die Spannung merkt.
+          - text: Die alte Ritterrüstung riecht nach Metall, und das Glas ist eiskalt an der Stirn.
+            correct: true
+            info: Du riechst das Metall und fühlst die Kälte.
+        explanation: Die Probe fragt nach Eindrücken, nicht nach Urteilen oder Zeitangaben.

@@ -2,6 +2,8 @@
 title: Das brauchst du hier
 description: Kurz wiederholt, was du vor den Textbelegen kannst.
 recap: deutsch/kernaussagen-wiedergeben
+recapTitles:
+  deutsch/kernaussagen-wiedergeben: Kernaussagen wiedergeben
 scope: |
   Kurz wiederholt: die wichtigsten Aussagen eines Textes in eigenen Worten wiedergeben. Nichts Neues.
 blocks:
