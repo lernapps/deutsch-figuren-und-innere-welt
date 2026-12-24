@@ -22,7 +22,7 @@
     - { id: ch-k3, text: "Ich ordne meine Notizen: erst Äußeres, dann Verhalten, dann Beziehungen.", stationen: [2] }
     - { id: ch-k4, text: "Ich schreibe die Einleitung mit Titel, Autorin oder Autor und Figur.", stationen: [3] }
     - { id: ch-k5, text: "Ich schreibe jede Eigenschaft mit ihrem Zitat und der Zeile auf.", stationen: [3] }
-    - { id: ch-k6, text: "Ich ändere ein „war“ in „ist“.", stationen: [4] }
+    - { id: ch-k6, text: "Ich ändere ein ‚war‘ in ‚ist‘.", stationen: [4] }
     - { id: ch-k7, text: "Ich prüfe, ob jede Eigenschaft eine Zeile hat.", stationen: [4] }
 - id: monolog
   name: Innerer Monolog
@@ -45,8 +45,8 @@
     - { id: mo-k2, text: "Ich notiere Gedanken, Gefühle und Ziele auf der Rückseite der Karte.", stationen: [2] }
     - { id: mo-k3, text: "Ich überlege, was die Figur in diesem Augenblick noch nicht wissen kann.", stationen: [2] }
     - { id: mo-k4, text: "Ich lasse die Figur in der Ich-Form mit sich selbst sprechen.", stationen: [3] }
-    - { id: mo-k5, text: "Ich breche einen Satz ab, als die Figur erschrickt.", stationen: [3] }
-    - { id: mo-k6, text: "Ich streiche „dachte ich“ aus meinem Text.", stationen: [4] }
+    - { id: mo-k5, text: "Ich breche einen Satz ab, wenn die Figur erschrickt.", stationen: [3] }
+    - { id: mo-k6, text: "Ich streiche ‚dachte ich‘ aus meinem Text.", stationen: [4] }
     - { id: mo-k7, text: "Ich lese meinen Monolog laut vor und höre, ob er nach der Figur klingt.", stationen: [4] }
 - id: schilderung
   name: Schilderung
@@ -74,5 +74,5 @@
         stationen: [3],
       }
     - { id: sc-k5, text: "Ich vergleiche das Rascheln der Blätter mit etwas, das man kennt.", stationen: [3, 4] }
-    - { id: sc-k6, text: "Ich ersetze „schön“ durch ein treffenderes Wort.", stationen: [4] }
+    - { id: sc-k6, text: "Ich ersetze ‚schön‘ durch ein treffenderes Wort.", stationen: [4] }
     - { id: sc-k7, text: "Ich prüfe, ob ich überall in derselben Zeitform schreibe.", stationen: [4] }

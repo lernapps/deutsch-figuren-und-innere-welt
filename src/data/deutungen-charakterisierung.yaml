@@ -21,7 +21,7 @@
 - id: steine-b
   kette: hartnaeckig
   stufe: 1
-  text: Als eine Stange wieder umkippt, sucht Mira einen neuen Weg.
+  text: Als eine Stange wieder umkippt, holt Mira Steine und stützt sie ab.
 - id: steine-e
   kette: hartnaeckig
   stufe: 2

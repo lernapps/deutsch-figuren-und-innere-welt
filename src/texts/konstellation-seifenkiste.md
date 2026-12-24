@@ -7,7 +7,7 @@ licence: CC-BY-4.0
 ---
 Am Samstag stand Mira früh vor der Werkstatt
 von Herrn Brandt. Nur er hatte eine Säge und Schrauben,
-und ohne seine Werkbank wurde ihre Seifenkiste nie fertig.
+und ohne seine Werkbank würde ihre Seifenkiste nie fertig.
 „Samstags darfst du“, brummte er. „Danach fegst du.“
 Mira nickte sofort. Was blieb ihr anderes übrig?
 
@@ -25,7 +25,7 @@ Dann rollte draußen Jonas mit seiner neuen Kiste vorbei.
 „Das werden wir ja sehen!“, rief Mira zurück.
 Beide wollten ihn, und nur einer konnte ihn holen.
 Aylin wurde rot, als Jonas zu ihr herübersah.
-In ihr Heft hatte sie heimlich ein J mit einem Herz gemalt.
+In ihr Heft hatte sie heimlich ein J mit einem Herzen gemalt.
 „Sag ihm bloß nichts“, flüsterte sie.
 
 Am Abend stürmte Miras kleiner Bruder Paul herein.

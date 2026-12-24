@@ -88,7 +88,9 @@ const erklaerungen = computed(() =>
         <strong>{{ texte.grenzfall }}</strong>
       </p>
       <ul>
-        <li v-for="k in erklaerungen" :key="k.id">„{{ zitat(k.text) }}“ {{ k.grenzfall }}</li>
+        <li v-for="k in erklaerungen" :key="k.id">
+          {{ k.text.includes("„") ? zitat(k.text) : `„${zitat(k.text)}“` }}<br />{{ k.grenzfall }}
+        </li>
       </ul>
     </div>
   </div>

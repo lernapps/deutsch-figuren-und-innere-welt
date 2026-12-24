@@ -13,23 +13,23 @@ blocks:
         text: |
           Ich kann eine eigene Aussage mit Zitat und Zeilenangabe aufschreiben.
 
-          Ein Beleg im Satz hat drei Teile: deine **Aussage**, das **Zitat** in Anführungszeichen und die **Zeile** in Klammern. Zum Beispiel: Nele bereitet den Auftritt mit vor, denn sie „ordnete … die Kostüme“ (Z. 3).
+          Ein Beleg im Satz hat drei Teile: deine **Aussage**, das **Zitat** in Anführungszeichen und die **Zeile** in Klammern. Zum Beispiel: Nele bereitet den Auftritt mit vor, denn neben Tim „ordnete Nele die Kostüme“ (Z. 3).
 
-          Das Zitat schreibst du genau so ab, wie es im Text steht. Lässt du Wörter weg, setzt du drei Punkte …
+          Das Zitat schreibst du genau so ab, wie es im Text steht. Hier übst du das Zitat. Später darfst du eine Stelle auch mit eigenen Worten wiedergeben, dann schreibst du (vgl. Z. …).
       - type: single-choice
         id: schreibweise
         text: Welcher Satz belegt richtig?
         options:
-          - text: Nele ist nicht allein, denn Tim sitzt auf einer Kiste (Z. 2).
+          - text: Tim ist unruhig, denn er knetet seine Mütze (Z. 2).
             correct: false
             info: Hier fehlt das Zitat. Ohne Anführungszeichen sieht man nicht, was aus dem Text stammt.
-          - text: Tim wartet, denn er „saß auf einer Kiste“ (Z. 2).
+          - text: Tim ist unruhig, denn er „knetete seine Mütze“ (Z. 2).
             correct: true
             info: Aussage, wörtliches Zitat in Anführungszeichen und Zeile in Klammern.
-          - text: Tim wartet, denn er „sitzt auf einem Karton“ (Z. 2).
+          - text: Tim ist unruhig, denn er „drückte seine Kappe“ (Z. 2).
             correct: false
             info: Im Text steht etwas anderes. Ein Zitat ändert keine Wörter.
-          - text: Tim wartet, denn er „saß auf einer Kiste“.
+          - text: Tim ist unruhig, denn er „knetete seine Mütze“.
             correct: false
             info: Die Zeilenangabe fehlt. So findet niemand die Stelle.
         explanation: Zitat in Anführungszeichen, unverändert, dahinter die Zeile. Der Satzpunkt steht nach der Klammer.
@@ -57,7 +57,7 @@ blocks:
         id: eigener-beleg
         task: Schreib eine Aussage darüber, wie es Tim oder Nele geht, und belege sie mit einem Zitat und der Zeile. Ein Satz oder zwei.
         points:
-          - text: Die Aussage sagt etwas über Tim oder Nele, das man an der Stelle sehen kann.
+          - text: Die Aussage sagt etwas über Tim oder Nele, das die Stelle zeigt.
             source: /belege/zeile-waehlen/#einstieg
           - text: Das Zitat steht genau so im Text und in Anführungszeichen.
             source: /belege/selbst-belegen/#einstieg

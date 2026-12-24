@@ -114,14 +114,14 @@ blocks:
         explanation: Ein guter Anfang steht mitten im Augenblick und bleibt bei dem, was die Figur wissen kann.
       - type: multiple-choice
         id: ueberarbeiten
-        text: "Entwurf: (A) Mein Gesicht glüht. (B) Ich sah die Zeichnung an. (C) Kemal zeigt das sonst niemandem! (D) „Was jetzt?“, frage ich mich. Welche zwei Sätze musst du überarbeiten?"
+        text: "Entwurf: (A) Mein Gesicht glüht. (B) Die Tür quietschte und ich erschrak. (C) Kemal zeigt das sonst niemandem! (D) „Was jetzt?“, frage ich mich. Welche zwei Sätze musst du überarbeiten?"
         options:
           - text: Satz A
             correct: false
             info: Ich-Form, Präsens, und Jule wird heiß.
           - text: Satz B
             correct: true
-            info: Das Ansehen wird in der Vergangenheit berichtet. Im Monolog klingt es etwa nach „Das bin ja ich!“.
+            info: Was jetzt geschieht, steht hier in der Vergangenheit. Im Monolog klingt es etwa nach „Die Tür!“.
           - text: Satz C
             correct: false
             info: Präsens, ein Ausruf, und Jule weiß das aus der Geschichte.
@@ -138,4 +138,4 @@ blocks:
           - { text: "Jeder Gedanke passt zu dem, was Jule weiß und fühlt.", source: /monolog/rueckseite/#beispiel }
           - { text: Es gibt keinen Redebegleitsatz wie „sagte sie“., source: /monolog/merkmale/#einstieg }
         solution: |
-          Das bin ja ich! Mein Zopf, mein Stirnband. „So will ich auch einmal springen“ … Meint Kemal wirklich mich? Mein Gesicht glüht. Die Tür! Und ich halte sein Heft in der Hand. Schnell zurück damit? Nein, das sieht er doch. Gestern hat er es sogar vor dem Trainer weggezogen. Hoffentlich denkt er nicht, ich schnüffle in seinen Sachen. Ganz ruhig. Ich halte es ihm hin und sage, dass es von allein aufgeklappt ist. Und dass die Zeichnung … ja, was eigentlich?
+          Das bin ja ich! Mein Zopf, mein Stirnband. Meint Kemal wirklich mich? Mein Gesicht glüht. Die Tür! Und ich halte sein Heft in der Hand. Schnell zurück damit? Nein, das sieht er doch. Gestern hat er es sogar vor dem Trainer weggezogen … Ganz ruhig, ich halte es ihm einfach hin.

@@ -15,7 +15,7 @@ blocks:
     caption: Die vier Felder der Figurenkarte
     header: [Feld, Frage]
     rows:
-      - [Aussehen, Was kann man sehen oder hören?]
+      - [Aussehen, Wie sieht sie aus?]
       - [Eigenschaften, Wie ist die Figur?]
       - [Wünsche, "Was will sie, was hofft oder fürchtet sie?"]
       - [Beziehungen, Zu wem steht sie wie?]
@@ -31,7 +31,7 @@ blocks:
         haupt: Hauptfigur
         neben: Nebenfigur
         felder:
-          - { id: aussehen, name: Aussehen, frage: "Was kann man sehen oder hören?", zeichen: "◼" }
+          - { id: aussehen, name: Aussehen, frage: "Wie sieht sie aus?", zeichen: "◼" }
           - { id: eigenschaften, name: Eigenschaften, frage: "Wie ist die Figur?", zeichen: "●" }
           - { id: wuensche, name: Wünsche, frage: "Was will sie?", zeichen: "★" }
           - { id: beziehungen, name: Beziehungen, frage: "Zu wem steht sie wie?", zeichen: "⇄" }

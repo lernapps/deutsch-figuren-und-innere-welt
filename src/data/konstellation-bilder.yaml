@@ -42,13 +42,13 @@
     - { von: sohn, zu: frau, arten: [befreundet, verliebt], zeile: 8, freiwillig: true, egal: true }
 - id: nachher
   titel: Nachher
-  auftrag: "Nachher (ab Z. 28): Wie gehen sie jetzt miteinander um?"
+  auftrag: "Nachher (ab Z. 28): Wie gehen sie jetzt miteinander um? „Befreundet“ heißt hier: Sie gehen gut miteinander um."
   arten: [befreundet, verfeindet, verliebt, abhaengig, rivalen]
   figuren:
     - { id: opa, name: Großvater, vonName: vom Großvater }
     - { id: sohn, name: Sohn, vonName: vom Sohn }
     - { id: frau, name: Junge Frau, vonName: von der jungen Frau }
   pfeile:
-    - { von: opa, zu: sohn, arten: [befreundet, abhaengig], zeile: 30, wandel: true }
-    - { von: opa, zu: frau, arten: [befreundet, abhaengig], zeile: 31, wandel: true }
+    - { von: opa, zu: sohn, arten: [befreundet], zeile: 30, wandel: true }
+    - { von: opa, zu: frau, arten: [befreundet], zeile: 31, wandel: true }
     - { von: sohn, zu: frau, arten: [befreundet, verliebt], zeile: 28, freiwillig: true, egal: true }

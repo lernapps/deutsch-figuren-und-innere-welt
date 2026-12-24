@@ -14,7 +14,7 @@ blocks:
         text: |
           Ich kann eine Situation oder Stimmung mit Sinneseindrücken anschaulich schildern.
 
-          Dafür sammelst du zuerst, was man an einem Ort wahrnimmt. Jeder Mensch hat fünf Wege dafür.
+          Dafür sammelst du zuerst, was man an einem Ort wahrnimmt. Dafür gibt es fünf Sinne.
       - type: definition
         term: Sinneseindruck
         explanation: Etwas, das du siehst, hörst, riechst, schmeckst oder fühlst.
@@ -88,7 +88,7 @@ blocks:
             leer: noch leer
             gelegt: "„{wendung}“ liegt jetzt bei {feld}."
             zurueck: "„{wendung}“ ist wieder bei den Wendungen."
-            falsch: "„{wendung}“ passt nicht zu {feld}. Achte auf „{wort}“: Womit nimmst du das wahr, mit Augen, Ohren, Nase, Zunge oder Haut? (Falsch zugeordnet: {n})"
+            falsch: "„{wendung}“ passt nicht zum Feld „{feld}“. Achte auf „{wort}“: Womit nimmst du das wahr, mit Augen, Ohren, Nase, Zunge oder Haut? (Falsch zugeordnet: {n})"
             unbeantwortet: Ordne erst jede Wendung einem Sinn zu.
             richtig: Diese Wörter tragen den Sinn
             erklaerung: "„{wort}“ {man}"
@@ -148,7 +148,7 @@ blocks:
         id: pausenhof
         text: Auf dem Pausenhof. Welcher Sinn gehört zu welchem Satz?
         pairs:
-          - { left: Der Asphalt flimmert über dem Boden., right: sehen }
+          - { left: Die Luft flimmert über dem Asphalt., right: sehen }
           - { left: Ein Ball knallt gegen die Wand., right: hören }
           - { left: Aus der Mensa weht Zwiebeldunst herüber., right: riechen }
           - { left: Mein Apfel ist herrlich säuerlich., right: schmecken }

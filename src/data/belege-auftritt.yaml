@@ -97,8 +97,8 @@
   art: "keiner"
   aussage: "Nele ist Tims Schwester."
   zeilen: []
-  grund: "Steht irgendwo, wie die beiden verwandt sind?"
-  loesung: "Der Text sagt nicht, wie die beiden verwandt sind."
+  grund: "Steht irgendwo, ob die beiden verwandt sind?"
+  loesung: "Der Text sagt nicht, ob die beiden verwandt sind."
 - id: "ungern"
   modus: "zeile"
   art: "keiner"
@@ -116,7 +116,7 @@
 - id: "a5"
   modus: "aussage"
   zeile: 5
-  richtig: "Tim ist mit seinen Gedanken woanders."
+  richtig: "Tim ist in sich gekehrt."
   falsch: ["Nele will Tim Mut machen.", "Tim kann seinen Text auswendig.", "Tim freut sich auf den Auftritt."]
   grund: "Frag: Was tut Tim hier, und was tut er nicht?"
 - id: "a8"
@@ -213,7 +213,7 @@
   loesung: "Die Stelle trägt die Aussage, sie steht aber in Zeile 19."
 - id: "p8"
   modus: "pruefen"
-  aussage: "Tim ist mit seinen Gedanken woanders."
+  aussage: "Tim ist in sich gekehrt."
   zitat: "Tim nickte, aber er sah nicht hoch"
   zeile: 5
   angabe: 4

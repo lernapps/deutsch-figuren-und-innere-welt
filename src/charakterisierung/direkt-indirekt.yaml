@@ -68,7 +68,7 @@ blocks:
           anzahl: 6
           texte:
             karte: Wie erfährst du die Eigenschaft in jedem Satz?
-            falsch: "„{karte}“ passt nicht zu {gewaehlt}. {hinweis} So viele Karten liegen falsch: {n}."
+            falsch: "Diese Karte passt nicht in das Fach „{gewaehlt}“: {karte}. {hinweis} So viele Karten liegen falsch: {n}."
             unbeantwortet: Wähle bei jeder Karte ein Fach.
             grenzfall: Gut unterschieden. Diese Karten waren knifflig.
         examples:

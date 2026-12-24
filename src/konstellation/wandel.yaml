@@ -135,7 +135,7 @@ blocks:
                   - { von: frau, zu: opa, art: verfeindet }
                   - { von: sohn, zu: frau, art: befreundet }
                 nachher:
-                  - { von: opa, zu: sohn, art: abhaengig }
+                  - { von: opa, zu: sohn, art: befreundet }
                   - { von: opa, zu: frau, art: befreundet }
           rejected:
             - answer:

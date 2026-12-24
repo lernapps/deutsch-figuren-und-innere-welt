@@ -11,7 +11,7 @@
       }
     - {
         id: d2,
-        text: "Ob er gesehen hat, dass das Heft offen ist?",
+        text: "Was, wenn er gleich sieht, dass das Heft offen ist?",
         feld: gedanken,
         grund: "Jule stellt sich eine Frage und überlegt.",
       }

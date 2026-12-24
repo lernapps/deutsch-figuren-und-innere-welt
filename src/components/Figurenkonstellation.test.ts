@@ -89,7 +89,11 @@ test("typische Fehler bekommen eigene Rückmeldungen, ohne die Lösung zu nennen
 });
 
 test("Wandel: gleiche Pfeile vorher und nachher gelten nicht", () => {
+  // Eigene Kopie der Bilder, in der „abhängig“ in beiden gilt: sonst scheitert die gleiche Antwort schon an der Art.
   const p = props("vorher,nachher");
+  for (const bild of (p.bilder = structuredClone(bilder))) {
+    if (bild.id === "nachher") for (const x of bild.pfeile) if (x.wandel) x.arten = [...x.arten, "abhaengig"];
+  }
   const t = generate(1, p);
   const gleich = [
     { von: "opa", zu: "sohn", art: "abhaengig" },

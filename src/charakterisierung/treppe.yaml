@@ -113,23 +113,23 @@ blocks:
             zeileKurz: "Z. {zeile}"
             zeilenKurz: "Z. {von}–{bis}"
             stufe: "Stufe {stufe} {name}, {n} Bausteine"
-            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
-            zurueck: "„{karte}“ liegt wieder bei den Bausteinen."
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Wieder bei den Bausteinen: {karte}"
             unbeantwortet: Lege erst jeden Baustein auf eine Stufe oder auf „passt nicht“.
             meldungen:
-              deutungAlsBeobachtung: "„{baustein}“ liegt auf {stufe}. Steht das so im Text, oder schließt du es? Lies Zeile {zeile}."
-              obenBeobachtung: "„{baustein}“ liegt auf {stufe}. Das steht so im Text (Zeile {zeile}). Du schließt hier noch nichts."
-              belegVerlegt: "„{baustein}“ liegt auf {stufe}. Ein Zitat mit Zeile zeigt, wo etwas steht."
-              keinBeleg: "„{baustein}“ liegt auf {stufe}. Ein Beleg ist ein Zitat mit Zeile. Dieser Satz zeigt keine Stelle."
-              deutungTief: "„{baustein}“ liegt auf {stufe}. Das gehört höher."
-              hypotheseTief: "„{baustein}“ liegt auf {stufe}. Das gilt für den ganzen Text."
-              zuHoch: "„{baustein}“ liegt auf {stufe}. Das gilt nur für diese Stelle."
-              passtDoch: "„{baustein}“ liegt bei „{stufe}“. Lies Zeile {zeile}: Gibt es dafür nicht doch eine Stufe?"
-              belegAnderes: "„{baustein}“ liegt auf {stufe}. Diese Stelle zeigt nichts, was zu den anderen Bausteinen passt. Lies sie noch einmal."
-              ohneGrundlage: "„{baustein}“ liegt auf {stufe}. Dafür findest du keine Zeile im Text."
-              nacherzaehlung: "„{baustein}“ liegt auf {stufe}. Das erzählt nur nach, was passiert. Eine Deutung sagt, was es bedeutet."
-              hypotheseEng: "„{baustein}“ liegt auf {stufe}. Das gilt nur für eine Stelle."
-              fehltBeleg: "Unter „{baustein}“ fehlt noch der Beleg. Ohne Stelle mit Zeile trägt die Deutung nicht."
+              deutungAlsBeobachtung: "Auf {stufe} liegt: {baustein} – Steht das so im Text, oder schließt du es? Lies Zeile {zeile}."
+              obenBeobachtung: "Auf {stufe} liegt: {baustein} – Das steht so im Text (Zeile {zeile}). Du schließt hier noch nichts."
+              belegVerlegt: "Auf {stufe} liegt: {baustein} – Ein Zitat mit Zeile zeigt, wo etwas steht."
+              keinBeleg: "Auf {stufe} liegt: {baustein} – Ein Beleg ist ein Zitat mit Zeile. Dieser Satz zeigt keine Stelle."
+              deutungTief: "Auf {stufe} liegt: {baustein} – Das gehört höher."
+              hypotheseTief: "Auf {stufe} liegt: {baustein} – Das gilt für den ganzen Text."
+              zuHoch: "Auf {stufe} liegt: {baustein} – Das gilt nur für diese Stelle."
+              passtDoch: "Bei „{stufe}“ liegt: {baustein} – Lies Zeile {zeile}: Gibt es dafür nicht doch eine Stufe?"
+              belegAnderes: "Auf {stufe} liegt: {baustein} – Diese Stelle zeigt nichts, was zu den anderen Bausteinen passt. Lies sie noch einmal."
+              ohneGrundlage: "Auf {stufe} liegt: {baustein} – Dafür findest du keine Zeile im Text."
+              nacherzaehlung: "Auf {stufe} liegt: {baustein} – Das erzählt nur nach, was passiert. Eine Deutung sagt, was es bedeutet."
+              hypotheseEng: "Auf {stufe} liegt: {baustein} – Das gilt nur für eine Stelle."
+              fehltBeleg: "Hier fehlt noch der Beleg: {baustein} – Ohne Stelle mit Zeile trägt die Deutung nicht."
         examples:
           accepted: [{ seed: 1, answer: { "karte-d1": 3, "fehl-zaun": 0, "karte-e": 2, "karte-b": 1 } }]
           rejected: [{ seed: 1, answer: { "karte-d1": 1, "fehl-zaun": 0, "karte-e": 2, "karte-b": 1 } }]
@@ -215,7 +215,7 @@ blocks:
             haupt: Hauptfigur
             neben: Nebenfigur
             felder:
-              - { id: aussehen, name: Aussehen, frage: Was kann man sehen?, zeichen: "◼" }
+              - { id: aussehen, name: Aussehen, frage: Wie sieht sie aus?, zeichen: "◼" }
               - { id: eigenschaften, name: Eigenschaften, frage: Wie ist sie?, zeichen: "●" }
               - { id: wuensche, name: Wünsche, frage: Was will sie?, zeichen: "★" }
               - { id: beziehungen, name: Beziehungen, frage: Zu wem steht sie wie?, zeichen: "⇄" }

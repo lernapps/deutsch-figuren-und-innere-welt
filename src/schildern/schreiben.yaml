@@ -15,7 +15,7 @@ blocks:
         text: |
           Ich kann eine Situation so schildern, dass andere sie miterleben.
 
-          Du schreibst wie bei einer Fahrt mit vier Haltestellen. Die Handlung tritt zurück: Ein Augenblick genügt.
+          Du schreibst wie bei einer Fahrt mit vier Stationen. Die Handlung tritt zurück: Ein Augenblick genügt.
       - type: vue-component
         component: SchreibfahrplanAnzeige
         props:
@@ -76,7 +76,7 @@ blocks:
           auswahl: schilderung
           anzahl: 5
           texte:
-            aufgabe: An welche Haltestelle gehört jeder Schritt? Tippe eine Karte an und dann die Haltestelle.
+            aufgabe: An welche Station gehört jeder Schritt? Tippe eine Karte an und dann die Station.
             anlass: Anlass
             adressat: Adressat
             schreibform: Schreibform
@@ -86,12 +86,12 @@ blocks:
               - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
               - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
             vorrat: Schritte
-            station: "Haltestelle {nr}, {name}, darauf {n} Karten"
+            station: "Station {nr}, {name}, darauf {n} Karten"
             leer: noch leer
             gelegt: "Gelegt an {ziel}: {karte}"
             zurueck: "Wieder bei den Schritten: {karte}"
-            falsch: "Dieser Schritt passt nicht zur Haltestelle {gewaehltNr}: {karte} Dort fragst du: {gewaehltFrage} Beantwortet dieser Schritt das?"
-            unbeantwortet: Lege erst jede Karte an eine Haltestelle.
+            falsch: "Dieser Schritt passt nicht zur Station {gewaehltNr}: {karte} Dort fragst du: {gewaehltFrage} Beantwortet dieser Schritt das?"
+            unbeantwortet: Lege erst jede Karte an eine Station.
         examples:
           accepted: [{ seed: 1, answer: { sc-k2: 2, sc-k3: 2, sc-k1: 1, sc-k7: 4, sc-k4: 3 } }]
           rejected: [{ seed: 1, answer: { sc-k2: 1, sc-k3: 2, sc-k1: 1, sc-k7: 4, sc-k4: 3 } }]
