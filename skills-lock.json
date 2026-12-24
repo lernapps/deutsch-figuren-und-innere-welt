@@ -56,6 +56,27 @@
       "sourceType": "node_modules",
       "version": "0.27.1"
     },
+    "lernapps-explainer": {
+      "computedHash": "ac7432ce7a5d6aa99b29819e047ef71eae85c0c8194bddd658d18b4ff28a6e93",
+      "skillPath": "dist/skills/lernapps-explainer/SKILL.md",
+      "source": "@lernapps/tooling",
+      "sourceType": "node_modules",
+      "version": "0.27.1"
+    },
+    "lernapps-explainer-design": {
+      "computedHash": "deb27229fbb182bda1688fdf36c6dbddc07bbf88003b4ef92481ff7ad20a0f9f",
+      "skillPath": "dist/skills/lernapps-explainer-design/SKILL.md",
+      "source": "@lernapps/tooling",
+      "sourceType": "node_modules",
+      "version": "0.27.1"
+    },
+    "lernapps-explainer-self-assessment": {
+      "computedHash": "2413e511428c681bec0e29bc9473d0f0776942a91a2dd4e5d5ea6350c8574954",
+      "skillPath": "dist/skills/lernapps-explainer-self-assessment/SKILL.md",
+      "source": "@lernapps/tooling",
+      "sourceType": "node_modules",
+      "version": "0.27.1"
+    },
     "lernapps-github": {
       "computedHash": "1d2fa747c6c2574b5dcad463cd6c6f4f701b1df2632d589ea8eb9ff0da5c9b51",
       "skillPath": "dist/skills/lernapps-github/SKILL.md",
