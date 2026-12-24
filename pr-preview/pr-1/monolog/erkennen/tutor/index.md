@@ -162,13 +162,13 @@ Lege jede Karte in ihr Fach. Die Probe mit den drei Fragen hilft.
 
 ### Aufgabe zwei-monologe
 
-- Aufgabe: Welche zwei Texte sind innere Monologe?
+- Aufgabe: Welche Texte sind innere Monologe? Kreuze alle an.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Hab ich die Tür abgeschlossen? Doch, bestimmt. Oder? – Die Figur fragt sich selbst und antwortet sich.
   - ✗ Kim fragte sich, ob die Tür abgeschlossen war. – Jemand erzählt von Kims Frage.
   - ✗ „Ist die Tür zu?“, fragt Kim den Nachbarn. – Die Frage geht an den Nachbarn.
-  - ✓ Kein Licht im Flur. Ganz ruhig, ich kenne den Weg. – Die Figur beruhigt sich selbst, ohne dass jemand zuhört.
-- Lösung: Hab ich die Tür abgeschlossen? Doch, bestimmt. Oder?; Kein Licht im Flur. Ganz ruhig, ich kenne den Weg.
+  - ✗ Ich sah im Flur nach, ob Licht brannte, und ging dann ins Bett. – Auch mit „ich“: Hier erzählt jemand hinterher, was geschah.
+- Lösung: Hab ich die Tür abgeschlossen? Doch, bestimmt. Oder?
 - Erklärung: Ein innerer Monolog richtet sich an niemanden außer an die Figur selbst.
 - Link: [../?via=tutor#zwei-monologe](../?via=tutor#zwei-monologe)

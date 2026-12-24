@@ -181,8 +181,8 @@ Jetzt umgekehrt. Die Sätze zeigen nur. Welche Eigenschaft schließt du daraus?
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Frau Kurz prüfte am Abend jedes Fenster zweimal. – Nur ein Verhalten. Die Eigenschaft schließt du.
   - ✗ „Sie sind aber misstrauisch“, sagte der Postbote zu Frau Kurz. – Der Postbote nennt „misstrauisch“, also direkt.
-  - ✓ „Ich lege lieber die Kette vor“, sagte Frau Kurz. – Frau Kurz redet, sagt aber nicht, wie sie ist. Also indirekt.
+  - ✗ „Ich bin eben vorsichtig“, sagte Frau Kurz. – Sie sagt selbst, wie sie ist. Das Wort „vorsichtig“ steht da, also direkt.
   - ✗ Der Nachbar nennt Frau Kurz eine freundliche Frau. – Das Wort „freundlich“ steht da, also direkt.
-- Lösung: Frau Kurz prüfte am Abend jedes Fenster zweimal.; „Ich lege lieber die Kette vor“, sagte Frau Kurz.
+- Lösung: Frau Kurz prüfte am Abend jedes Fenster zweimal.
 - Erklärung: Indirekt sind die Sätze, in denen sie nur handelt oder redet, ohne eine Eigenschaft zu nennen.
 - Link: [../?via=tutor#welche-indirekt](../?via=tutor#welche-indirekt)

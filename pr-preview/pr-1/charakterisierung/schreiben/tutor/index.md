@@ -101,8 +101,8 @@ Figurenkarte zu Mira, falls du deine nicht mehr hast:
   - ✓ „kam aber herüber“ (Z. 23) – Er kommt zu ihr. Das ist der Anfang seiner Hilfe.
   - ✗ „Nebenan schaute Herr Wenzel über den Zaun“ (Z. 18) – Hier schaut er nur. Geholfen hat er noch nicht.
   - ✓ „Er knotete ihr eine lockere Schlinge vor“ (Z. 24) – Er zeigt ihr, wie es geht.
-  - ✗ „er sei ein Brummbär“ (Z. 19) – Das erzählt man sich in der Straße. Von Hilfe steht da nichts.
-- Lösung: „kam aber herüber“ (Z. 23); „Er knotete ihr eine lockere Schlinge vor“ (Z. 24)
+  - ✓ „legte er weiche Schnur vor Frau Aydins Tür“ (Z. 25) – Er bringt, was Mira zum Festbinden braucht.
+- Lösung: „kam aber herüber“ (Z. 23); „Er knotete ihr eine lockere Schlinge vor“ (Z. 24); „legte er weiche Schnur vor Frau Aydins Tür“ (Z. 25)
 - Erklärung: Ein Beleg trägt eine Aussage nur, wenn die Stelle genau das zeigt.
 - Link: [../?via=tutor#belege-waehlen](../?via=tutor#belege-waehlen)
 

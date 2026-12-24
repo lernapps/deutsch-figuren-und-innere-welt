@@ -172,8 +172,8 @@ Interaktiv: Am Samstag stand Rosa früh vor der Werkstatt von Herrn Brandt. Nur 
   - ✓ „Ihre Knie waren weich.“ (Z. 26) – Du erfährst, wie es ihr im entscheidenden Augenblick geht.
   - ✗ „‚Wenn du größer bist‘, sagte Rosa“ (Z. 23) – Rosa steht da, aber die Stelle sagt nichts über ihr Ziel oder Gefühl beim Rennen.
   - ✓ „Am Samstag stand Rosa früh vor der Werkstatt“ (Z. 1) – Mit ihrem Vorhaben beginnt die Geschichte.
-  - ✗ „Dann gingen die Geschwister zusammen nach Hause“ (Z. 24) – Hier geht es um die Geschwister, nicht um Rosas Ziel oder Gefühl.
-- Lösung: „Ihre Knie waren weich.“ (Z. 26); „Am Samstag stand Rosa früh vor der Werkstatt“ (Z. 1)
+  - ✓ „Rosa nickte sofort. Was blieb ihr anderes übrig?“ (Z. 5) – Du erfährst, dass Rosa keine Wahl hat, um ihr Ziel zu erreichen.
+- Lösung: „Ihre Knie waren weich.“ (Z. 26); „Am Samstag stand Rosa früh vor der Werkstatt“ (Z. 1); „Rosa nickte sofort. Was blieb ihr anderes übrig?“ (Z. 5)
 - Erklärung: Stellen über Rosas Ziel und ihre Gefühle zeigen, dass sie im Mittelpunkt steht.
 - Link: [../?via=tutor#warum-rosa](../?via=tutor#warum-rosa)
 

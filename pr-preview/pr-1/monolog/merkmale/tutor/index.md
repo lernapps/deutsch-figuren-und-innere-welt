@@ -106,7 +106,7 @@ Schwerer: In jedem Entwurf fehlt oder stört genau ein Merkmal. Welches?
 
 ### Aufgabe monolog-saetze
 
-- Aufgabe: Mara steht im Dunkeln vor ihrer Haustür. Welche zwei Sätze passen in ihren inneren Monolog?
+- Aufgabe: Mara steht im Dunkeln vor ihrer Haustür. Welche Sätze passen in ihren inneren Monolog? Kreuze alle an.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sie sucht in ihrer Jacke nach dem Schlüssel. – Mit „Sie sucht“ erzählt jemand über Mara.

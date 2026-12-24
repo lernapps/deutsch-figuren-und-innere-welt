@@ -178,14 +178,14 @@ Fülle jetzt die Rückseite für Jule. Tippe ein Kärtchen an und dann ein Feld.
 
 ### Aufgabe jule-wissen
 
-- Aufgabe: Welche zwei Gedanken kann Jule in diesem Augenblick haben?
+- Aufgabe: Welche Gedanken kann Jule in diesem Augenblick haben? Kreuze alle an.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Kemal hat das Bild bestimmt für die Ausstellung nächste Woche gemalt. – Von einer Ausstellung steht nichts im Text.
-  - ✓ Gestern hat er das Heft sogar vor dem Trainer weggezogen! – Das steht im Text, und Jule hat es erlebt oder gehört.
+  - ✗ Gestern hat er mir das Heft doch selbst gezeigt! – Im Text zieht er das Heft weg. Gezeigt hat er es niemandem.
   - ✓ Er findet, dass ich gut springe? – Die Zeichnung und der Satz darunter legen das nahe. Als Frage passt es.
   - ✗ Kemal ist mir nicht böse, das hat er mir gerade gesagt. – Kemal hat bisher nur gerufen, ob Jule noch da ist.
-- Lösung: Gestern hat er das Heft sogar vor dem Trainer weggezogen!; Er findet, dass ich gut springe?
+- Lösung: Er findet, dass ich gut springe?
 - Erklärung: Ein Gedanke passt, wenn die Figur das an dieser Stelle wissen oder vermuten kann.
 - Link: [../?via=tutor#jule-wissen](../?via=tutor#jule-wissen)
 
