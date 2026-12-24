@@ -30,6 +30,32 @@
       ]
     },
     {
+      "path": "konstellation/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/figuren-untersuchen"
+    },
+    {
+      "path": "konstellation/haupt-und-neben/",
+      "title": "Haupt- und Nebenfiguren",
+      "competencies": [
+        "figurenkonstellation"
+      ]
+    },
+    {
+      "path": "konstellation/schaubild/",
+      "title": "Das Schaubild der Beziehungen",
+      "competencies": [
+        "figurenkonstellation"
+      ]
+    },
+    {
+      "path": "konstellation/wandel/",
+      "title": "Wenn sich eine Beziehung ändert",
+      "competencies": [
+        "figurenkonstellation"
+      ]
+    },
+    {
       "path": "monolog/das-brauchst-du/",
       "title": "Das brauchst du hier",
       "recap": "deutsch/fortsetzen-und-umschreiben"
