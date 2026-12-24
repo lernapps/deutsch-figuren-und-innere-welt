@@ -119,7 +119,7 @@ Schwerer: In jedem Entwurf fehlt oder stört genau ein Merkmal. Welches?
 
 ### Aufgabe merkmal-benennen
 
-- Aufgabe: „{e.lage} So steht es im Entwurf: „{e.text}“ Welche Regel verletzt der Entwurf?“
+- Aufgabe: „{e.lage} So steht es im Entwurf: {e.text} Welche Regel verletzt der Entwurf?“
 - Antwortformat: eine Antwort wählen
 - Tipp der App: „Prüfe der Reihe nach: Wer spricht über wen? In welcher Zeit? Gibt es „sage ich“? Springen die Gedanken?“
 - Typische Fehler und was die App sagt:

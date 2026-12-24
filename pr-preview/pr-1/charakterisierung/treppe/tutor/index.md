@@ -176,13 +176,13 @@ Verhalten? Danach sortierst du Textstellen in die vier Felder der Karte.
   - F2: Ein Eigenschaftswort gewählt, das zur Lage passt, aber nicht zur Figur, etwa „hungrig“ statt „listig“.
 - Link zu Nummer n: `../?karte-eigenschaft=n&via=tutor#karte-eigenschaft`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Die Figurenkarte für Mira Mira hakt auf einem Zettel ab, welches Beet schon Wasser hatte. - neugierig - gewissenhaft - ungeduldig - ängstlich → Lösung: gewissenhaft
-  - Nr. 2: Die Figurenkarte für Mira Als die Stange zum dritten Mal kippt, holt Mira Steine und stützt sie ab. - ängstlich - hartnäckig - leichtsinnig - ausdauernd → Lösung: hartnäckig oder ausdauernd
-  - Nr. 3: Die Figurenkarte für Mira Mira hakt auf einem Zettel ab, welches Beet schon Wasser hatte. - ungeduldig - ordentlich - ängstlich - gewissenhaft → Lösung: gewissenhaft oder ordentlich
-  - Nr. 4: Die Figurenkarte für Mira Als die Stange zum dritten Mal kippt, holt Mira Steine und stützt sie ab. - hartnäckig - leichtsinnig - beharrlich - bequem → Lösung: hartnäckig oder beharrlich
-  - Nr. 5: Die Figurenkarte für Mira Mira wird rot, holt tief Luft und bittet den brummigen Nachbarn um Hilfe. - mutig - vorlaut - tapfer - hilfsbereit → Lösung: mutig oder tapfer
-  - Nr. 6: Die Figurenkarte für Mira Mira hakt auf einem Zettel ab, welches Beet schon Wasser hatte. - neugierig - ungeduldig - großzügig - gewissenhaft → Lösung: gewissenhaft
-  - Nr. 7: Die Figurenkarte für Mira Mira hakt auf einem Zettel ab, welches Beet schon Wasser hatte. - ängstlich - neugierig - gewissenhaft - großzügig → Lösung: gewissenhaft
+  - Nr. 1: Welche Eigenschaft von Mira zeigt diese Handlung? Mira hakt auf einem Zettel ab, welches Beet schon Wasser hatte. - neugierig - gewissenhaft - ungeduldig - ängstlich → Lösung: gewissenhaft
+  - Nr. 2: Welche Eigenschaft von Mira zeigt diese Handlung? Als die Stange zum dritten Mal kippt, holt Mira Steine und stützt sie ab. - ängstlich - hartnäckig - leichtsinnig - ausdauernd → Lösung: hartnäckig oder ausdauernd
+  - Nr. 3: Welche Eigenschaft von Mira zeigt diese Handlung? Mira hakt auf einem Zettel ab, welches Beet schon Wasser hatte. - ungeduldig - ordentlich - ängstlich - gewissenhaft → Lösung: gewissenhaft oder ordentlich
+  - Nr. 4: Welche Eigenschaft von Mira zeigt diese Handlung? Als die Stange zum dritten Mal kippt, holt Mira Steine und stützt sie ab. - hartnäckig - leichtsinnig - beharrlich - bequem → Lösung: hartnäckig oder beharrlich
+  - Nr. 5: Welche Eigenschaft von Mira zeigt diese Handlung? Mira wird rot, holt tief Luft und bittet den brummigen Nachbarn um Hilfe. - mutig - vorlaut - tapfer - hilfsbereit → Lösung: mutig oder tapfer
+  - Nr. 6: Welche Eigenschaft von Mira zeigt diese Handlung? Mira hakt auf einem Zettel ab, welches Beet schon Wasser hatte. - neugierig - ungeduldig - großzügig - gewissenhaft → Lösung: gewissenhaft
+  - Nr. 7: Welche Eigenschaft von Mira zeigt diese Handlung? Mira hakt auf einem Zettel ab, welches Beet schon Wasser hatte. - ängstlich - neugierig - gewissenhaft - großzügig → Lösung: gewissenhaft
 - Hier stehen die Nummern 1 bis 7 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe karte-felder
