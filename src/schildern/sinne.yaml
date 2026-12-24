@@ -136,9 +136,9 @@ blocks:
           - text: Die Schaukel am Spielplatz ächzt im Takt.
             correct: true
             info: "„Ächzt“ beschreibt ein Geräusch."
-          - text: Die Schaukel am Spielplatz hängt schief.
+          - text: Der Wind hat die Schaukel am Spielplatz schief gedrückt.
             correct: false
-            info: "„Hängt schief“ kann man nur sehen oder fühlen, ein Ton kommt nicht vor."
+            info: Beim Wind denkt man leicht an Geräusche, aber der Satz nennt keines.
           - text: Unter jedem Schritt knirscht der Kies.
             correct: true
             info: "„Knirscht“ beschreibt ein Geräusch."

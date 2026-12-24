@@ -4,7 +4,7 @@
 archetype: explainer
 phase: commit
 prePushFailures: 2
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Plan: deutsch-figuren-und-innere-welt, first version
@@ -114,6 +114,8 @@ Aus Issue #1496 und den gemeinsamen Regeln (kein eigenes Interview; der Orchestr
 - Gesamt-App aus Sicht eines Kindes (eigener Prüf-Agent, 360 und 1280 px, mit Tastatur) und fachlich Deutsch (eigener Prüf-Agent). Behoben: Text steht im selben Abschnitt wie die Aufgabe; Rückmeldungen nennen die Lösung nicht; Beispiele nehmen keine Übung vorweg; Zeitform verrät Bericht oder Schilderung nicht; nähere Ablenker; Mira der Seifenkiste heißt Rosa; Zitat- und Sprachfehler.
 - Nicht behoben (bekannt): Deutungstreppe und Schreibfahrplan sind teils an der Satzform erratbar; „Text markieren“ nennt fehlende Stellen nach Zeilenbereich (Plattform); Tastaturfokus springt bei Kartenaufgaben nicht zu den Feldern (kopierte Komponenten).
 - Ungeprüft: Screenreader, echtes Touch-Gerät, Dunkelmodus, Drucken, KI-Tutor.
+- Fable-Prüfung: Übungen passen zum Inhalt (zwei Lücken), Didaktik gut, offene Aufgaben am Ende; drei Übungen waren an der Form lösbar. Behoben, danach Kind- und Fachprüfung erneut über die geänderten Seiten und deren Funde behoben.
+- Nach Fable offen: Deutungstreppe prüft nicht, welcher Beleg zu welcher Deutung gehört; Wandel-Schaubild (Beziehungsarten passen beim Märchen nur mit Erklärung); Funde 3.8, 3.9, 3.11 nicht geändert; die meisten Mehrfachwahlen haben weiter zwei richtige.
 
 ## Plan
 

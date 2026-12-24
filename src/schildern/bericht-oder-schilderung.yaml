@@ -139,7 +139,7 @@ blocks:
           - text: Der Besuch im Museum war wirklich spannend und hat allen sehr gefallen.
             correct: false
             info: Das ist ein Urteil. Es zeigt nicht, woran man die Spannung merkt.
-          - text: Die alte Ritterrüstung aus dem Jahr 1450 stand in Saal drei neben der Tür.
-            correct: false
-            info: Jahr und Saal sind Angaben. Du erlebst nichts davon mit den Sinnen.
+          - text: Das Glas der Vitrine ist eiskalt an meiner Stirn.
+            correct: true
+            info: Du fühlst die Kälte.
         explanation: Die Probe fragt nach Eindrücken, nicht nach Urteilen oder Zeitangaben.

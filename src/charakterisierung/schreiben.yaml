@@ -112,7 +112,7 @@ blocks:
             info: Das sind Angaben zur Figur, aber kein Schluss mit Einschätzung.
         explanation: Im Schluss steht deine begründete Einschätzung, als deine erkennbar.
       - type: table
-        caption: Deine Figurenkarte zu Mira, als Plan
+        caption: Figurenkarte zu Mira, falls du deine nicht mehr hast
         header: [Feld, Stellen]
         rows:
           - ["Aussehen", "grüner Pullover, lange Ärmel (Z. 2–3)"]

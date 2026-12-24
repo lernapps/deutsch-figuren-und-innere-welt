@@ -17,7 +17,7 @@ blocks:
 
           Du kennst schon die Figurenkarte mit Aussehen, Eigenschaften, Wünschen und Beziehungen
           ([Figuren untersuchen](https://lernapps.net/apps/map/deutsch/c/figuren-untersuchen/)). Und du belegst Aussagen
-          mit einer Stelle und der Zeile, etwa so: Opa Rudi friert, denn er „zieht den Schal höher“ (Z. 2). Wenn du
+          mit einer Stelle und der Zeile, etwa so (Opa Rudi ist ein erfundenes Beispiel): Opa Rudi friert, denn er „zieht den Schal höher“ (Z. 2). Wenn du
           das auffrischen willst: [Die richtige Zeile finden](/belege/zeile-waehlen/).
       - type: definition
         term: Direkte Charakterisierung
@@ -26,7 +26,7 @@ blocks:
         term: Indirekte Charakterisierung
         explanation: Der Text zeigt, was eine Figur tut oder sagt. Die Eigenschaft schließt du selbst daraus.
       - type: text
-        text: Opa Rudi ist ein erfundenes Beispiel. Den Text dazu musst du nicht kennen.
+        text: Die Texte zu Opa Rudi musst du nicht kennen.
       - type: table
         caption: Derselbe Opa Rudi, zweimal
         header: [Satz, Weg]
@@ -144,13 +144,13 @@ blocks:
           - text: Frau Kurz prüfte am Abend jedes Fenster zweimal.
             correct: true
             info: Nur ein Verhalten. Die Eigenschaft schließt du.
-          - text: Frau Kurz schloss das Fenster, bevor sie zur Haustür ging.
-            correct: true
-            info: Nur ein Verhalten, kein Wort für eine Eigenschaft.
           - text: "„Sie sind aber misstrauisch“, sagte der Postbote zu Frau Kurz."
             correct: false
             info: Der Postbote nennt „misstrauisch“, also direkt.
           - text: "„Ich lege lieber die Kette vor“, sagte Frau Kurz."
             correct: true
             info: Frau Kurz redet, sagt aber nicht, wie sie ist. Also indirekt.
+          - text: Der Nachbar nennt Frau Kurz eine freundliche Frau.
+            correct: false
+            info: Das Wort „freundlich“ steht da, also direkt.
         explanation: Indirekt sind die Sätze, in denen sie nur handelt oder redet, ohne eine Eigenschaft zu nennen.

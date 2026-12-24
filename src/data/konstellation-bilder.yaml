@@ -42,7 +42,7 @@
     - { von: sohn, zu: frau, arten: [befreundet, verliebt], zeile: 8, freiwillig: true, egal: true }
 - id: nachher
   titel: Nachher
-  auftrag: "Nachher (ab Z. 28): Wie gehen sie jetzt miteinander um? „Befreundet“ heißt hier: Sie gehen gut miteinander um. Auch wenn er sie weiter braucht, zählt jetzt, wie sie ihn behandeln."
+  auftrag: "Nachher (ab Z. 28): Wie gehen sie jetzt miteinander um? „Befreundet“ heißt hier: Sie gehen gut miteinander um. Auch wenn der Großvater Sohn und Schwiegertochter weiter braucht, zählt jetzt, wie die beiden ihn behandeln."
   arten: [befreundet, verfeindet, verliebt, abhaengig, rivalen]
   figuren:
     - { id: opa, name: Großvater, vonName: vom Großvater }

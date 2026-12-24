@@ -47,13 +47,13 @@
       hinweis: Steht ein Wort für die Eigenschaft da, das jemand über eine Figur sagt?
     - id: sa1
       fach: direkt
-      text: "„Ich habe vor gar nichts Angst“, sagte Tom und blieb vor der Kellertür stehen."
-      hinweis: Sagt eine Figur etwas über sich selbst? Dann zählt das Wort, auch wenn ihr Verhalten etwas anderes zeigt.
-      grenzfall: Tom nennt selbst die Eigenschaft, das ist direkt. Ob es stimmt, zeigt erst sein Verhalten, und hier bleibt er stehen.
+      text: "„Ich bin total mutig“, sagte Tom."
+      hinweis: Steht ein Wort für die Eigenschaft da? Wer sagt es über wen?
+      grenzfall: Tom nennt die Eigenschaft selbst, das ist direkt. Ob es stimmt, zeigt erst sein Verhalten.
     - id: ik9
       fach: indirekt
       text: Lina trug die schwere Tasche ihrer kleinen Schwester.
-      hinweis: Gehört das Adjektiv zur Figur oder zu einem Ding?
+      hinweis: Gehört „schwere“ zur Figur oder zu einem Ding?
       grenzfall: „schwer“ beschreibt die Tasche, nicht Lina. Wie Lina ist, schließt du aus dem, was sie tut.
     - id: dk9
       fach: direkt

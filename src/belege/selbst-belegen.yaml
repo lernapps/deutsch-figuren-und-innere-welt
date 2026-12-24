@@ -53,7 +53,7 @@ blocks:
         id: eigener-beleg
         task: Wie geht es Tim am Ende? Schreib eine Aussage darüber und belege sie mit einem Zitat aus den Zeilen 15 bis 19. Ein Satz oder zwei.
         points:
-          - text: Die Aussage sagt etwas über Tim oder Nele, das die Stelle zeigt.
+          - text: Die Aussage sagt etwas über Tim, das die Stelle zeigt.
             source: /belege/zeile-waehlen/#einstieg
           - text: Das Zitat steht genau so im Text und in Anführungszeichen.
             source: /belege/selbst-belegen/#einstieg

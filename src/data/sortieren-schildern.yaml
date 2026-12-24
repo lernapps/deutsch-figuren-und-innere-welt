@@ -1,7 +1,7 @@
 # Runden zum Sortieren im Kapitel Schildern. Für diese App geschrieben (CC BY 4.0). Die Runden bs-* stellen Satzpaare
 # desselben Inhalts (Bericht und Schilderung), die Runden ersatz-* neue Wörter, die durch die Ersatzprobe müssen.
 - id: "bs-1"
-  auftrag: "Je zwei Sätze erzählen von demselben. Welcher berichtet, welcher schildert?"
+  auftrag: "Lies jeden Satz. Berichtet er, oder schildert er?"
   faecher:
     - { id: "bericht", name: "Bericht" }
     - { id: "schilderung", name: "Schilderung" }
@@ -43,7 +43,7 @@
       fach: "schilderung"
       hinweis: "Achte auf „knirscht“: Sagt das Wort nur, was geschah, oder auch, wie es war?"
 - id: "bs-2"
-  auftrag: "Je zwei Sätze erzählen von demselben. Welcher berichtet, welcher schildert?"
+  auftrag: "Lies jeden Satz. Berichtet er, oder schildert er?"
   faecher:
     - { id: "bericht", name: "Bericht" }
     - { id: "schilderung", name: "Schilderung" }
@@ -85,7 +85,7 @@
       fach: "schilderung"
       hinweis: "Achte auf „riecht“: Sagt das Wort nur, was geschah, oder auch, wie es war?"
 - id: "bs-3"
-  auftrag: "Je zwei Sätze erzählen von demselben. Welcher berichtet, welcher schildert?"
+  auftrag: "Lies jeden Satz. Berichtet er, oder schildert er?"
   faecher:
     - { id: "bericht", name: "Bericht" }
     - { id: "schilderung", name: "Schilderung" }
@@ -126,7 +126,7 @@
       fach: "schilderung"
       hinweis: "Achte auf „beißt“: Sagt das Wort nur, was geschah, oder auch, wie es war?"
 - id: "bs-4"
-  auftrag: "Je zwei Sätze erzählen von demselben. Welcher berichtet, welcher schildert?"
+  auftrag: "Lies jeden Satz. Berichtet er, oder schildert er?"
   faecher:
     - { id: "bericht", name: "Bericht" }
     - { id: "schilderung", name: "Schilderung" }
@@ -167,7 +167,7 @@
       fach: "schilderung"
       hinweis: "Achte auf „brennt“: Sagt das Wort nur, was geschah, oder auch, wie es war?"
 - id: "bs-5"
-  auftrag: "Je zwei Sätze erzählen von demselben. Welcher berichtet, welcher schildert?"
+  auftrag: "Lies jeden Satz. Berichtet er, oder schildert er?"
   faecher:
     - { id: "bericht", name: "Bericht" }
     - { id: "schilderung", name: "Schilderung" }
