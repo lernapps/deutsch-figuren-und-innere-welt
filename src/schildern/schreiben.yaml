@@ -1,0 +1,151 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Schildern schreiben
+description: Eine Schilderung planen, schreiben und mit der Checkliste überarbeiten.
+competencies: [schildern]
+scope: |
+  Schreibfahrplan für die Schilderung: Ziel und Adressat, Plan, Schreiben, Überarbeiten. Checkliste: mindestens drei
+  Sinne, treffende Adjektive und Verben, ein Bild oder Vergleich, gleiche Zeitform (Präsens oder Präteritum).
+  Die Handlung tritt zurück, die Stimmung tritt vor.
+blocks:
+  - type: section
+    id: einstieg
+    title: Vom Augenblick zum Text
+    blocks:
+      - type: text
+        text: |
+          Ich kann eine Situation so schildern, dass andere sie miterleben.
+
+          Du schreibst wie bei einer Fahrt mit vier Haltestellen. Die Handlung tritt zurück: Ein Augenblick genügt.
+      - type: vue-component
+        component: SchreibfahrplanAnzeige
+        props:
+          auftrag:
+            anlass: Die Schülerzeitung sucht Schilderungen von Augenblicken, die man nicht vergisst.
+            adressat: die Leserinnen und Leser der Schülerzeitung
+            schreibform: Schilderung
+          texte:
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            duBistHier: Du bist hier
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+          zusatz:
+            - Welche Stimmung sollen sie spüren?
+            - Eindrücke zu den fünf Sinnen sammeln und ordnen, zum Beispiel von außen nach innen.
+            - Ganze Sätze, eine Zeitform, wenig Handlung.
+            - Lies laut und prüfe jede Frage.
+          checkliste:
+            - Kommen mindestens drei Sinne vor?
+            - Verwendest du treffende Adjektive und Verben?
+            - Gibt es ein Bild oder einen Vergleich?
+            - Bleibt die Zeitform gleich?
+        nojs: |
+          Schreibauftrag: Die Schülerzeitung sucht Schilderungen von Augenblicken, die man nicht vergisst. Du schreibst für die Leserinnen und Leser.
+
+          1. Ziel und Adressat: Für wen schreibe ich, und wozu?
+          2. Plan: Welche Ideen brauche ich, und in welcher Reihenfolge?
+          3. Schreiben: Wie sage ich meinen Plan in Sätzen?
+          4. Überarbeiten: Erfüllt mein Text jede Frage der Checkliste? Kommen mindestens drei Sinne vor? Verwendest du treffende Adjektive und Verben? Gibt es ein Bild oder einen Vergleich? Bleibt die Zeitform gleich?
+  - type: section
+    id: beispiel
+    title: Auf dem Sprungturm
+    blocks:
+      - type: example
+        title: Geschildert und nur erzählt
+        blocks:
+          - type: text
+            text: |
+              **Geschildert:** Der raue Beton kratzt an meinen Zehen. Unten glitzert das Wasser so blau wie ein Bonbon, und die Rufe der anderen klingen weit weg. Es riecht nach Chlor. Mein Herz hämmert.
+
+              **Typischer Fehler:** Ich stieg auf den Turm. Dann schaue ich runter. Dann bin ich gesprungen und das war schön. Hier wird nur erzählt, was geschah, und die Zeitform springt zwischen „stieg“, „schaue“ und „bin gesprungen“.
+      - type: text
+        text: Schreib **alles in derselben Zeitform**. Im Beispiel steht alles im Präsens. Das Präteritum geht auch, nur gemischt nicht.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        id: fahrplan
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen }
+          auswahl: schilderung
+          anzahl: 5
+          texte:
+            aufgabe: An welche Haltestelle gehört jeder Schritt? Tippe eine Karte an und dann die Haltestelle.
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
+            vorrat: Schritte
+            station: "Haltestelle {nr}, {name}, darauf {n} Karten"
+            leer: noch leer
+            gelegt: "Gelegt an {ziel}: {karte}"
+            zurueck: "Wieder bei den Schritten: {karte}"
+            falsch: "Dieser Schritt passt nicht zur Haltestelle {gewaehltNr}: {karte} Dort fragst du: {gewaehltFrage} Beantwortet dieser Schritt das?"
+            unbeantwortet: Lege erst jede Karte an eine Haltestelle.
+        examples:
+          accepted: [{ seed: 1, answer: { sc-k2: 2, sc-k3: 2, sc-k1: 1, sc-k7: 4, sc-k4: 3 } }]
+          rejected: [{ seed: 1, answer: { sc-k2: 1, sc-k3: 2, sc-k1: 1, sc-k7: 4, sc-k4: 3 } }]
+      - type: single-choice
+        id: zeitform
+        text: Jemand schildert eine Nacht im Zelt im Präsens. Welcher Satz fällt aus der Zeitform?
+        options:
+          - text: Der Regen tippt leise auf die Plane.
+            correct: false
+            info: "„Tippt“ steht im Präsens und passt."
+          - text: Mein Schlafsack ist klamm und riecht nach Gras.
+            correct: false
+            info: "„Ist“ und „riecht“ stehen im Präsens."
+          - text: Irgendwo rief eine Eule in die Stille.
+            correct: true
+            info: "„Rief“ ist Präteritum. Alles andere steht im Präsens."
+          - text: Ich ziehe den Reißverschluss bis ans Kinn.
+            correct: false
+            info: "„Ziehe“ steht im Präsens."
+        explanation: Schau auf jedes Verb. In einer Schilderung bleibt die Zeitform gleich.
+      - type: multiple-choice
+        id: checkliste-pruefen
+        text: "„Die Küche war schön. Oma machte etwas am Herd. Dann machte sie noch etwas.“ Welche Fragen der Checkliste beantwortet dieser Text mit Nein? Kreuze alle an."
+        options:
+          - text: Kommen mindestens drei Sinne vor?
+            correct: true
+            info: Es gibt fast nichts zum Hören, Riechen, Schmecken oder Fühlen.
+          - text: Sind die Verben und Adjektive treffend?
+            correct: true
+            info: "„Schön“ und „machte etwas“ sind blass."
+          - text: Gibt es ein Bild oder einen Vergleich?
+            correct: true
+            info: Im Text steht kein Vergleich und kein Bild.
+          - text: Bleibt die Zeitform gleich?
+            correct: false
+            info: "„War“ und „machte“ stehen beide im Präteritum. Diese Frage besteht der Text."
+        explanation: Prüfe jede Frage der Checkliste einzeln.
+  - type: section
+    id: selbst
+    title: Jetzt schilderst du
+    blocks:
+      - type: open-task
+        id: schildern-selbst
+        task: |
+          Schildere den Augenblick vor einem Auftritt (oder vor einem Wettkampf oder Start) in sechs bis zehn Sätzen.
+
+          Plane erst: Wer soll das lesen, und welche Stimmung soll er spüren? Sammle dann zu den fünf Sinnen Eindrücke und ordne sie.
+        hint: "Frag bei jedem Sinn: Was nehme ich in diesem Augenblick wahr? Schreib erst danach ganze Sätze."
+        points:
+          - { text: Mindestens drei Sinne kommen vor, source: /schildern/sinne/#einstieg }
+          - { text: Ich verwende treffende Adjektive und Verben, source: /schildern/treffend/#einstieg }
+          - { text: Es gibt ein Bild oder einen Vergleich, source: /schildern/treffend/#vergleich }
+          - { text: Die Zeitform bleibt gleich, kind: form }
+        solution: |
+          Hinter dem Vorhang ist es dunkel und warm. Ich rieche Staub und das alte Holz der Bretter. Durch einen Spalt fällt ein schmaler Streifen Licht, er liegt wie ein gelbes Band auf meinen Schuhen. Im Saal raunt und hustet es, ein Stuhl schabt über den Boden. Mein Mund ist trocken und schmeckt nach Pfefferminz. Meine Finger kneten den Saum der Weste, bis er feucht ist. Gleich wird es still.
+
+          Hier sind mehrere Sinne dabei (sehen, hören, riechen, schmecken, fühlen), „raunt“ und „schabt“ sind treffend, der Vergleich ist das gelbe Band, und alles steht im Präsens. Dein Text darf ganz anders sein.
