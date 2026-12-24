@@ -134,9 +134,9 @@ blocks:
           - text: Der See liegt glatt wie ein Trampolin.
             correct: false
             info: Ein Trampolin steht für Springen und Wippen. Das passt nicht zur stillen Stimmung.
-          - text: "Die Luft ist kalt wie ein Kaktus."
+          - text: Die Luft ist kalt wie ein Eis am Stiel.
             correct: false
-            info: "Bei einem Kaktus denkt man an Stacheln und Wüste, nicht an Kälte."
+            info: Ein Eis ist kalt, aber es klingt nach Sommer und Naschen. Das passt nicht zur stillen Stimmung am Morgen.
           - text: Die Luft ist kalt wie ein Sommernachmittag.
             correct: false
             info: Ein Sommernachmittag ist nicht kalt. Die Eigenschaft fehlt.

@@ -39,6 +39,8 @@ const props = defineProps<{
     ketten?: string[];
     zitat?: string;
     zeilen?: number[];
+    /** @verbatim */
+    auchBelege?: string[];
     passt?: boolean;
     /** @verbatim */
     fehler?: "ohne-grundlage" | "beleg-anderes" | "nacherzaehlung" | "hypothese-eng";
@@ -196,7 +198,7 @@ function ablegen(stufe: number): void {
   gewaehlt.value = undefined;
   meldung.value = fuellen(props.texte.gelegt, { karte: satz(props, id), ziel: stufenName(stufe) });
   melden();
-  fokus(".treppe-vorrat button, .treppe-gelegt");
+  fokus(frei.value.length > 0 ? ".treppe-vorrat button" : ".treppe-gelegt");
 }
 
 function zuruecklegen(id: string): void {

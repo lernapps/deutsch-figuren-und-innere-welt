@@ -216,11 +216,12 @@ test("zwei Ketten: zu jeder Deutung gehört ihr Beleg", () => {
     const [a, b] = Object.keys(t.paare) as [string, string];
     const richtig = solution(t) as Record<string, number | string>;
     expect(check(t, richtig)).toBe(true);
+    // der eigene Beleg steht vorn; die eigenen Belege zu vertauschen ist mindestens einmal falsch
     const vertauscht = { ...richtig, [`paar:${a}`]: richtig[`paar:${b}`]!, [`paar:${b}`]: richtig[`paar:${a}`]! };
     expect(check(t, vertauscht)).toBe(false);
-    expect(reason(t, vertauscht, p)).toBe(`B14 ${satz(p, a).replace(/\.$/, "")}`);
+    expect(reason(t, vertauscht, p)).toMatch(/^B14 /);
     expect(check(t, t.richtig)).toBe(false);
-    expect(describe(t, p).solution).toContain("←");
+    expect(describe(t, p).solution).toContain("– Beleg: ");
   }
   const eine = generate(1, bauen);
   expect(eine.modus === "bauen" && eine.paare).toBeFalsy();

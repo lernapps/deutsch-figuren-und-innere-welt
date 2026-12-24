@@ -1,5 +1,6 @@
 # Bausteine für die Deutungstreppe zum Text charakterisierung-bohnen (CC BY 4.0). Zeilen zählen ohne Leerzeilen.
 # Je Kette: Beobachtung (stufe 1), Beleg (stufe 2, wörtliches Zitat), Deutung (stufe 3, auch mehrere vertretbare).
+# auchBelege: Belege anderer Ketten, die eine Deutung ebenfalls vertretbar stützen (gilt bei der Zuordnung).
 # Fehlgriffe: passt: false mit genau einem Fehlertyp; keiner lässt sich vertretbar auf eine Stufe legen.
 - id: zettel-b
   kette: gewissenhaft
@@ -13,10 +14,12 @@
 - id: zettel-d1
   kette: gewissenhaft
   stufe: 3
+  auchBelege: [steine-e]
   text: Mira ist gewissenhaft.
 - id: zettel-d2
   kette: gewissenhaft
   stufe: 3
+  auchBelege: [steine-e, luft-e]
   text: Mira nimmt ihre Aufgabe sehr ernst.
 - id: steine-b
   kette: hartnaeckig
@@ -34,6 +37,7 @@
 - id: steine-d2
   kette: hartnaeckig
   stufe: 3
+  auchBelege: [luft-e]
   text: Mira gibt nicht schnell auf.
 - id: luft-b
   kette: mutig

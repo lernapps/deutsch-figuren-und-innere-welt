@@ -62,7 +62,7 @@ blocks:
         explanation: Das sind die vier Fragen der Checkliste, je an einem Satz.
       - type: multiple-choice
         id: belege-waehlen
-        text: Welche Stellen tragen die Aussage „Herr Wenzel hilft Mira“?
+        text: Welche Stellen tragen die Aussage „Herr Wenzel hilft Mira“? Kreuze alle an.
         options:
           - text: „kam aber herüber“ (Z. 23)
             correct: true

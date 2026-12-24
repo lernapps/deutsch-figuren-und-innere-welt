@@ -4,7 +4,7 @@
 archetype: explainer
 phase: commit
 prePushFailures: 2
-failedChecks: { checks-pass: 3 }
+failedChecks: { checks-pass: 4 }
 ---
 
 # Plan: deutsch-figuren-und-innere-welt, first version

@@ -92,12 +92,12 @@ blocks:
           - text: „Ihre Knie waren weich.“ (Z. 26)
             correct: true
             info: Du erfährst, wie es ihr im entscheidenden Augenblick geht.
-          - text: „‚Wenn du größer bist‘, sagte Rosa“ (Z. 23)
+          - text: "„Herr Brandt sah sie, knallte die Tür zu und schimpfte.“ (Z. 7)"
             correct: false
-            info: Rosa steht da, aber die Stelle sagt nichts über ihr Ziel oder Gefühl beim Rennen.
-          - text: „Am Samstag stand Rosa früh vor der Werkstatt“ (Z. 1)
+            info: Hier geht es um Herrn Brandt und die Nachbarin, nicht um Rosa.
+          - text: "„ohne seine Werkbank würde ihre Seifenkiste nie fertig“ (Z. 3)"
             correct: true
-            info: Mit ihrem Vorhaben beginnt die Geschichte.
+            info: Hier erfährst du, was Rosa erreichen will.
           - text: "„Rosa nickte sofort. Was blieb ihr anderes übrig?“ (Z. 5)"
             correct: true
             info: "Du erfährst, dass Rosa keine Wahl hat, um ihr Ziel zu erreichen."

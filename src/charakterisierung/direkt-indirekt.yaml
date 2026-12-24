@@ -139,7 +139,7 @@ blocks:
         explanation: Die Eigenschaft steht in keinem Satz. Du erschließt sie aus dem, was die Figur tut.
       - type: multiple-choice
         id: welche-indirekt
-        text: In welchen Sätzen über Frau Kurz steht kein Wort für eine Eigenschaft?
+        text: In welchen Sätzen über Frau Kurz steht kein Wort für eine Eigenschaft? Kreuze alle an.
         options:
           - text: Frau Kurz prüfte am Abend jedes Fenster zweimal.
             correct: true
@@ -153,4 +153,4 @@ blocks:
           - text: Der Nachbar nennt Frau Kurz eine freundliche Frau.
             correct: false
             info: Das Wort „freundlich“ steht da, also direkt.
-        explanation: Indirekt sind die Sätze, in denen sie nur handelt oder redet, ohne eine Eigenschaft zu nennen.
+        explanation: Indirekt ist ein Satz, in dem sie nur handelt oder redet, ohne eine Eigenschaft zu nennen.

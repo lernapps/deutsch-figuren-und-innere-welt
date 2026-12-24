@@ -116,16 +116,16 @@ blocks:
         id: ueberarbeiten
         text: "Entwurf: (A) Mein Gesicht glühte. (B) Die Tür quietschte und ich erschrak. (C) Kemal zeigt das sonst niemandem! (D) „Was jetzt?“, frage ich mich. Welche Sätze musst du überarbeiten? Kreuze alle an."
         options:
-          - text: "Satz A"
+          - text: "(A) Mein Gesicht glühte."
             correct: true
             info: "„Glühte“ ist Vergangenheit. Jule spürt die Hitze jetzt."
-          - text: Satz B
+          - text: "(B) Die Tür quietschte und ich erschrak."
             correct: true
             info: Was jetzt geschieht, steht hier in der Vergangenheit. Im Monolog klingt es etwa nach „Die Tür!“.
-          - text: Satz C
+          - text: "(C) Kemal zeigt das sonst niemandem!"
             correct: false
             info: Präsens, ein Ausruf, und Jule weiß das aus der Geschichte.
-          - text: Satz D
+          - text: "(D) „Was jetzt?“, frage ich mich."
             correct: true
             info: „frage ich mich“ ist ein Redebegleitsatz. Die Frage allein genügt.
         explanation: Beim Überarbeiten gehst du jeden Satz mit der Checkliste durch.

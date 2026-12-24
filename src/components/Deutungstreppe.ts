@@ -31,6 +31,8 @@ export interface Baustein {
   ketten?: string[] | undefined;
   zitat?: string | undefined;
   zeilen?: number[] | undefined;
+  /** Belege anderer Ketten, die diese Deutung auch stützen. @verbatim */
+  auchBelege?: string[] | undefined;
   /** false: ein Fehlgriff. */
   passt?: boolean | undefined;
   /** @verbatim */
@@ -233,7 +235,13 @@ export function generate(seed: number, props: Props): Task {
       : Object.fromEntries(
           gewaehlt
             .filter((b) => stufeVon(b) === 3)
-            .map((d) => [d.id, gewaehlt.filter((x) => stufeVon(x) === 2 && x.kette === d.kette).map((x) => x.id)]),
+            .map((d) => [
+              d.id,
+              gewaehlt
+                .filter((x) => stufeVon(x) === 2 && (x.kette === d.kette || d.auchBelege?.includes(x.id)))
+                .sort((x) => (x.kette === d.kette ? -1 : 1))
+                .map((x) => x.id),
+            ]),
         );
   return {
     modus: "bauen",
@@ -385,7 +393,9 @@ export function describe(task: Task, props: Props, _lang?: string): { task: stri
       task: [props.texte.bauen, "", ...text, "", ...task.bausteine.map((id) => `- ${satz(props, id)}`)].join("\n"),
       solution: [
         ...task.bausteine.map((id) => `- ${satz(props, id)} → ${name(task.richtig[id] ?? 0)}`),
-        ...Object.entries(task.paare ?? {}).map(([d, b]) => `- ${satz(props, d)} ← ${satz(props, b[0] as string)}`),
+        ...Object.entries(task.paare ?? {}).map(
+          ([d, b]) => `- ${satz(props, d)} – ${name(2)}: ${b.map((x) => satz(props, x)).join(" / ")}`,
+        ),
       ].join("\n"),
     };
   }
