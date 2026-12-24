@@ -1,0 +1,117 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Monolog, Bericht oder Rede?
+description: Einen inneren Monolog von einem Bericht und von wörtlicher Rede unterscheiden.
+competencies: [innerer-monolog]
+scope: |
+  Ein innerer Monolog gibt Gedanken direkt wieder: Die Figur spricht stumm mit sich selbst. Ein Bericht erzählt, was
+  geschah, auch was jemand dachte. Wörtliche Rede wird laut oder leise zu jemandem gesagt und steht in Anführungszeichen.
+  Die Merkmale im Einzelnen und das Schreiben folgen auf den nächsten Seiten.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer hört das?
+    blocks:
+      - type: text
+        text: |
+          Ich kann erkennen, ob ein Text ein **innerer Monolog**, ein **Bericht** oder **wörtliche Rede** ist.
+
+          Im inneren Monolog spricht eine Figur **stumm mit sich selbst**. Du liest ihre Gedanken so, wie sie kommen. Niemand hört sie.
+      - type: definition
+        term: Innerer Monolog
+        explanation: Die Gedanken und Gefühle einer Figur, so wie sie ihr gerade durch den Kopf gehen, in der Ich-Form.
+      - type: table
+        caption: Ein Augenblick, dreimal erzählt. Woran erkennst du, was was ist?
+        header: [So steht es da, Das ist es]
+        rows:
+          - [
+              "Der Bus ist weg. Was mache ich jetzt? Zu Fuß? Niemals!",
+              "**Innerer Monolog:** Die Figur denkt still, „ich“, jetzt.",
+            ]
+          - ["Finn sah den Bus wegfahren und überlegte, ob er laufen sollte.", "**Bericht:** Jemand erzählt über Finn."]
+          - [
+              "„Der Bus ist weg!“, rief Finn.",
+              "**Wörtliche Rede:** Finn sagt es laut. Anführungszeichen und „rief Finn“.",
+            ]
+  - type: section
+    id: beispiel
+    title: Die Probe
+    blocks:
+      - type: example
+        title: Drei Fragen
+        blocks:
+          - type: text
+            text: |
+              1. Hört jemand die Worte? Dann ist es **wörtliche Rede**.
+              2. Erzählt jemand, was geschah, oft in der Vergangenheit? Dann ist es ein **Bericht**.
+              3. Denkt die Figur gerade jetzt für sich, mit „ich“? Dann ist es ein **innerer Monolog**.
+
+              **Typischer Fehler:** „Ich ging nach Hause und dachte an den Test.“ Das ist trotz „ich“ ein **Bericht**. Die Figur erzählt hinterher, was geschah. Im Monolog stünde etwa: „Morgen der Test. Und ich habe nichts gelernt!“
+
+              Ein Monolog darf auch kurz zurückschauen („Gestern war noch alles gut“), solange die Figur **jetzt** darüber nachdenkt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: true-false
+        id: ich-reicht
+        text: Jeder Satz mit „ich“ ist ein innerer Monolog.
+        answer: false
+        explanation: Auch wörtliche Rede und Berichte können „ich“ enthalten. Entscheidend ist, ob die Figur gerade still für sich denkt.
+      - type: text
+        text: Lege jede Karte in ihr Fach. Die Probe mit den drei Fragen hilft.
+      - type: vue-component
+        id: monolog-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-monolog }
+          bausteine: { data: textbausteine-monolog }
+          anzahl: 6
+          texte:
+            karte: Wie ist jede Karte erzählt?
+            falsch: "Diese Karte passt nicht zu „{gewaehlt}“: {karte} – {hinweis}"
+            unbeantwortet: Wähle zu jeder Karte ein Fach.
+            grenzfall: Genau hingeschaut
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  { g1-0: monolog, b-schlange: bericht, b-halle: bericht, g0-1: monolog, m-sie: monolog, g3-1: rede },
+              },
+            ]
+          rejected: [{ seed: 1, answer: { g1-0: bericht } }]
+      - type: single-choice
+        id: regen-monolog
+        text: Ayla merkt, dass es regnet. Welcher Text ist ihr innerer Monolog?
+        options:
+          - text: Ayla schaute aus dem Fenster und ärgerte sich über den Regen.
+            correct: false
+            info: Jemand erzählt über Ayla.
+          - text: „Schon wieder Regen“, sagte Ayla zu ihrer Mutter.
+            correct: false
+            info: Die Worte hört jemand, und „sagte Ayla“ begleitet sie.
+          - text: Schon wieder Regen! Ausgerechnet heute. Ob ich trotzdem rausdarf?
+            correct: true
+            info: Ayla denkt jetzt, still und sprunghaft.
+          - text: Am Morgen regnete es, deshalb nahm ich den Schirm mit.
+            correct: false
+            info: Trotz „ich“ wird hier hinterher erzählt, was geschah.
+        explanation: Im inneren Monolog stehen die Gedanken selbst da, so als kämen sie in diesem Augenblick.
+      - type: multiple-choice
+        id: zwei-monologe
+        text: Welche zwei Texte sind innere Monologe?
+        options:
+          - text: Hab ich die Tür abgeschlossen? Doch, bestimmt. Oder?
+            correct: true
+            info: Die Figur fragt sich selbst und antwortet sich.
+          - text: Kim fragte sich, ob die Tür abgeschlossen war.
+            correct: false
+            info: Jemand erzählt von Kims Frage.
+          - text: „Ist die Tür zu?“, fragt Kim den Nachbarn.
+            correct: false
+            info: Die Frage geht an den Nachbarn.
+          - text: Kein Licht im Flur. Ganz ruhig, ich kenne den Weg.
+            correct: true
+            info: Die Figur beruhigt sich selbst, ohne dass jemand zuhört.
+        explanation: Ein innerer Monolog richtet sich an niemanden außer an die Figur selbst.

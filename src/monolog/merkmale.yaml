@@ -1,0 +1,126 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Merkmale
+description: "Ich-Form, Präsens, Fragen, Ausrufe, abgebrochene Sätze: woran du einen inneren Monolog erkennst."
+competencies: [innerer-monolog]
+scope: |
+  Merkmale des inneren Monologs: Ich-Form, Präsens für das, was gerade geschieht (Rückblicke dürfen in der
+  Vergangenheit stehen), kein Redebegleitsatz, sprunghafte Gedanken mit Fragen an sich selbst, Ausrufen und
+  abgebrochenen Sätzen. Nicht hier: Erzähler und Erzählperspektive als Mittel.
+blocks:
+  - type: section
+    id: einstieg
+    title: So klingen Gedanken
+    blocks:
+      - type: text
+        text: |
+          Ich kann die Merkmale eines inneren Monologs im Text finden.
+
+          Gedanken kommen nicht schön der Reihe nach. Sie springen. Deshalb hat ein innerer Monolog diese Merkmale:
+      - type: table
+        caption: Woran erkennst du einen inneren Monolog?
+        header: [Merkmal, So sieht es aus]
+        rows:
+          - ["**Ich-Form**", "Die Figur sagt „ich“ zu sich. Andere dürfen „er“ oder „sie“ heißen."]
+          - ["**Präsens**", "Was jetzt passiert, steht in der Gegenwart."]
+          - ["**Kein Redebegleitsatz**", "Kein „sage ich“, „denke ich“, „rief sie“."]
+          - ["**Sprunghafte Gedanken**", "Fragen an sich selbst, Ausrufe und abgebrochene Sätze mit „…“."]
+  - type: section
+    id: beispiel
+    title: Richtig und falsch
+    blocks:
+      - type: example
+        title: Leon auf dem Sprungturm
+        blocks:
+          - type: text
+            text: |
+              **So ist es ein innerer Monolog:** Ganz schön hoch hier. Warum habe ich Ben gesagt, dass ich springe? Umdrehen? Auf keinen Fall! Wenn er lacht, dann …
+
+              „Warum habe ich … gesagt“ schaut zurück, deshalb steht es in der Vergangenheit. Alles, was jetzt passiert, steht im Präsens.
+
+              **Typischer Fehler:** Leon stand oben. „Das ist hoch“, dachte er. Er wollte nicht umdrehen.
+
+              Hier erzählt jemand mit „er“, die Verben stehen in der Vergangenheit, „dachte er“ begleitet die Worte, und nichts springt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: true-false
+        id: rueckblick-praeteritum
+        text: In einem inneren Monolog darf die Figur an etwas Vergangenes denken.
+        answer: true
+        explanation: "Ja: „Gestern war er noch nett zu mir.“ Nur das, was gerade geschieht, steht im Präsens."
+      - type: text
+        text: Hier denkt jemand vor dem Schulfest. Wähle eine Stelle im Text aus (mit der Maus ziehen oder lange auf ein Wort drücken). Tippe dann auf den Knopf über dem Text.
+      - type: vue-component
+        id: kuchen-markieren
+        component: MarkingExercise
+        props:
+          text: { file: monolog-kuchen }
+          credit: { file: monolog-kuchen, as: credit }
+          tasks:
+            - task: Markiere alle Fragen, die die Figur sich selbst stellt.
+              category: Frage an sich selbst
+              passages:
+                - Habe ich den Ofen zu früh geöffnet
+                - Was kann ich noch retten
+                - Vielleicht fülle ich das Loch mit Erdbeeren
+            - task: Markiere alle Ausrufe.
+              category: Ausruf
+              passages:
+                - Oh nein
+                - Genau
+                - Schnell zum Kühlschrank
+            - task: Markiere alle abgebrochenen Sätze.
+              category: Abgebrochener Satz
+              passages:
+                - Wenn sie das sieht, dann
+                - Aber falls keine mehr da sind
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                - { quote: Habe ich den Ofen zu früh geöffnet }
+                - { quote: Was kann ich noch retten }
+                - { quote: Vielleicht fülle ich das Loch mit Erdbeeren }
+            - seed: 2
+              answer: [{ quote: Oh nein }, { quote: Genau }, { quote: Schnell zum Kühlschrank }]
+            - seed: 3
+              answer: [{ quote: "Wenn sie das sieht, dann" }, { quote: Aber falls keine mehr da sind }]
+          rejected:
+            - seed: 1
+              answer: [{ quote: Habe ich den Ofen zu früh geöffnet }]
+            - seed: 2
+              answer: [{ quote: Bestimmt }]
+      - type: multiple-choice
+        id: monolog-saetze
+        text: Mara steht im Dunkeln vor ihrer Haustür. Welche zwei Sätze passen in ihren inneren Monolog?
+        options:
+          - text: Sie sucht in ihrer Jacke nach dem Schlüssel.
+            correct: false
+            info: Mit „Sie sucht“ erzählt jemand über Mara.
+          - text: Wo habe ich bloß den Schlüssel hingesteckt?
+            correct: true
+            info: Eine Frage an sich selbst in der Ich-Form.
+          - text: „Ich finde ihn nicht“, sage ich leise.
+            correct: false
+            info: „sage ich“ ist ein Redebegleitsatz.
+          - text: Die linke Tasche! Nein, da ist nur ein Bonbon.
+            correct: true
+            info: Ausruf und Gedankensprung, genau jetzt.
+        explanation: Sätze im inneren Monolog klingen nach dem, was gerade im Kopf passiert.
+      - type: text
+        text: "Schwerer: In jedem Entwurf fehlt oder stört genau ein Merkmal. Welches?"
+      - type: generated
+        id: merkmal-benennen
+        given:
+          e: { pick: 1, from: { data: monolog-merkmale } }
+        task:
+          text: "{{e.lage}}\n\nSo steht es im Entwurf: „{{e.text}}“\n\nWelches Merkmal fehlt oder ist gestört?"
+        answer:
+          value: e.merkmal
+          compare: { choice: [Ich-Form, Präsens, kein Redebegleitsatz, sprunghafte Gedanken] }
+        mistakes:
+          - { value: e.f1, message: "{{e.hinweis}}" }
+          - { value: e.f2, message: "{{e.hinweis}}" }
+          - { value: e.f3, message: "{{e.hinweis}}" }
+        hint: "Prüfe der Reihe nach: Wer spricht über wen? In welcher Zeit? Gibt es „sage ich“? Springen die Gedanken?"
