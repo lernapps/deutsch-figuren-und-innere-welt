@@ -56,6 +56,34 @@
       ]
     },
     {
+      "path": "charakterisierung/direkt-indirekt/",
+      "title": "Gesagt oder gezeigt?",
+      "competencies": [
+        "figur-charakterisieren"
+      ]
+    },
+    {
+      "path": "charakterisierung/treppe/",
+      "title": "Die Treppe zur Eigenschaft",
+      "competencies": [
+        "figur-charakterisieren"
+      ]
+    },
+    {
+      "path": "charakterisierung/aufbau/",
+      "title": "So ist eine Charakterisierung gebaut",
+      "competencies": [
+        "figur-charakterisieren"
+      ]
+    },
+    {
+      "path": "charakterisierung/schreiben/",
+      "title": "Überarbeiten und selbst schreiben",
+      "competencies": [
+        "figur-charakterisieren"
+      ]
+    },
+    {
       "path": "monolog/das-brauchst-du/",
       "title": "Das brauchst du hier",
       "recap": "deutsch/fortsetzen-und-umschreiben"
