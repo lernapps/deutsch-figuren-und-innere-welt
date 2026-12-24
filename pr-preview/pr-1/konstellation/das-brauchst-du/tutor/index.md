@@ -51,7 +51,7 @@ Dabei hilft dir die **Figurenkarte** mit vier Feldern. In diesem Kapitel nimmst 
 
 Die vier Felder der Figurenkarte:
 - Feld | Frage
-- Aussehen | Was kann man sehen oder hören?
+- Aussehen | Wie sieht sie aus?
 - Eigenschaften | Wie ist die Figur?
 - Wünsche | Was will sie, was hofft oder fürchtet sie?
 - Beziehungen | Zu wem steht sie wie?

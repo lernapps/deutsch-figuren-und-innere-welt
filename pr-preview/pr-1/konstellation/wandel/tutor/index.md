@@ -65,13 +65,11 @@ So erklärst du ein Schaubild in drei Sätzen:
 
 **Falsch:** „Noor und Leon sind befreundet.“ Ein Schaubild für alles verschweigt, dass sie zuerst um das Beet stritten.
 
-### Der alte Großvater und der Enkel
+### Märchen und Übung
 
 Ein Märchen der Brüder Grimm. Ein **irdenes** Schüsselchen ist aus Ton, **Heller** sind kleine Münzen, **alsofort** heißt sofort, ein **Tröglein** ist ein kleiner Futtertrog.
 
 Interaktiv: Es war einmal ein steinalter Mann, dem waren die Augen trüb geworden, die Ohren taub, und die Knie zitterten ihm. Wenn er nun bei Tische saß und den Löffel kaum halten konnte, schüttete er Suppe auf das Tischtuch, und es floss ihm auch etwas wieder aus dem Mund. Sein Sohn und dessen Frau ekelten sich davor, und deswegen musste sich der alte Großvater endlich hinter den Ofen in die Ecke setzen, und sie gaben ihm sein Essen in ein irdenes Schüsselchen und noch dazu nicht einmal satt; da sah er betrübt nach dem Tisch, und die Augen wurden ihm nass. Einmal auch konnten seine zitterigen Hände das Schüsselchen nicht festhalten, es fiel zur Erde und zerbrach. Die junge Frau schalt, er sagte aber nichts und seufzte nur. Da kaufte sie ihm ein hölzernes Schüsselchen für ein paar Heller, daraus musste er nun essen. Wie sie da so sitzen, so trägt der kleine Enkel von vier Jahren auf der Erde kleine Brettlein zusammen. „Was machst du da?“, fragte der Vater. „Ich mache ein Tröglein“, antwortete das Kind, „daraus sollen Vater und Mutter essen, wenn ich groß bin.“ Da sahen sich Mann und Frau eine Weile an, fingen endlich an zu weinen, holten alsofort den alten Großvater an den Tisch und ließen ihn von nun an immer mitessen, sagten auch nichts, wenn er ein wenig verschüttete.
-
-### Übung
 
 - Aufgabe `reihenfolge` (unten)
 
@@ -82,8 +80,6 @@ Jetzt zwei Schaubilder: **vorher** und **nachher**. Verwandt sind die drei die g
 - Aufgabe `wandel-bild` (unten)
 
 - Aufgabe `nachher-belege` (unten)
-
-### Jetzt erklärst du
 
 - Aufgabe `schaubild-erklaeren` (unten)
 
@@ -102,7 +98,7 @@ Jetzt zwei Schaubilder: **vorher** und **nachher**. Verwandt sind die drei die g
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Das irdene Schüsselchen fällt zur Erde und zerbricht. – Danach wird der Großvater noch schlechter behandelt.
   - ✗ Die junge Frau schalt, und der Großvater seufzte nur. – Das zeigt den Stand vorher, nichts ändert sich dadurch.
-  - ✗ Der Vater fragt den Enkel, warum er nicht mit am Tisch isst. – Lies genau, was der Vater fragt und wer davon spricht.
+  - ✗ Der Vater fragt den Enkel, warum er nicht mit am Tisch isst. – Der Vater fragt nur, was der Junge da macht. Ändert sich schon durch die Frage etwas?
   - ✓ Der Enkel sagt, für wen er das Tröglein baut. – Die Eltern sehen, dass ihnen dasselbe geschehen könnte.
 - Lösung: Der Enkel sagt, für wen er das Tröglein baut.
 - Erklärung: Der Wendepunkt ist das, was der Enkel antwortet. Darauf weinen Mann und Frau.
@@ -117,11 +113,11 @@ Jetzt zwei Schaubilder: **vorher** und **nachher**. Verwandt sind die drei die g
   - F1: Eine Art gewählt, die die Textstelle nicht zeigt: Was tun oder sagen die beiden zueinander?
 - Link zu Nummer n: `../?wandel-bild=n&via=tutor#wandel-bild`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: **Vorher.** Vorher (bis Z. 21): Wie gehen die Erwachsenen miteinander um? Junge Frau · Großvater · Sohn befreundet, verfeindet, verliebt, abhängig, Rivalen **Nachher.** Nachher (ab Z. 28): Wie gehen sie jetzt miteinander um? Junge Frau · Großvater · Sohn befreundet, verfeindet, verliebt, abhängig, Rivalen → Lösung: **Vorher** - Großvater und Sohn: verfeindet (Z. 10) - Großvater und Junge Frau: verfeindet (Z. 18) **Nachher** - Großvater und Sohn: befreundet (Z. 30) - Großvater und Junge Frau: befreundet (Z. 31)
-  - Nr. 2: **Vorher.** Vorher (bis Z. 21): Wie gehen die Erwachsenen miteinander um? Sohn · Großvater · Junge Frau befreundet, verfeindet, verliebt, abhängig, Rivalen **Nachher.** Nachher (ab Z. 28): Wie gehen sie jetzt miteinander um? Sohn · Großvater · Junge Frau befreundet, verfeindet, verliebt, abhängig, Rivalen → Lösung: **Vorher** - Großvater und Sohn: verfeindet (Z. 10) - Großvater und Junge Frau: verfeindet (Z. 18) **Nachher** - Großvater und Sohn: befreundet (Z. 30) - Großvater und Junge Frau: befreundet (Z. 31)
-  - Nr. 3: **Vorher.** Vorher (bis Z. 21): Wie gehen die Erwachsenen miteinander um? Junge Frau · Sohn · Großvater befreundet, verfeindet, verliebt, abhängig, Rivalen **Nachher.** Nachher (ab Z. 28): Wie gehen sie jetzt miteinander um? Junge Frau · Sohn · Großvater befreundet, verfeindet, verliebt, abhängig, Rivalen → Lösung: **Vorher** - Großvater und Sohn: verfeindet (Z. 10) - Großvater und Junge Frau: verfeindet (Z. 18) **Nachher** - Großvater und Sohn: befreundet (Z. 30) - Großvater und Junge Frau: befreundet (Z. 31)
-  - Nr. 4: **Vorher.** Vorher (bis Z. 21): Wie gehen die Erwachsenen miteinander um? Sohn · Junge Frau · Großvater befreundet, verfeindet, verliebt, abhängig, Rivalen **Nachher.** Nachher (ab Z. 28): Wie gehen sie jetzt miteinander um? Sohn · Junge Frau · Großvater befreundet, verfeindet, verliebt, abhängig, Rivalen → Lösung: **Vorher** - Großvater und Sohn: verfeindet (Z. 10) - Großvater und Junge Frau: verfeindet (Z. 18) **Nachher** - Großvater und Sohn: befreundet (Z. 30) - Großvater und Junge Frau: befreundet (Z. 31)
-  - Nr. 5: **Vorher.** Vorher (bis Z. 21): Wie gehen die Erwachsenen miteinander um? Großvater · Junge Frau · Sohn befreundet, verfeindet, verliebt, abhängig, Rivalen **Nachher.** Nachher (ab Z. 28): Wie gehen sie jetzt miteinander um? Großvater · Junge Frau · Sohn befreundet, verfeindet, verliebt, abhängig, Rivalen → Lösung: **Vorher** - Großvater und Sohn: verfeindet (Z. 10) - Großvater und Junge Frau: verfeindet (Z. 18) **Nachher** - Großvater und Sohn: befreundet (Z. 30) - Großvater und Junge Frau: befreundet (Z. 31)
+  - Nr. 1: **Vorher.** Vorher (bis Z. 21): Wie gehen die Erwachsenen miteinander um? Junge Frau · Großvater · Sohn befreundet, verfeindet, verliebt, abhängig, Rivalen **Nachher.** Nachher (ab Z. 28): Wie gehen sie jetzt miteinander um? „Befreundet“ heißt hier: Sie gehen gut miteinander um. Junge Frau · Großvater · Sohn befreundet, verfeindet, verliebt, abhängig, Rivalen → Lösung: **Vorher** - Großvater und Sohn: verfeindet (Z. 10) - Großvater und Junge Frau: verfeindet (Z. 18) **Nachher** - Großvater und Sohn: befreundet (Z. 30) - Großvater und Junge Frau: befreundet (Z. 31)
+  - Nr. 2: **Vorher.** Vorher (bis Z. 21): Wie gehen die Erwachsenen miteinander um? Sohn · Großvater · Junge Frau befreundet, verfeindet, verliebt, abhängig, Rivalen **Nachher.** Nachher (ab Z. 28): Wie gehen sie jetzt miteinander um? „Befreundet“ heißt hier: Sie gehen gut miteinander um. Sohn · Großvater · Junge Frau befreundet, verfeindet, verliebt, abhängig, Rivalen → Lösung: **Vorher** - Großvater und Sohn: verfeindet (Z. 10) - Großvater und Junge Frau: verfeindet (Z. 18) **Nachher** - Großvater und Sohn: befreundet (Z. 30) - Großvater und Junge Frau: befreundet (Z. 31)
+  - Nr. 3: **Vorher.** Vorher (bis Z. 21): Wie gehen die Erwachsenen miteinander um? Junge Frau · Sohn · Großvater befreundet, verfeindet, verliebt, abhängig, Rivalen **Nachher.** Nachher (ab Z. 28): Wie gehen sie jetzt miteinander um? „Befreundet“ heißt hier: Sie gehen gut miteinander um. Junge Frau · Sohn · Großvater befreundet, verfeindet, verliebt, abhängig, Rivalen → Lösung: **Vorher** - Großvater und Sohn: verfeindet (Z. 10) - Großvater und Junge Frau: verfeindet (Z. 18) **Nachher** - Großvater und Sohn: befreundet (Z. 30) - Großvater und Junge Frau: befreundet (Z. 31)
+  - Nr. 4: **Vorher.** Vorher (bis Z. 21): Wie gehen die Erwachsenen miteinander um? Sohn · Junge Frau · Großvater befreundet, verfeindet, verliebt, abhängig, Rivalen **Nachher.** Nachher (ab Z. 28): Wie gehen sie jetzt miteinander um? „Befreundet“ heißt hier: Sie gehen gut miteinander um. Sohn · Junge Frau · Großvater befreundet, verfeindet, verliebt, abhängig, Rivalen → Lösung: **Vorher** - Großvater und Sohn: verfeindet (Z. 10) - Großvater und Junge Frau: verfeindet (Z. 18) **Nachher** - Großvater und Sohn: befreundet (Z. 30) - Großvater und Junge Frau: befreundet (Z. 31)
+  - Nr. 5: **Vorher.** Vorher (bis Z. 21): Wie gehen die Erwachsenen miteinander um? Großvater · Junge Frau · Sohn befreundet, verfeindet, verliebt, abhängig, Rivalen **Nachher.** Nachher (ab Z. 28): Wie gehen sie jetzt miteinander um? „Befreundet“ heißt hier: Sie gehen gut miteinander um. Großvater · Junge Frau · Sohn befreundet, verfeindet, verliebt, abhängig, Rivalen → Lösung: **Vorher** - Großvater und Sohn: verfeindet (Z. 10) - Großvater und Junge Frau: verfeindet (Z. 18) **Nachher** - Großvater und Sohn: befreundet (Z. 30) - Großvater und Junge Frau: befreundet (Z. 31)
 
 ### Aufgabe nachher-belege
 

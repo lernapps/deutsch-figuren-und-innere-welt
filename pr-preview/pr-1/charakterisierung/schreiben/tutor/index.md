@@ -54,13 +54,15 @@ Lies deinen Text mit vier Fragen:
 - Steht alles im **Präsens** (auch wenn die Geschichte in der Vergangenheit erzählt ist)?
 - Trennt der Schluss **deine Einschätzung** vom Text?
 
-### Fehler finden
+### Fehler finden und selbst schreiben
+
+Interaktiv: Mira war ein stilles Mädchen, das lieber zuhörte als redete. Sie trug fast immer einen grünen Pullover, dessen Ärmel weit über ihre Hände hingen. Seit Ostern lag ihre Nachbarin, Frau Aydin, im Krankenhaus, und Mira goss für sie die Beete. Jeden Morgen vor der Schule stand sie mit der Kanne im Garten. Auf einem Zettel hakte sie ab, welches Beet schon Wasser hatte. Kein einziges Mal fehlte ein Haken. Wenn Frau Aydin heimkam, sollte alles noch grün sein. Eines Morgens lagen die jungen Bohnen flach auf der Erde. Der Wind hatte in der Nacht die Stangen umgeworfen. „Ach, das wächst schon wieder“, sagte ihr Bruder Jaro. Mira schüttelte den Kopf und kniete sich ins nasse Beet. Sie richtete jede Stange auf und band die Ranken fest, bis ihre Finger klamm waren. Zweimal kippte eine Stange wieder um. Beim dritten Mal holte sie Steine und stützte sie ab. Nebenan schaute Herr Wenzel über den Zaun. In der Straße hieß es, er sei ein Brummbär. „Die Schnur ist viel zu fest“, knurrte er. Mira wurde rot und sah auf ihre Schuhe. Dann holte sie tief Luft und fragte: „Zeigen Sie es mir?“ Herr Wenzel brummte etwas, kam aber herüber. Er knotete ihr eine lockere Schlinge vor und sagte kein Wort. Am nächsten Tag legte er weiche Schnur vor Frau Aydins Tür. Am Abend malte Mira eine Karte für Frau Aydin. „Alle Bohnen stehen“, schrieb sie darunter. Dass die Stangen umgefallen waren, verschwieg sie, damit Frau Aydin sich im Bett keine Sorgen machte. Dann stellte sie den Wecker eine Viertelstunde früher.
 
 Jemand hat Herrn Wenzel aus der Erzählung „Die Bohnenstangen“
 charakterisiert. Die Sätze sind nummeriert.
 
 1. In der Geschichte geht es um Herrn Wenzel, einen Nachbarn von Frau Aydin.
-2. In der Straße gilt er als Brummbär (Z. 19).
+2. In der Straße gilt er als Brummbär (vgl. Z. 19).
 3. Er half Mira, denn er „kam aber herüber“ (Z. 23).
 4. Er ist sehr großzügig und klug.
 5. Am nächsten Tag legt er „weiche Schnur vor Frau Aydins Tür“ (Z. 25).
@@ -73,8 +75,6 @@ charakterisiert. Die Sätze sind nummeriert.
 - Aufgabe `praesens-verbessern` (unten)
 
 - Aufgabe `schluss-verbessern` (unten)
-
-### Jetzt du
 
 - Aufgabe `mira-charakterisieren` (unten)
 
@@ -127,13 +127,13 @@ charakterisiert. Die Sätze sind nummeriert.
 
 ### Aufgabe mira-charakterisieren
 
-- Aufgabe: Schreibe eine Charakterisierung von **Mira** aus der Erzählung „Die Bohnenstangen“. Die Geschichte wurde für diese App geschrieben: Schreib das an die Stelle von Autorin oder Autor. Nutze deine Figurenkarte als Plan. Den Text findest du auf der [Seite zur Treppe](/charakterisierung/treppe/#text).
+- Aufgabe: Schreibe eine Charakterisierung von **Mira** aus der Erzählung „Die Bohnenstangen“. Die Geschichte wurde für diese App geschrieben: Schreib das an die Stelle von Autorin oder Autor. Nutze deine Figurenkarte als Plan. Der Text steht oben auf dieser Seite.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Die Einleitung nennt Titel, Autorin oder Autor und die Figur. Quelle: [/charakterisierung/aufbau/#bauplan](../../../charakterisierung/aufbau/#bauplan)
   - P2 (Inhalt) Jede Eigenschaft hat einen Beleg mit Zeile. Quelle: [/charakterisierung/treppe/#prinzip](../../../charakterisierung/treppe/#prinzip)
   - P3 (Form) Der Text steht im Präsens.
   - P4 (Inhalt) Der Schluss trennt deine eigene Einschätzung vom Text. Quelle: [/charakterisierung/aufbau/#bauplan](../../../charakterisierung/aufbau/#bauplan)
-- Musterantwort: In der Erzählung „Die Bohnenstangen“, die für diese App geschrieben wurde, lernt man das Mädchen Mira kennen. Mira trägt fast immer einen grünen Pullover, dessen Ärmel über ihre Hände hängen (Z. 2–3). Sie ist still, denn sie „lieber zuhörte als redete“ (Z. 1). Außerdem ist sie gewissenhaft: „Kein einziges Mal fehlte ein Haken“ (Z. 8). Sie ist hartnäckig, denn als die Stange zum dritten Mal kippt, holt sie Steine (Z. 17). Trotz ihrer Scheu ist sie mutig: Sie holt tief Luft und fragt Herrn Wenzel um Hilfe (Z. 22). Mira hat ein gutes Verhältnis zu ihrer Nachbarin Frau Aydin, für die sie die Beete gießt (Z. 4–5). Herrn Wenzel kennt sie vorher kaum. Ich finde Mira besonders rücksichtsvoll, weil sie Frau Aydin die umgefallenen Stangen verschweigt, damit sie sich keine Sorgen macht (Z. 28–29).
+- Musterantwort: In der Erzählung „Die Bohnenstangen“, die für diese App geschrieben wurde, lernt man das Mädchen Mira kennen. Mira trägt fast immer einen grünen Pullover, dessen Ärmel über ihre Hände hängen (vgl. Z. 2–3). Sie ist still, denn sie ist ein Mädchen, „das lieber zuhörte als redete“ (Z. 1). Außerdem ist sie gewissenhaft: „Kein einziges Mal fehlte ein Haken“ (Z. 8). Sie ist hartnäckig, denn als die Stange zum dritten Mal kippt, holt sie Steine (vgl. Z. 17). Trotz ihrer Scheu ist sie mutig: Sie holt tief Luft und fragt Herrn Wenzel um Hilfe (vgl. Z. 22). Mira hat ein gutes Verhältnis zu ihrer Nachbarin Frau Aydin, für die sie die Beete gießt (vgl. Z. 4–5). Über Herrn Wenzel heißt es, er sei ein Brummbär (vgl. Z. 19). Ich finde Mira besonders rücksichtsvoll, weil sie Frau Aydin die umgefallenen Stangen verschweigt, damit sie sich keine Sorgen macht (vgl. Z. 28–29).
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#mira-charakterisieren](../?via=tutor#mira-charakterisieren)

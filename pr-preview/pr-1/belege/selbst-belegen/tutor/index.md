@@ -47,17 +47,15 @@ Eine eigene Aussage über eine Figur aufschreiben und mit Zitat und Zeilenangabe
 
 Ich kann eine eigene Aussage mit Zitat und Zeilenangabe aufschreiben.
 
-Ein Beleg im Satz hat drei Teile: deine **Aussage**, das **Zitat** in Anführungszeichen und die **Zeile** in Klammern. Zum Beispiel: Nele bereitet den Auftritt mit vor, denn sie „ordnete … die Kostüme“ (Z. 3).
+Ein Beleg im Satz hat drei Teile: deine **Aussage**, das **Zitat** in Anführungszeichen und die **Zeile** in Klammern. Zum Beispiel: Nele bereitet den Auftritt mit vor, denn neben Tim „ordnete Nele die Kostüme“ (Z. 3).
 
-Das Zitat schreibst du genau so ab, wie es im Text steht. Lässt du Wörter weg, setzt du drei Punkte …
+Das Zitat schreibst du genau so ab, wie es im Text steht. Hier übst du das Zitat. Später darfst du eine Stelle auch mit eigenen Worten wiedergeben, dann schreibst du (vgl. Z. …).
 
 - Aufgabe `schreibweise` (unten)
 
-### Der Text
+### Text und dein Beleg
 
 Interaktiv: Im Gang hinter der Bühne war es eng und warm. Tim saß auf einer Kiste und knetete seine Mütze. Neben ihm ordnete Nele die Kostüme. „Gleich sind wir dran“, sagte sie leise. Tim nickte, aber er sah nicht hoch. Seit drei Wochen übten sie das Stück jeden Tag. Tim kannte seinen ganzen Text auswendig. Trotzdem flüsterte er ihn jetzt noch einmal. Bei der dritten Zeile stockte er. Nele legte ihm die Hand auf die Schulter. „Du kannst das doch“, sagte sie. „Und wenn ich es vergesse?“, fragte Tim. Nele zog einen Zettel aus der Tasche. Darauf stand in großen Buchstaben sein erster Satz. Herr Yilmaz öffnete die Tür zum Saal einen Spalt. Draußen klatschten die Eltern schon. Tim stand auf, steckte die Mütze in die Tasche und atmete dreimal tief ein. Dann trat er als Erster auf die Bühne.
-
-### Dein Beleg
 
 - Aufgabe `eigener-beleg` (unten)
 
@@ -66,11 +64,11 @@ Interaktiv: Im Gang hinter der Bühne war es eng und warm. Tim saß auf einer Ki
 - Aufgabe: Welcher Satz belegt richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nele ist nicht allein, denn Tim sitzt auf einer Kiste (Z. 2). – Hier fehlt das Zitat. Ohne Anführungszeichen sieht man nicht, was aus dem Text stammt.
-  - ✓ Tim wartet, denn er „saß auf einer Kiste“ (Z. 2). – Aussage, wörtliches Zitat in Anführungszeichen und Zeile in Klammern.
-  - ✗ Tim wartet, denn er „sitzt auf einem Karton“ (Z. 2). – Im Text steht etwas anderes. Ein Zitat ändert keine Wörter.
-  - ✗ Tim wartet, denn er „saß auf einer Kiste“. – Die Zeilenangabe fehlt. So findet niemand die Stelle.
-- Lösung: Tim wartet, denn er „saß auf einer Kiste“ (Z. 2).
+  - ✗ Tim ist unruhig, denn er knetet seine Mütze (Z. 2). – Hier fehlt das Zitat. Ohne Anführungszeichen sieht man nicht, was aus dem Text stammt.
+  - ✓ Tim ist unruhig, denn er „knetete seine Mütze“ (Z. 2). – Aussage, wörtliches Zitat in Anführungszeichen und Zeile in Klammern.
+  - ✗ Tim ist unruhig, denn er „drückte seine Kappe“ (Z. 2). – Im Text steht etwas anderes. Ein Zitat ändert keine Wörter.
+  - ✗ Tim ist unruhig, denn er „knetete seine Mütze“. – Die Zeilenangabe fehlt. So findet niemand die Stelle.
+- Lösung: Tim ist unruhig, denn er „knetete seine Mütze“ (Z. 2).
 - Erklärung: Zitat in Anführungszeichen, unverändert, dahinter die Zeile. Der Satzpunkt steht nach der Klammer.
 - Link: [../?via=tutor#schreibweise](../?via=tutor#schreibweise)
 
@@ -79,7 +77,7 @@ Interaktiv: Im Gang hinter der Bühne war es eng und warm. Tim saß auf einer Ki
 - Aufgabe: Schreib eine Aussage darüber, wie es Tim oder Nele geht, und belege sie mit einem Zitat und der Zeile. Ein Satz oder zwei.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Aussage sagt etwas über Tim oder Nele, das man an der Stelle sehen kann. Quelle: [/belege/zeile-waehlen/#einstieg](../../../belege/zeile-waehlen/#einstieg)
+  - P1 (Inhalt) Die Aussage sagt etwas über Tim oder Nele, das die Stelle zeigt. Quelle: [/belege/zeile-waehlen/#einstieg](../../../belege/zeile-waehlen/#einstieg)
   - P2 (Inhalt) Das Zitat steht genau so im Text und in Anführungszeichen. Quelle: [/belege/selbst-belegen/#einstieg](../../../belege/selbst-belegen/#einstieg)
   - P3 (Inhalt) Die Zeilenangabe stimmt und steht in Klammern hinter dem Zitat. Quelle: [/belege/zeile-waehlen/#beispiel](../../../belege/zeile-waehlen/#beispiel)
   - P4 (Form) Ein ganzer Satz mit Begründung (denn …, weil …, das sieht man daran, dass …).
