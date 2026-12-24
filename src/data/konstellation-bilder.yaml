@@ -1,0 +1,54 @@
+# Schaubilder der Figurenkonstellation. Zeilen wie in Belegsuche (Leerzeilen zählen nicht). Text Seifenkiste für diese App
+# geschrieben (CC BY 4.0); Grimm „Der alte Großvater und der Enkel“ (gemeinfrei).
+- id: trio
+  titel: Das kleine Schaubild
+  auftrag: Wie stehen diese drei Figuren zueinander? Setz für jedes Paar, das im Text zusammenhängt, einen Pfeil.
+  figuren:
+    - { id: mira, name: Mira }
+    - { id: aylin, name: Aylin }
+    - { id: jonas, name: Jonas }
+  pfeile:
+    - { von: mira, zu: aylin, arten: [befreundet], zeile: 13 }
+    - { von: mira, zu: jonas, arten: [rivalen], zeile: 17 }
+    - { von: aylin, zu: jonas, arten: [verliebt], zeile: 18 }
+- id: alle
+  titel: Das ganze Schaubild
+  auftrag: Baue das ganze Schaubild. Nicht jedes Paar hat im Text eine Beziehung.
+  figuren:
+    - { id: mira, name: Mira }
+    - { id: aylin, name: Aylin }
+    - { id: jonas, name: Jonas }
+    - { id: paul, name: Paul }
+    - { id: brandt, name: Herr Brandt, vonName: von Herrn Brandt }
+    - { id: kron, name: Frau Kron }
+  pfeile:
+    - { von: mira, zu: aylin, arten: [befreundet], zeile: 13 }
+    - { von: mira, zu: jonas, arten: [rivalen], zeile: 17 }
+    - { von: aylin, zu: jonas, arten: [verliebt], zeile: 18 }
+    - { von: mira, zu: paul, arten: [verwandt], zeile: 21 }
+    - { von: mira, zu: brandt, arten: [abhaengig], zeile: 3 }
+    - { von: brandt, zu: kron, arten: [verfeindet], zeile: 8 }
+- id: vorher
+  titel: Vorher
+  auftrag: "Vorher (bis Z. 21): Wie gehen die Erwachsenen miteinander um?"
+  arten: [befreundet, verfeindet, verliebt, abhaengig, rivalen]
+  figuren:
+    - { id: opa, name: Großvater, vonName: vom Großvater }
+    - { id: sohn, name: Sohn, vonName: vom Sohn }
+    - { id: frau, name: Junge Frau, vonName: von der jungen Frau }
+  pfeile:
+    - { von: opa, zu: sohn, arten: [verfeindet, abhaengig], zeile: 10 }
+    - { von: opa, zu: frau, arten: [verfeindet, abhaengig], zeile: 18 }
+    - { von: sohn, zu: frau, arten: [befreundet, verliebt], zeile: 8, freiwillig: true, egal: true }
+- id: nachher
+  titel: Nachher
+  auftrag: "Nachher (ab Z. 28): Wie gehen sie jetzt miteinander um?"
+  arten: [befreundet, verfeindet, verliebt, abhaengig, rivalen]
+  figuren:
+    - { id: opa, name: Großvater, vonName: vom Großvater }
+    - { id: sohn, name: Sohn, vonName: vom Sohn }
+    - { id: frau, name: Junge Frau, vonName: von der jungen Frau }
+  pfeile:
+    - { von: opa, zu: sohn, arten: [befreundet, abhaengig], zeile: 30, wandel: true }
+    - { von: opa, zu: frau, arten: [befreundet, abhaengig], zeile: 31, wandel: true }
+    - { von: sohn, zu: frau, arten: [befreundet, verliebt], zeile: 28, freiwillig: true, egal: true }

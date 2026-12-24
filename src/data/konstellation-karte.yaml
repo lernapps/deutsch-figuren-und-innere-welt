@@ -1,0 +1,36 @@
+# Figur für die Wiederholung der Figurenkarte. Für diese App geschrieben (CC BY 4.0).
+- id: frieda
+  name: Frieda
+  rolle: haupt
+  stellen:
+    - { id: k1, text: "trägt eine grüne Regenjacke", feld: aussehen, grund: "Eine Jacke kann man sehen." }
+    - { id: k2, text: "hat kurze, rote Haare", feld: aussehen, grund: "Die Haare kann man sehen." }
+    - id: k3
+      text: "teilt ihr Pausenbrot, ohne dass jemand fragt"
+      feld: eigenschaften
+      grund: "Aus dem Tun schließt du, wie sie ist: großzügig."
+    - {
+        id: k4,
+        text: "gibt nicht auf, auch wenn es lange dauert",
+        feld: eigenschaften,
+        grund: "Das sagt, wie sie ist: ausdauernd.",
+      }
+    - { id: k5, text: "möchte einmal im Chor allein singen", feld: wuensche, grund: "„möchte“ zeigt, was sie will." }
+    - {
+        id: k6,
+        text: "hofft, dass der Ausflug nicht ausfällt",
+        feld: wuensche,
+        grund: "„hofft“ zeigt, was sie sich wünscht.",
+      }
+    - {
+        id: k7,
+        text: "ist die große Schwester von Emil",
+        feld: beziehungen,
+        grund: "Es geht darum, wer Emil für sie ist.",
+      }
+    - {
+        id: k8,
+        text: "streitet oft mit ihrem Nachbarn",
+        feld: beziehungen,
+        grund: "Es geht darum, wie sie zum Nachbarn steht.",
+      }
