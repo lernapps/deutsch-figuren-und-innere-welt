@@ -90,8 +90,6 @@ Erst leicht. Welche Art zeigt jeder Satz?
 
 - Aufgabe `art-zum-satz` (unten)
 
-- Aufgabe `pfeil-zur-zeile` (unten)
-
 - Aufgabe `richtung` (unten)
 
 Jetzt das Schaubild. Wähle **Figur A**, **Figur B** und die **Art**, bei „verliebt“ und „abhängig“ auch die **Richtung**, und drück „Pfeil setzen“. Ein neuer Pfeil für dasselbe Paar ersetzt den alten. Fang mit drei Figuren an.
@@ -102,6 +100,8 @@ Nun alle sechs Figuren. Achtung, nicht jedes Paar bekommt einen Pfeil.
 
 - Aufgabe `alle` (unten)
 
+- Aufgabe `pfeil-zur-zeile` (unten)
+
 - Aufgabe `pfeil-pruefen` (unten)
 
 ### Aufgabe art-zum-satz
@@ -111,14 +111,6 @@ Nun alle sechs Figuren. Achtung, nicht jedes Paar bekommt einen Pfeil.
 - Lösung: Seit sie klein sind, erzählen Lia und Sara sich jedes Geheimnis. – befreundet; Onkel Ben holt seine Nichte vom Zug ab. – verwandt; Nur Kim kann Noras Fahrrad reparieren, und ohne Fahrrad kommt Nora nicht zur Probe. – abhängig; Jan und Enno wollen beide Klassensprecher werden. – Rivalen
 - Erklärung: Das Signal steht im Satz, etwa „jedes Geheimnis“, „Onkel … Nichte“, „ohne … nicht“ und „beide wollen“.
 - Link: [../?via=tutor#art-zum-satz](../?via=tutor#art-zum-satz)
-
-### Aufgabe pfeil-zur-zeile
-
-- Aufgabe: In der Seifenkiste steht zu jeder Beziehung eine Stelle. Welche Stelle gehört zu welchem Pfeil?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Rosa ist abhängig von Herrn Brandt – „Nur er hatte eine Säge und Schrauben“ (Z. 2); Rosa und Jonas sind Rivalen – „Beide wollten ihn, und nur einer konnte ihn holen.“ (Z. 17); Rosa und Aylin sind befreundet – „erzählten die beiden sich alles“ (Z. 13)
-- Erklärung: Zu jedem Pfeil gehört eine Stelle, an der die beiden etwas tun, sagen oder voneinander brauchen.
-- Link: [../?via=tutor#pfeil-zur-zeile](../?via=tutor#pfeil-zur-zeile)
 
 ### Aufgabe richtung
 
@@ -219,6 +211,14 @@ Nun alle sechs Figuren. Achtung, nicht jedes Paar bekommt einen Pfeil.
   - Nr. 65: **Das ganze Schaubild.** Baue das ganze Schaubild. Nicht jedes Paar hat im Text eine Beziehung. Aylin · Frau Kron · Paul · Jonas · Rosa · Herr Brandt befreundet, verwandt, verfeindet, verliebt, abhängig, Rivalen → Lösung: **Das ganze Schaubild** - Rosa und Aylin: befreundet (Z. 13) - Rosa und Jonas: Rivalen (Z. 17) - Aylin ist verliebt in Jonas (Z. 18) - Rosa und Paul: verwandt (Z. 21) - Rosa ist abhängig von Herrn Brandt (Z. 3) - Herr Brandt und Frau Kron: verfeindet (Z. 8)
   - Nr. 66: **Das ganze Schaubild.** Baue das ganze Schaubild. Nicht jedes Paar hat im Text eine Beziehung. Jonas · Aylin · Rosa · Paul · Frau Kron · Herr Brandt befreundet, verwandt, verfeindet, verliebt, abhängig, Rivalen → Lösung: **Das ganze Schaubild** - Rosa und Aylin: befreundet (Z. 13) - Rosa und Jonas: Rivalen (Z. 17) - Aylin ist verliebt in Jonas (Z. 18) - Rosa und Paul: verwandt (Z. 21) - Rosa ist abhängig von Herrn Brandt (Z. 3) - Herr Brandt und Frau Kron: verfeindet (Z. 8)
   - Nr. 67: **Das ganze Schaubild.** Baue das ganze Schaubild. Nicht jedes Paar hat im Text eine Beziehung. Frau Kron · Jonas · Aylin · Herr Brandt · Paul · Rosa befreundet, verwandt, verfeindet, verliebt, abhängig, Rivalen → Lösung: **Das ganze Schaubild** - Rosa und Aylin: befreundet (Z. 13) - Rosa und Jonas: Rivalen (Z. 17) - Aylin ist verliebt in Jonas (Z. 18) - Rosa und Paul: verwandt (Z. 21) - Rosa ist abhängig von Herrn Brandt (Z. 3) - Herr Brandt und Frau Kron: verfeindet (Z. 8)
+
+### Aufgabe pfeil-zur-zeile
+
+- Aufgabe: In „Die Seifenkiste“ steht zu jeder Beziehung eine Stelle. Welche Stelle gehört zu welchem Pfeil?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Rosa ist abhängig von Herrn Brandt – „Nur er hatte eine Säge und Schrauben“ (Z. 2); Rosa und Jonas sind Rivalen – „Beide wollten ihn, und nur einer konnte ihn holen.“ (Z. 17); Rosa und Aylin sind befreundet – „erzählten die beiden sich alles“ (Z. 13)
+- Erklärung: Zu jedem Pfeil gehört eine Stelle, an der die beiden etwas tun, sagen oder voneinander brauchen.
+- Link: [../?via=tutor#pfeil-zur-zeile](../?via=tutor#pfeil-zur-zeile)
 
 ### Aufgabe pfeil-pruefen
 

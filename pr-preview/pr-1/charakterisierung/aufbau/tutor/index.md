@@ -91,12 +91,7 @@ Gibst du eine Stelle mit eigenen Worten wieder, setzt du keine Anführungszeiche
 Bevor du schreibst, hilft der **Schreibfahrplan**: erst Ziel und Adressat, dann Plan, dann Schreiben, dann
 Überarbeiten.
 
-Der Schreibfahrplan: Was fragst du dich an welcher Station?:
-- Station | Frage
-- **1 · Ziel und Adressat** | Für wen schreibe ich, und wozu?
-- **2 · Plan** | Welche Ideen brauche ich, und in welcher Reihenfolge? (Figurenkarte)
-- **3 · Schreiben** | Wie sage ich meinen Plan in Sätzen?
-- **4 · Überarbeiten** | Erfüllt mein Text jede Frage der Checkliste?
+Zum Planen gibt es den **Schreibfahrplan** mit vier Stationen. Erst klärst du Ziel und Adressat, dann planst du (mit der Figurenkarte), dann schreibst du, zuletzt überarbeitest du.
 
 - Aufgabe `fahrplan` (unten)
 
@@ -105,11 +100,11 @@ Der Schreibfahrplan: Was fragst du dich an welcher Station?:
 - Aufgabe: Im Text steht „Opa Rudi dreht die Heizung ab“ (Z. 6). Welcher Satz gibt die Stelle mit eigenen Worten richtig wieder?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er spart an der Wärme (vgl. Z. 6). – Eigene Worte, keine Anführungszeichen, dazu „vgl.“ und die Zeile.
-  - ✗ Er „spart an der Wärme“ (Z. 6). – Anführungszeichen stehen nur um Wörter, die so im Text stehen.
-  - ✗ Er spart an der Wärme (Z. 6). – Ohne „vgl.“ sieht es aus, als stünden diese Wörter im Text.
-  - ✗ Er spart an der Wärme (vgl.). – Die Zeile fehlt.
-- Lösung: Er spart an der Wärme (vgl. Z. 6).
+  - ✓ Er stellt die Heizung ab (vgl. Z. 6). – Eigene Worte, keine Anführungszeichen, dazu „vgl.“ und die Zeile.
+  - ✗ Er „stellt die Heizung ab“ (Z. 6). – Anführungszeichen stehen nur um Wörter, die so im Text stehen.
+  - ✗ Er stellt die Heizung ab (Z. 6). – Ohne „vgl.“ sieht es aus, als stünden diese Wörter im Text.
+  - ✗ Er stellt die Heizung ab (vgl.). – Die Zeile fehlt.
+- Lösung: Er stellt die Heizung ab (vgl. Z. 6).
 - Erklärung: Zitat in Anführungszeichen mit (Z. …), eigene Worte mit (vgl. Z. …).
 - Link: [../?via=tutor#zitat-oder-vgl](../?via=tutor#zitat-oder-vgl)
 
@@ -208,4 +203,5 @@ Der Schreibfahrplan: Was fragst du dich an welcher Station?:
   - Nr. 54: An welche Station gehört jede Karte? Anlass: Für das Lesetagebuch deiner Klasse stellst du eine Figur vor. Adressat: deine Mitschülerinnen und Mitschüler Schreibform: Charakterisierung - „Ich ordne meine Notizen: erst Äußeres, dann Verhalten, dann Beziehungen.“ - „Ich schreibe die Einleitung mit Titel, Autorin oder Autor und Figur.“ - „Ich prüfe, ob jede Eigenschaft eine Zeile hat.“ - „Ich frage mich, für wen ich schreibe und was diese Leute schon wissen.“ → Lösung: - „Ich ordne meine Notizen: erst Äußeres, dann Verhalten, dann Beziehungen.“ → 2 Plan - „Ich schreibe die Einleitung mit Titel, Autorin oder Autor und Figur.“ → 3 Schreiben - „Ich prüfe, ob jede Eigenschaft eine Zeile hat.“ → 4 Überarbeiten - „Ich frage mich, für wen ich schreibe und was diese Leute schon wissen.“ → 1 Ziel und Adressat
   - Nr. 55: An welche Station gehört jede Karte? Anlass: An der Lesewand soll stehen, warum diese Figur interessant ist. Adressat: Kinder, die die Geschichte noch lesen wollen Schreibform: Charakterisierung - „Ich schreibe die Einleitung mit Titel, Autorin oder Autor und Figur.“ - „Ich ändere ein ‚war‘ in ‚ist‘.“ - „Ich frage mich, für wen ich schreibe und was diese Leute schon wissen.“ - „Ich ordne meine Notizen: erst Äußeres, dann Verhalten, dann Beziehungen.“ → Lösung: - „Ich schreibe die Einleitung mit Titel, Autorin oder Autor und Figur.“ → 3 Schreiben - „Ich ändere ein ‚war‘ in ‚ist‘.“ → 4 Überarbeiten - „Ich frage mich, für wen ich schreibe und was diese Leute schon wissen.“ → 1 Ziel und Adressat - „Ich ordne meine Notizen: erst Äußeres, dann Verhalten, dann Beziehungen.“ → 2 Plan
   - Nr. 56: An welche Station gehört jede Karte? Anlass: An der Lesewand soll stehen, warum diese Figur interessant ist. Adressat: Kinder, die die Geschichte noch lesen wollen Schreibform: Charakterisierung - „Ich prüfe, ob jede Eigenschaft eine Zeile hat.“ - „Ich schreibe die Einleitung mit Titel, Autorin oder Autor und Figur.“ - „Ich ordne meine Notizen: erst Äußeres, dann Verhalten, dann Beziehungen.“ - „Ich frage mich, für wen ich schreibe und was diese Leute schon wissen.“ → Lösung: - „Ich prüfe, ob jede Eigenschaft eine Zeile hat.“ → 4 Überarbeiten - „Ich schreibe die Einleitung mit Titel, Autorin oder Autor und Figur.“ → 3 Schreiben - „Ich ordne meine Notizen: erst Äußeres, dann Verhalten, dann Beziehungen.“ → 2 Plan - „Ich frage mich, für wen ich schreibe und was diese Leute schon wissen.“ → 1 Ziel und Adressat
-- Hier stehen die Nummern 1 bis 56 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+  - Nr. 57: An welche Station gehört jede Karte? Anlass: Für das Lesetagebuch deiner Klasse stellst du eine Figur vor. Adressat: deine Mitschülerinnen und Mitschüler Schreibform: Charakterisierung - „Ich frage mich, für wen ich schreibe und was diese Leute schon wissen.“ - „Ich prüfe, ob jede Eigenschaft eine Zeile hat.“ - „Ich ordne meine Notizen: erst Äußeres, dann Verhalten, dann Beziehungen.“ - „Ich schreibe jede Eigenschaft mit ihrem Zitat und der Zeile auf.“ → Lösung: - „Ich frage mich, für wen ich schreibe und was diese Leute schon wissen.“ → 1 Ziel und Adressat - „Ich prüfe, ob jede Eigenschaft eine Zeile hat.“ → 4 Überarbeiten - „Ich ordne meine Notizen: erst Äußeres, dann Verhalten, dann Beziehungen.“ → 2 Plan - „Ich schreibe jede Eigenschaft mit ihrem Zitat und der Zeile auf.“ → 3 Schreiben
+- Hier stehen die Nummern 1 bis 57 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.

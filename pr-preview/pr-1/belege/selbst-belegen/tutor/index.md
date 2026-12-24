@@ -77,7 +77,7 @@ Interaktiv: Im Gang hinter der Bühne war es eng und warm. Tim saß auf einer Ki
 - Aufgabe: Wie geht es Tim am Ende? Schreib eine Aussage darüber und belege sie mit einem Zitat aus den Zeilen 15 bis 19. Ein Satz oder zwei.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Aussage sagt etwas über Tim oder Nele, das die Stelle zeigt. Quelle: [/belege/zeile-waehlen/#einstieg](../../../belege/zeile-waehlen/#einstieg)
+  - P1 (Inhalt) Die Aussage sagt etwas über Tim, das die Stelle zeigt. Quelle: [/belege/zeile-waehlen/#einstieg](../../../belege/zeile-waehlen/#einstieg)
   - P2 (Inhalt) Das Zitat steht genau so im Text und in Anführungszeichen. Quelle: [/belege/selbst-belegen/#einstieg](../../../belege/selbst-belegen/#einstieg)
   - P3 (Inhalt) Die Zeilenangabe stimmt und steht in Klammern hinter dem Zitat. Quelle: [/belege/zeile-waehlen/#beispiel](../../../belege/zeile-waehlen/#beispiel)
   - P4 (Form) Ein ganzer Satz mit Begründung (denn …, weil …, das sieht man daran, dass …).

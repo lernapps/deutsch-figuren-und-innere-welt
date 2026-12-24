@@ -178,7 +178,7 @@ Jetzt du. Tippe eine Wendung an und dann den Sinn. Bei zwei Sinnen reicht einer 
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Schaukel am Spielplatz ächzt im Takt. – „Ächzt“ beschreibt ein Geräusch.
-  - ✗ Die Schaukel am Spielplatz hängt schief. – „Hängt schief“ kann man nur sehen oder fühlen, ein Ton kommt nicht vor.
+  - ✗ Der Wind hat die Schaukel am Spielplatz schief gedrückt. – Beim Wind denkt man leicht an Geräusche, aber der Satz nennt keines.
   - ✓ Unter jedem Schritt knirscht der Kies. – „Knirscht“ beschreibt ein Geräusch.
   - ✓ Hinter dem Zaun kläfft ein kleiner Hund. – „Kläfft“ beschreibt ein Geräusch.
 - Lösung: Die Schaukel am Spielplatz ächzt im Takt.; Unter jedem Schritt knirscht der Kies.; Hinter dem Zaun kläfft ein kleiner Hund.

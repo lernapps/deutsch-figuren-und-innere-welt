@@ -76,7 +76,7 @@ charakterisiert. Die Sätze sind nummeriert.
 
 - Aufgabe `schluss-verbessern` (unten)
 
-Deine Figurenkarte zu Mira, als Plan:
+Figurenkarte zu Mira, falls du deine nicht mehr hast:
 - Feld | Stellen
 - Aussehen | grüner Pullover, lange Ärmel (Z. 2–3)
 - Eigenschaften | still (Z. 1); Haken auf dem Zettel (Z. 7–8); Steine (Z. 17); fragt trotz Rotwerden (Z. 21–22)
