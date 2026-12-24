@@ -32,6 +32,8 @@ export interface Aufgabe {
   angabe?: number | undefined;
   urteil?: Urteil | undefined;
   grund: string;
+  /** modus zeile, art keiner: was die Lösung erklärt. */
+  loesung?: string | undefined;
 }
 
 export interface Texte {
@@ -46,8 +48,11 @@ export interface Texte {
   belegmarke: string;
   urteile: { id: Urteil; name: string }[];
   falschZeile: string;
+  falschIndirekt: string;
   falschKeiner: string;
   falschNicht: string;
+  /** Hinweis auf den Textteil, mit {absatz}. */
+  ort: string;
   falschAussage: string;
   falschPruefen: string;
   unbeantwortet: string;
@@ -165,9 +170,17 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     const absaetze = [...new Set(task.zeilen.filter((z) => z > 0).map((z) => alle[z - 1]?.absatz ?? 1))].map(
       (n) => `${n}.`,
     );
-    const werte = { zeile: String(answer), grund: a.grund, absatz: absaetze.join(" oder ") };
-    if (answer === 0) return fuellen(props.texte.falschNicht, werte);
-    return fuellen(a.art === "keiner" ? props.texte.falschKeiner : props.texte.falschZeile, werte);
+    // Ein Hinweis auf den Textteil hilft nur, wenn er den Text eingrenzt.
+    const ort =
+      absaetze.length > 0 && absaetze.length < 3 ? fuellen(props.texte.ort, { absatz: absaetze.join(" oder ") }) : "";
+    const werte = { zeile: String(answer), grund: a.grund, ort };
+    if (answer === 0) return fuellen(props.texte.falschNicht, werte).trim();
+    const vorlage = {
+      woertlich: props.texte.falschZeile,
+      indirekt: props.texte.falschIndirekt,
+      keiner: props.texte.falschKeiner,
+    };
+    return fuellen(vorlage[a.art ?? "woertlich"], werte).trim();
   }
   if (task.modus === "aussage") return fuellen(props.texte.falschAussage, { zeile: a.zeile ?? 1, grund: a.grund });
   return fuellen(props.texte.falschPruefen, { zeile: a.angabe ?? 1, grund: a.grund });
@@ -200,7 +213,7 @@ export function describe(task: Task, props: Props, _lang?: string): { task: stri
   const loesung =
     task.modus === "zeile"
       ? task.richtig === 0
-        ? `${props.texte.keiner}. ${a.grund}`
+        ? `${props.texte.keiner}. ${a.loesung ?? ""}`
         : task.zeilen.map((z) => `- ${zeile(z)}`).join("\n")
       : task.modus === "aussage"
         ? `${aussageVon(a, "r")} (${zeile(a.zeile ?? 1)})`

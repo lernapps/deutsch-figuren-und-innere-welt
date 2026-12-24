@@ -27,6 +27,7 @@ const props = defineProps<{
     /** @verbatim */
     urteil?: "passt" | "zeile" | "anderes";
     grund: string;
+    loesung?: string;
   }[];
   /** @verbatim */
   modus: "zeile" | "aussage" | "pruefen";
@@ -49,12 +50,16 @@ const props = defineProps<{
       name: string;
     }[];
     falschZeile: string;
+    falschIndirekt: string;
     falschKeiner: string;
     falschNicht: string;
+    ort: string;
     falschAussage: string;
     falschPruefen: string;
     unbeantwortet: string;
     zeilen: string;
+    scrollen: string;
+    jede: string;
   };
   seed: number;
   checked: boolean;
@@ -66,7 +71,9 @@ const aufgabe = computed(() => aufgabeVon(props, task.value.aufgabe));
 const alle = computed(() => zeilen(props.text));
 const absaetze = computed(() => {
   const gruppen: (typeof alle.value)[] = [];
-  for (const z of alle.value) {
+  // im Modus aussage reicht der Absatz der gegebenen Zeile: kein Scrollen, keine lange Wiederholung des Textes
+  const nur = props.modus === "aussage" ? alle.value[(aufgabe.value?.zeile ?? 1) - 1]?.absatz : undefined;
+  for (const z of alle.value.filter((z) => nur === undefined || z.absatz === nur)) {
     const letzte = gruppen.at(-1);
     if (letzte?.[0]?.absatz === z.absatz) letzte.push(z);
     else gruppen.push([z]);
@@ -75,7 +82,7 @@ const absaetze = computed(() => {
 });
 
 const wahl = ref<Answer | undefined>(undefined);
-const beleg = ref(0);
+const beleg = ref<number[]>([]);
 const wurzel = ref<HTMLElement | null>(null);
 const kasten = ref<HTMLElement | null>(null);
 
@@ -85,23 +92,18 @@ function insBild(nr: number): void {
   const z = k?.querySelector<HTMLElement>(`[data-zeile="${nr}"]`);
   if (k && z) k.scrollTop = z.offsetTop - k.clientHeight / 2;
 }
-function zeigeGegebene(): void {
-  if (props.modus === "aussage") insBild(aufgabe.value?.zeile ?? 1);
-  else if (kasten.value) kasten.value.scrollTop = 0;
-}
-
 watch(
   () => props.seed,
   () => {
     wahl.value = undefined;
-    beleg.value = 0;
-    void nextTick(zeigeGegebene);
+    beleg.value = [];
+    if (kasten.value) kasten.value.scrollTop = 0;
   },
 );
 
 function waehlen(a: Answer): void {
   wahl.value = a;
-  beleg.value = 0;
+  beleg.value = [];
   emit("answer", a);
 }
 
@@ -112,17 +114,14 @@ const stand = computed(() => {
 
 function zeige(): void {
   if (task.value.modus !== "zeile" || task.value.richtig === 0) return;
-  beleg.value = Number(task.value.richtig);
-  void nextTick(() =>
-    wurzel.value?.querySelector(`[data-zeile="${beleg.value}"]`)?.scrollIntoView({ block: "center" }),
-  );
+  beleg.value = task.value.zeilen;
+  void nextTick(() => insBild(task.value.zeilen[0] ?? 1));
 }
 
 let huelle: Element | null = null;
 onMounted(() => {
   huelle = wurzel.value?.closest(".explainer-component") ?? null;
   huelle?.addEventListener("explainer-revealed", zeige);
-  zeigeGegebene();
 });
 onBeforeUnmount(() => huelle?.removeEventListener("explainer-revealed", zeige));
 </script>
@@ -133,6 +132,7 @@ onBeforeUnmount(() => huelle?.removeEventListener("explainer-revealed", zeige));
     <div
       ref="kasten"
       class="beleg-text"
+      :class="{ 'beleg-kasten': modus === 'zeile' }"
       role="group"
       :tabindex="modus === 'zeile' ? undefined : 0"
       :aria-label="texte.zeilen"
@@ -146,7 +146,7 @@ onBeforeUnmount(() => huelle?.removeEventListener("explainer-revealed", zeige));
             :class="{
               'beleg-wahl': modus === 'zeile' && wahl === z.nr,
               'beleg-gegeben': modus === 'aussage' && aufgabe?.zeile === z.nr,
-              'beleg-richtig': beleg === z.nr,
+              'beleg-richtig': beleg.includes(z.nr),
             }"
             :aria-pressed="modus === 'zeile' ? wahl === z.nr : undefined"
             :data-zeile="z.nr"
@@ -157,12 +157,14 @@ onBeforeUnmount(() => huelle?.removeEventListener("explainer-revealed", zeige));
               ><span aria-hidden="true">{{ z.nr }}</span>
             </span>
             <span
-              >{{ z.text }}<span v-if="beleg === z.nr" class="beleg-marke"> ◀ {{ texte.belegmarke }}</span></span
+              >{{ z.text }}<span v-if="beleg.includes(z.nr)" class="beleg-marke"> ◀ {{ texte.belegmarke }}</span></span
             >
           </component>
         </template>
       </div>
     </div>
+    <p v-if="modus === 'zeile'" class="beleg-hinweis">{{ texte.scrollen }}</p>
+    <p v-if="beleg.length > 1" class="beleg-hinweis">{{ texte.jede }}</p>
     <p class="beleg-credit">{{ credit }}</p>
     <template v-if="modus === 'zeile'">
       <button type="button" class="beleg-knopf" :aria-pressed="wahl === 0" @click="waehlen(0)">
@@ -192,9 +194,9 @@ onBeforeUnmount(() => huelle?.removeEventListener("explainer-revealed", zeige));
   font-weight: 700;
 }
 
-.beleg-text {
+.beleg-kasten {
   position: relative;
-  max-height: 22rem;
+  max-height: 28rem;
   overflow-y: auto;
   padding: 0.25rem;
   border: 1px solid var(--page-border);
@@ -270,6 +272,7 @@ button.beleg-wahl:hover {
 }
 
 .beleg-credit,
+.beleg-hinweis,
 .beleg-stand {
   color: var(--page-muted);
   font-size: 0.9rem;

@@ -14,13 +14,13 @@ blocks:
         text: |
           Ich kann eine Aussage über einen Text mit einer Stelle und der **Zeile** belegen.
 
-          Auf deiner Treppe liegt unten die **Beobachtung**: eine Aussage über den Text. Darüber liegt der **Beleg**: die Stelle, die sie trägt. Erst mit Beleg steigt die Aussage auf.
+          Stell dir eine Treppe vor. Unten liegt die **Beobachtung**: eine Aussage über den Text. Eine Stufe höher liegt der **Beleg**: die Stelle, die sie stützt. Erst mit Beleg darf die Aussage nach oben.
       - type: table
         caption: Die Treppe mit zwei Stufen (von unten nach oben gelesen)
         header: [Stufe, Beispiel]
         rows:
-          - ["**2 · Beleg:** Wo steht es?", "„… knetete seine Mütze“ (Z. 2)"]
-          - ["**1 · Beobachtung:** Was behaupte ich?", "Tim ist angespannt."]
+          - ["**2 · Beleg:** Wo steht es?", "„… ordnete Nele die Kostüme“ (Z. 3)"]
+          - ["**1 · Beobachtung:** Was behaupte ich?", "Nele bereitet den Auftritt mit vor."]
   - type: section
     id: beispiel
     title: So belegst du
@@ -30,11 +30,11 @@ blocks:
         blocks:
           - type: text
             text: |
-              **Richtig:** Tim ist angespannt, denn er „knetete seine Mütze“ (Z. 2). Die Stelle zeigt, was Tim tut.
+              **Richtig:** Nele bereitet den Auftritt mit vor, denn sie „ordnete … die Kostüme“ (Z. 3). Die Stelle zeigt, was Nele tut.
 
-              **Falsch:** Tim ist ein guter Schauspieler (Z. 7). In Zeile 7 steht nur, dass er den Text auswendig kennt. Ob er gut spielt, sagt der Text nicht.
+              **Falsch:** Nele hat die Kostüme selbst genäht (Z. 3). In Zeile 3 steht nur, dass sie die Kostüme ordnet. Vom Nähen steht da nichts.
 
-              Die **Zeilenangabe** steht in Klammern hinter der Stelle: (Z. 7). Die Zeilennummern am Rand zählst du. Eine Leerzeile zählt nicht.
+              Die **Zeilenangabe** steht in Klammern hinter der Stelle: (Z. 3). Am Rand steht jede fünfte Nummer. Leerzeilen zählen nicht mit.
   - type: section
     id: uebung
     title: Übung
@@ -51,8 +51,8 @@ blocks:
           modus: zeile
           auswahl: woertlich
           texte: &texte
-            zeile: "Welche Zeile belegt: „{aussage}“"
-            aussage: "Welche Aussage trägt Zeile {zeile}?"
+            zeile: "Welche Zeile belegt diese Aussage? „{aussage}“"
+            aussage: "Welche Aussage kannst du mit Zeile {zeile} belegen?"
             pruefen: "Jemand belegt: „{aussage}“ mit „{zitat}“ (Z. {zeile}). Stimmt das?"
             keiner: Kein Beleg im Text
             gewaehlt: "Gewählt: Zeile {zeile}"
@@ -60,13 +60,17 @@ blocks:
             zeilename: "Zeile {zeile}"
             belegmarke: Hier steht der Beleg
             zeilen: Text mit Zeilennummern
+            scrollen: Der Text geht im Kasten weiter. Schieb ihn mit dem Finger oder der Maus.
+            jede: Jede markierte Zeile gilt.
             urteile:
               - { id: passt, name: Der Beleg passt. }
               - { id: zeile, name: Die Zeilenangabe ist falsch. }
               - { id: anderes, name: Die Stelle zeigt etwas anderes. }
-            falschZeile: "Steht das hier, oder schließt du es nur? Lies Zeile {zeile} noch einmal. {grund} Schau im {absatz} Absatz."
-            falschKeiner: "Steht das hier, oder schließt du es nur? Lies Zeile {zeile} genau. {grund}"
-            falschNicht: "Es gibt eine Stelle, die das trägt. {grund} Schau im {absatz} Absatz."
+            falschZeile: "Steht das hier, oder schließt du es nur? Lies Zeile {zeile} noch einmal. {grund} {ort}"
+            falschIndirekt: "Zeigt Zeile {zeile} das wirklich, oder passt sie nur zum Thema? {grund} {ort}"
+            falschKeiner: "Steht das hier, oder schließt du es nur? Lies Zeile {zeile} genau. {grund} Gibt es überhaupt eine Stelle?"
+            falschNicht: "Es gibt eine Stelle, die das trägt. {grund} {ort}"
+            ort: "Schau im {absatz} Absatz."
             falschAussage: "Steht das in Zeile {zeile}, oder liest du etwas hinein? {grund}"
             falschPruefen: "Lies Zeile {zeile} noch einmal. {grund}"
             unbeantwortet: Wähle erst eine Antwort.
@@ -121,18 +125,18 @@ blocks:
           rejected: [{ seed: 1, answer: f0 }]
       - type: single-choice
         id: beleg-begriff
-        text: Jemand schreibt, Nele sei hilfsbereit, und setzt dahinter „(Z. 3)“. Was fehlt, damit du das gut nachprüfen kannst?
+        text: Jemand schreibt, Nele helfe Tim. Welcher Beleg trägt diese Aussage am besten?
         options:
-          - text: Die Stelle, die in Zeile 3 die Hilfsbereitschaft zeigt, etwa als Zitat.
+          - text: „Neben ihm ordnete Nele die Kostüme“ (Z. 3)
+            correct: false
+            info: Nele ordnet Kostüme. Für Tim tut sie hier noch nichts.
+          - text: „Tim nickte, aber er sah nicht hoch“ (Z. 5)
+            correct: false
+            info: Hier handelt Tim, nicht Nele. Wer hilft, muss etwas tun.
+          - text: „Nele legte ihm die Hand auf die Schulter“ (Z. 10)
             correct: true
-            info: "Zeile 3 zeigt, was Nele tut: Sie ordnet die Kostüme. Mit dem Zitat sieht man, worauf sich die Aussage stützt."
-          - text: Die Seitenzahl des Buches, in dem die Geschichte steht.
+            info: Die Stelle zeigt, was Nele für Tim tut.
+          - text: „Draußen klatschten die Eltern schon“ (Z. 16)
             correct: false
-            info: Die Zeile zeigt die Stelle im Text schon. Es fehlt, was dort steht.
-          - text: Ein zweites Adjektiv, das Nele noch genauer beschreibt.
-            correct: false
-            info: Mehr Adjektive sind noch kein Beleg. Zeig, was Nele tut.
-          - text: Der Name der Person, die die Geschichte erzählt.
-            correct: false
-            info: Wer erzählt, belegt nicht, wie Nele ist.
-        explanation: Ein guter Beleg nennt die Stelle und zeigt sie. Die Zeilenangabe allein sagt nur, wo man suchen muss.
+            info: Die Stelle ist aus dem Text, hat aber mit Neles Hilfe nichts zu tun.
+        explanation: Ein guter Beleg zeigt genau das, was die Aussage behauptet, hier eine Handlung von Nele für Tim.

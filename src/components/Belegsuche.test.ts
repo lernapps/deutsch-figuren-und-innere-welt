@@ -21,9 +21,11 @@ const texte: Props["texte"] = {
     { id: "zeile", name: "Zeile" },
     { id: "anderes", name: "anderes" },
   ],
-  falschZeile: "Z. {zeile} trägt das nicht. {absatz} {grund}",
+  falschZeile: "Z. {zeile} trägt das nicht. {ort} {grund}",
   falschKeiner: "Z. {zeile}: {grund}",
-  falschNicht: "Es gibt eine Stelle. {absatz}",
+  falschIndirekt: "Z. {zeile}: {grund}",
+  falschNicht: "Es gibt eine Stelle. {ort}",
+  ort: "{absatz}",
   falschAussage: "Z. {zeile} {grund}",
   falschPruefen: "Z. {zeile} {grund}",
   unbeantwortet: "Wähle etwas.",
@@ -79,4 +81,13 @@ test("die richtige Aussage steht nicht immer an derselben Stelle", () => {
   const stellen = new Set<number>();
   for (let seed = 1; seed <= 20; seed++) stellen.add(generate(seed, p).angebote.indexOf("r"));
   expect(stellen.size).toBeGreaterThan(2);
+});
+
+test("alle vertretbaren Zeilen gelten, „kein Beleg“ erklärt sich in der Lösung", () => {
+  const p = props("zeile");
+  for (let seed = 1; seed <= vorrat(p).length; seed++) {
+    const t = generate(seed, p);
+    if (t.richtig === 0) expect(describe(t, p).solution.length).toBeGreaterThan(30);
+    if (t.aufgabe === "angespannt") expect(check(t, 18)).toBe(true);
+  }
 });

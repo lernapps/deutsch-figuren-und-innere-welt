@@ -2,7 +2,7 @@
 title: Vor dem Auftritt
 author: Für diese App geschrieben
 year: 2026
-source: Eigener Text, für diese App geschrieben
+source: Eigener Text
 licence: CC-BY-4.0
 ---
 Im Gang hinter der Bühne war es eng und warm.
