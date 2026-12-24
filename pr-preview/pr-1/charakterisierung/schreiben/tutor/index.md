@@ -95,7 +95,7 @@ Figurenkarte zu Mira, falls du deine nicht mehr hast:
 
 ### Aufgabe belege-waehlen
 
-- Aufgabe: Welche Stellen tragen die Aussage „Herr Wenzel hilft Mira“?
+- Aufgabe: Welche Stellen tragen die Aussage „Herr Wenzel hilft Mira“? Kreuze alle an.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „kam aber herüber“ (Z. 23) – Er kommt zu ihr. Das ist der Anfang seiner Hilfe.

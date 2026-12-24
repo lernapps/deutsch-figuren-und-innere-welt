@@ -176,7 +176,7 @@ Jetzt umgekehrt. Die Sätze zeigen nur. Welche Eigenschaft schließt du daraus?
 
 ### Aufgabe welche-indirekt
 
-- Aufgabe: In welchen Sätzen über Frau Kurz steht kein Wort für eine Eigenschaft?
+- Aufgabe: In welchen Sätzen über Frau Kurz steht kein Wort für eine Eigenschaft? Kreuze alle an.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Frau Kurz prüfte am Abend jedes Fenster zweimal. – Nur ein Verhalten. Die Eigenschaft schließt du.
@@ -184,5 +184,5 @@ Jetzt umgekehrt. Die Sätze zeigen nur. Welche Eigenschaft schließt du daraus?
   - ✗ „Ich bin eben vorsichtig“, sagte Frau Kurz. – Sie sagt selbst, wie sie ist. Das Wort „vorsichtig“ steht da, also direkt.
   - ✗ Der Nachbar nennt Frau Kurz eine freundliche Frau. – Das Wort „freundlich“ steht da, also direkt.
 - Lösung: Frau Kurz prüfte am Abend jedes Fenster zweimal.
-- Erklärung: Indirekt sind die Sätze, in denen sie nur handelt oder redet, ohne eine Eigenschaft zu nennen.
+- Erklärung: Indirekt ist ein Satz, in dem sie nur handelt oder redet, ohne eine Eigenschaft zu nennen.
 - Link: [../?via=tutor#welche-indirekt](../?via=tutor#welche-indirekt)

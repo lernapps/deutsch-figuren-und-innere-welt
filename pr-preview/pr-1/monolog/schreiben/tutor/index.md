@@ -160,11 +160,11 @@ Interaktiv: Nach dem Training war die Umkleide fast leer. Nur Jule band noch ihr
 - Aufgabe: Entwurf: (A) Mein Gesicht glühte. (B) Die Tür quietschte und ich erschrak. (C) Kemal zeigt das sonst niemandem! (D) „Was jetzt?“, frage ich mich. Welche Sätze musst du überarbeiten? Kreuze alle an.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Satz A – „Glühte“ ist Vergangenheit. Jule spürt die Hitze jetzt.
-  - ✓ Satz B – Was jetzt geschieht, steht hier in der Vergangenheit. Im Monolog klingt es etwa nach „Die Tür!“.
-  - ✗ Satz C – Präsens, ein Ausruf, und Jule weiß das aus der Geschichte.
-  - ✓ Satz D – „frage ich mich“ ist ein Redebegleitsatz. Die Frage allein genügt.
-- Lösung: Satz A; Satz B; Satz D
+  - ✓ (A) Mein Gesicht glühte. – „Glühte“ ist Vergangenheit. Jule spürt die Hitze jetzt.
+  - ✓ (B) Die Tür quietschte und ich erschrak. – Was jetzt geschieht, steht hier in der Vergangenheit. Im Monolog klingt es etwa nach „Die Tür!“.
+  - ✗ (C) Kemal zeigt das sonst niemandem! – Präsens, ein Ausruf, und Jule weiß das aus der Geschichte.
+  - ✓ (D) „Was jetzt?“, frage ich mich. – „frage ich mich“ ist ein Redebegleitsatz. Die Frage allein genügt.
+- Lösung: (A) Mein Gesicht glühte.; (B) Die Tür quietschte und ich erschrak.; (D) „Was jetzt?“, frage ich mich.
 - Erklärung: Beim Überarbeiten gehst du jeden Satz mit der Checkliste durch.
 - Link: [../?via=tutor#ueberarbeiten](../?via=tutor#ueberarbeiten)
 

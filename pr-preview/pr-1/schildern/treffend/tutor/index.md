@@ -172,7 +172,7 @@ Ein guter Vergleich besteht drei Fragen: Kennt man das Bild? Hat es genau die Ei
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der See liegt glatt wie ein Spiegel. – Einen Spiegel kennt jeder, er ist glatt, und er ist still.
   - ✗ Der See liegt glatt wie ein Trampolin. – Ein Trampolin steht für Springen und Wippen. Das passt nicht zur stillen Stimmung.
-  - ✗ Die Luft ist kalt wie ein Kaktus. – Bei einem Kaktus denkt man an Stacheln und Wüste, nicht an Kälte.
+  - ✗ Die Luft ist kalt wie ein Eis am Stiel. – Ein Eis ist kalt, aber es klingt nach Sommer und Naschen. Das passt nicht zur stillen Stimmung am Morgen.
   - ✗ Die Luft ist kalt wie ein Sommernachmittag. – Ein Sommernachmittag ist nicht kalt. Die Eigenschaft fehlt.
 - Lösung: Der See liegt glatt wie ein Spiegel.
 - Erklärung: Ein Vergleich braucht ein bekanntes Bild mit der passenden Eigenschaft und Stimmung.
