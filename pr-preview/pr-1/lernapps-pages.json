@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "subject": "deutsch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "belege/zeile-waehlen/",
+      "title": "Die richtige Zeile finden",
+      "competencies": [
+        "textbelege-angeben"
+      ]
+    }
+  ]
+}
