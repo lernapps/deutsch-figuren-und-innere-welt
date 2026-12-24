@@ -4,10 +4,62 @@
   "recapSkip": true,
   "pages": [
     {
+      "path": "belege/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/kernaussagen-wiedergeben"
+    },
+    {
       "path": "belege/zeile-waehlen/",
       "title": "Die richtige Zeile finden",
       "competencies": [
         "textbelege-angeben"
+      ]
+    },
+    {
+      "path": "belege/belege-pruefen/",
+      "title": "Belege prüfen",
+      "competencies": [
+        "textbelege-angeben"
+      ]
+    },
+    {
+      "path": "belege/selbst-belegen/",
+      "title": "Selbst belegen",
+      "competencies": [
+        "textbelege-angeben"
+      ]
+    },
+    {
+      "path": "monolog/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/fortsetzen-und-umschreiben"
+    },
+    {
+      "path": "monolog/erkennen/",
+      "title": "Monolog, Bericht oder Rede?",
+      "competencies": [
+        "innerer-monolog"
+      ]
+    },
+    {
+      "path": "monolog/merkmale/",
+      "title": "Die Merkmale",
+      "competencies": [
+        "innerer-monolog"
+      ]
+    },
+    {
+      "path": "monolog/rueckseite/",
+      "title": "Die Rückseite der Karte",
+      "competencies": [
+        "innerer-monolog"
+      ]
+    },
+    {
+      "path": "monolog/schreiben/",
+      "title": "Deinen Monolog schreiben",
+      "competencies": [
+        "innerer-monolog"
       ]
     }
   ]
