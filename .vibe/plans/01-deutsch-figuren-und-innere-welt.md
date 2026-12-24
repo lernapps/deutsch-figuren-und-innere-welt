@@ -193,12 +193,12 @@ page, which a link. -->
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, die anderen Seiten folgen diesem Muster. In der zweiten Runde soll kein Wort der Aussage in der Zeile vorkommen; das DOM-Ereignis im Content-Guide nennen.
 - [x] Kapitel 1 Textbelege: recap, belege-pruefen, selbst-belegen
-- [ ] Kapitel 2 Figurenkonstellation: Komponente Figurenkonstellation und 4 Seiten
-- [ ] Kapitel 3 Charakterisierung: Deutungstreppe (K-09), Sortieren, Schreibfahrplan und 4 Seiten
-- [ ] Kapitel 4 Innerer Monolog: Figurenkarte mit Rückseite, Markieren und 5 Seiten
-- [ ] Kapitel 5 Schildern: Sinnesrad und 5 Seiten
+- [x] Kapitel 2 Figurenkonstellation: Komponente Figurenkonstellation und 4 Seiten
+- [x] Kapitel 3 Charakterisierung: Deutungstreppe (K-09), Sortieren, Schreibfahrplan und 4 Seiten
+- [x] Kapitel 4 Innerer Monolog: Figurenkarte mit Rückseite, Markieren und 5 Seiten
+- [x] Kapitel 5 Schildern: Sinnesrad und 5 Seiten
 <!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.

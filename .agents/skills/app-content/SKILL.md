@@ -19,7 +19,15 @@ Kein Lehrplan: die Lernlandkarte Deutsch gibt die Reihenfolge (deutsch.json). Vo
 | `monolog` | innerer-monolog | zu einer Figur einen inneren Monolog schreiben. |
 | `schildern` | schildern | eine Situation oder Stimmung mit Sinneseindrücken anschaulich schildern. |
 
-Gebaut: `belege/zeile-waehlen` (Musterseite), Übungen `zeile-woertlich`, `zeile-indirekt`, `zeile-gemischt`, `aussage-waehlen`, `beleg-begriff`.
+Gebaut (Wiederholungsseiten `das-brauchst-du`, Seiten in der Reihenfolge von `chapter.yaml`):
+
+| Ordner | Seiten | Kern der Übungen | Texte |
+|---|---|---|---|
+| `belege` | das-brauchst-du, zeile-waehlen, belege-pruefen, selbst-belegen | Belegsuche (zeile, aussage, pruefen), offene Aufgabe | vor-dem-auftritt |
+| `konstellation` | das-brauchst-du, haupt-und-neben, schaubild, wandel | Figurenkarte, Sortieren, Figurenkonstellation (auch vorher/nachher), offene Aufgabe | konstellation-seifenkiste, konstellation-grossvater (KHM 78) |
+| `charakterisierung` | direkt-indirekt, treppe, aufbau, schreiben | Sortieren, Deutungstreppe, Figurenkarte, Markieren, Schreibfahrplan, offene Aufgabe | charakterisierung-bohnen |
+| `monolog` | das-brauchst-du, erkennen, merkmale, rueckseite, schreiben | Sortieren, Markieren, generierte Frage, Figurenkarte Rückseite, Schreibfahrplan, offene Aufgabe | monolog-kuchen, monolog-skizzenheft |
+| `schildern` | das-brauchst-du, sinne, bericht-oder-schilderung, treffend, schreiben | Sinnesrad, Sortieren (Satzpaare), Schreibfahrplan, offene Aufgabe | eigene Beispielsätze in den Seiten und Daten |
 
 ## Content structure
 
@@ -31,16 +39,26 @@ Seite: `einstieg` (Ich-Satz, Modell als Treppe), `beispiel` (richtig und falsch 
 
 ## Exercise patterns
 
-- Belegsuche (`src/components/Belegsuche.*`, eigene Komponente): Modi `zeile` (Zeile oder „Kein Beleg“; alle vertretbaren Zeilen gelten), `aussage` (eine richtige von vier, Ablenker aus demselben Text), `pruefen` (passt / Zeile falsch / zeigt etwas anderes). Daten `src/data/belege-*.yaml`, Text `src/texts/*.md`. Beispiel: `belege/zeile-waehlen`, `zeile-indirekt`.
-- Runtime-Fragen für die Pflichtübung jeder Seite.
+Komponenten in `src/components/`, Texte über Props, Daten in `src/data/`:
+
+- `Belegsuche` (eigene): Modi `zeile` (Zeile oder „Kein Beleg“; alle vertretbaren Zeilen gelten), `aussage` (eine richtige von vier), `pruefen` (passt / Zeile falsch / zeigt etwas anderes; `zeile` = wo das Zitat steht, `angabe` = was behauptet wird). Daten `belege-*.yaml`. Sie springt erst bei „Lösung“ zur Zeile; dafür hört sie auf das DOM-Ereignis `explainer-revealed` der Laufzeit auf `.explainer-component` (internes Ereignis, bis die Vorlage ein Prop dafür hat).
+- `Figurenkonstellation` (hier zuerst gebaut, Commit 0e17101; E31 kopiert): Pfeil je Paar mit Art, Richtung nur bei verliebt und abhängig. Pfeile in den Daten dürfen `freiwillig`, `egal` (Richtung) oder `wandel` sein.
+- `Deutungstreppe` (K-09, hier zuerst gebaut, Commit 619f3bb): `bauen`/`pruefen`, `stufen: 2|3|4` (hier 3). Deutung gilt nur mit Beleg.
+- `Figurenkarte` (Kopie geschichten-verstehen, erweitert um Modus `innen`).
+- `Sinnesrad` (eigene): Sinn je Wendung, bei zwei Sinnen gilt jeder. Rückmeldung nennt das Wort, nicht den Sinn.
+- `Sortieren` + `Textbaukasten` (Kopie): generiert; mischt alle Karten, Satzpaare darum je Runde nur eine Paargruppe.
+- `Schreibfahrplan` (Kopie): `schreibformen.yaml` mit charakterisierung, monolog, schilderung. Vorlagen mit „{karte}“ ohne zweiten Satzpunkt formulieren.
+- `TextReader`, `MarkingExercise` (K-16, Plattform): Markiert wird durch Textauswahl, nicht durch Antippen einzelner Wörter.
+
+Runtime-Fragen für die Pflichtübung jeder Seite.
 
 ## Figures
 
-Treppe als Tabelle (unten Beobachtung). Keine Bilder bisher.
+Treppe als Tabelle (unten Beobachtung). Schaubilder und Sinnesrad zeichnen die Komponenten selbst; keine Bilddateien.
 
 ## Sources
 
-Eigene Texte (CC BY 4.0). Amtliches Regelwerk 2024, § 79 (Zitate). „(Z. 3)“ ist Schulkonvention.
+Eigene Texte (CC BY 4.0). Grimm, „Der alte Großvater und der Enkel“ (KHM 78, 1857, Abschrift de.wikisource; Schreibung heutig, Wörter unverändert). Amtliches Regelwerk 2024, § 79 (Zitate). „(Z. 3)“ ist Schulkonvention.
 
 ## Adding a chapter or round
 
@@ -50,5 +68,8 @@ Eigene Texte (CC BY 4.0). Amtliches Regelwerk 2024, § 79 (Zitate). „(Z. 3)“
 
 - Jede vertretbare Zeile muss gelten (abgelehnte Belege fand die Prüfung: Z. 18 „atmete tief ein“).
 - Beispiele verraten keine Übung.
+- Eine indirekte Aussage teilt kein Wort mit ihrer Zeile (Test in Belegsuche.test.ts).
+- Rückmeldung nach „Prüfen“ nennt nie die Lösung.
+- Wiederholungsseiten brauchen `recapTitles`, sonst steht die Kennung als Linktext.
 - Ablenker stehen im selben Text und sind nicht abwegig.
 - Auf breiten Bildschirmen zeigt die Laufzeit je Abschnitt: eine Komponente darf beim Mounten nicht scrollen wollen.
