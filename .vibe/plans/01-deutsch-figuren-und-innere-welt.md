@@ -228,8 +228,9 @@ page, which a link. -->
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
+      Creator: Alles darf nach den letzten Überarbeitungen nach Fable Review Live gehen
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
 - [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
@@ -255,10 +256,18 @@ page, which a link. -->
 
 <!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
 
+Commit. Bestätigt: Recherche, Plan, Musterseite, Veröffentlichen. Offen: Adresse der veröffentlichten App prüfen, Eintrag in die Übersicht.
+
 ### Creator turns after the plan
 
 <!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
 
+Eine, weitergegeben über die Orchestrator-Session: Freigabe zum Veröffentlichen nach den Überarbeitungen aus der Fable-Prüfung. Die Antworten an den übrigen Checkpoints kamen von der Orchestrator-Session.
+
 ### Where I had to guess
 
 <!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+
+- Kein eigenes Interview: „Finding the app“ aus dem Issue abgeleitet (guess).
+- Deutungstreppe (K-09) ohne Vorlage zuerst gebaut; die Zuordnung Beleg zu Deutung kam erst auf Rückmeldung dazu.
+- Beziehungsarten beim Grimm-Märchen: die sechs vorgesehenen Arten behalten und im Text erklärt, keine neue Art.
