@@ -22,11 +22,22 @@ blocks:
           - Trennt der Schluss **deine Einschätzung** vom Text?
   - type: section
     id: fehler
-    title: Fehler finden
+    title: Fehler finden und selbst schreiben
     blocks:
+      - type: vue-component
+        id: lesen-bohnen
+        component: TextReader
+        props:
+          id: charakterisierung-bohnen-schreiben
+          name: Die Bohnenstangen
+          text: { file: charakterisierung-bohnen }
+          credit: { file: charakterisierung-bohnen, as: credit }
+          categories:
+            - { id: beleg, name: Beleg }
+        nojs: { file: charakterisierung-bohnen }
       - type: text
         text: |
-          Jemand hat Herrn Wenzel aus der Erzählung [„Die Bohnenstangen“](/charakterisierung/treppe/#text)
+          Jemand hat Herrn Wenzel aus der Erzählung „Die Bohnenstangen“
           charakterisiert. Die Sätze sind nummeriert.
 
           1. In der Geschichte geht es um Herrn Wenzel, einen Nachbarn von Frau Aydin.
@@ -99,16 +110,12 @@ blocks:
             correct: false
             info: Das sind Angaben zur Figur, aber kein Schluss mit Einschätzung.
         explanation: Im Schluss steht deine begründete Einschätzung, als deine erkennbar.
-  - type: section
-    id: selbst
-    title: Jetzt du
-    blocks:
       - type: open-task
         id: mira-charakterisieren
         task: |
           Schreibe eine Charakterisierung von **Mira** aus der Erzählung „Die Bohnenstangen“. Die Geschichte wurde für
           diese App geschrieben: Schreib das an die Stelle von Autorin oder Autor. Nutze deine Figurenkarte als Plan.
-          Den Text findest du auf der [Seite zur Treppe](/charakterisierung/treppe/#text).
+          Der Text steht oben auf dieser Seite.
         points:
           - {
               text: "Die Einleitung nennt Titel, Autorin oder Autor und die Figur.",

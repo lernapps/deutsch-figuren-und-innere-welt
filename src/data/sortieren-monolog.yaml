@@ -20,6 +20,11 @@
       text: Nur noch drei Leute vor mir. Mein Bauch kribbelt. Was sage ich bloß?
       fach: monolog
       hinweis: Wer spricht über wen? Und wann passiert es?
+    - id: m-ruhig
+      text: Der Bus kommt erst in zehn Minuten. Ich habe also noch Zeit. Ich sage den ersten Satz still auf.
+      fach: monolog
+      hinweis: Hört das jemand? Und wann passiert, was hier steht?
+      grenzfall: ist ein innerer Monolog. Auch ruhige Gedanken ohne Frage und Ausruf gehören dazu.
     - id: b-ich
       text: Ich stand lange am Fenster und wartete. Dann ging ich ins Bett.
       fach: bericht

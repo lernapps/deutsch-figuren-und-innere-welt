@@ -17,6 +17,8 @@ blocks:
 
           Die Treppe bekommt eine dritte Stufe: die **Deutung**. Du gehst von unten nach oben. Fehlt eine Stufe,
           hält die nächste nicht.
+      - type: text
+        text: Opa Rudi ist ein erfundenes Beispiel. Den Text dazu musst du nicht kennen.
       - type: table
         caption: Die Treppe mit drei Stufen (von unten nach oben gelesen)
         header: [Stufe, Beispiel]

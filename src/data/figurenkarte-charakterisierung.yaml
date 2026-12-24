@@ -35,20 +35,20 @@
     - id: h1
       text: Mira hakt auf einem Zettel ab, welches Beet schon Wasser hatte.
       passend: [gewissenhaft, sorgfältig, ordentlich]
-      falsch: [nachlässig, eitel, ungeduldig, gleichgültig]
+      falsch: [ängstlich, neugierig, ungeduldig, großzügig]
       grund: Sie prüft bei jedem Beet, ob es wirklich erledigt ist.
     - id: h2
       text: Als die Stange zum dritten Mal kippt, holt Mira Steine und stützt sie ab.
       passend: [hartnäckig, ausdauernd, beharrlich]
-      falsch: [bequem, gleichgültig, leichtsinnig, eingebildet]
+      falsch: [ängstlich, sparsam, leichtsinnig, bequem]
       grund: Sie gibt auch nach zwei Fehlschlägen nicht auf.
     - id: h3
       text: Mira schreibt Frau Aydin nichts von den umgefallenen Stangen, damit sie sich keine Sorgen macht.
       passend: [rücksichtsvoll, fürsorglich, feinfühlig]
-      falsch: [angeberisch, geizig, schadenfroh, gleichgültig]
+      falsch: [ehrlich, neugierig, ängstlich, schadenfroh]
       grund: Sie denkt daran, wie es Frau Aydin im Krankenhaus geht.
     - id: h4
       text: Mira wird rot, holt tief Luft und bittet den brummigen Nachbarn um Hilfe.
       passend: [mutig, tapfer]
-      falsch: [frech, gleichgültig, eingebildet, faul]
+      falsch: [frech, vorlaut, neugierig, hilfsbereit]
       grund: Obwohl es ihr schwerfällt, fragt sie. Das ist mehr, als man ihr zutraut.

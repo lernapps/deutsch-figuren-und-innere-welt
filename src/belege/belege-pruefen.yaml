@@ -24,9 +24,9 @@ blocks:
         blocks:
           - type: text
             text: |
-              **Falsche Zeile:** Nele ordnet Kleidung, denn neben Tim „ordnete Nele die Kostüme“ (Z. 6). Die Stelle steht in Zeile 3.
+              **Falsche Zeile:** Tim will sich beruhigen, denn er „atmete dreimal tief ein“ (Z. 15). Die Stelle steht in Zeile 18.
 
-              **Andere Sache:** Tim fürchtet sich vor den Eltern, denn „Herr Yilmaz öffnete die Tür“ (Z. 15). Von Tims Furcht steht in dieser Zeile nichts.
+              **Andere Sache:** Nele ist fröhlich, denn sie sagt: „Gleich sind wir dran“ (Z. 4). Von Freude steht in dieser Zeile nichts.
   - type: section
     id: uebung
     title: Übung
@@ -70,15 +70,15 @@ blocks:
           rejected: [{ seed: 1, answer: passt }]
       - type: single-choice
         id: beleg-fehler
-        text: Jemand schreibt, Tim habe Durst, und belegt das mit „Im Gang hinter der Bühne war es eng und warm“ (Z. 1). Was ist falsch?
+        text: Jemand schreibt, Tim habe Hunger, und belegt das mit „Tim saß auf einer Kiste“ (Z. 2). Was ist falsch?
         options:
           - text: Die Zeilenangabe stimmt nicht.
             correct: false
-            info: Sieh nach. Der Satz steht in Zeile 1.
+            info: Sieh nach. Die Stelle steht in Zeile 2.
           - text: Die Stelle zeigt etwas anderes.
             correct: true
-            info: Die Stelle beschreibt den Gang. Von Tims Durst steht dort nichts.
-          - text: Nichts, denn wem warm ist, der hat Durst.
+            info: Die Stelle sagt, wo Tim sitzt. Von Hunger steht dort nichts.
+          - text: Nichts, denn wer sitzt, hat oft Hunger.
             correct: false
             info: Das schließt du selbst. Im Text steht es nicht.
         explanation: Ein Beleg muss zeigen, was behauptet wird, nicht nur dazu passen können.

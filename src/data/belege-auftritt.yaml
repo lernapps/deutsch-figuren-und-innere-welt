@@ -155,7 +155,7 @@
   zeile: 2
   angabe: 2
   urteil: "passt"
-  grund: "Frag: Was verrät das, was Tim mit der Mütze macht?"
+  grund: "Prüf beides: Steht das Zitat in dieser Zeile? Und zeigt es, was behauptet wird?"
   loesung: "Das Zitat steht in Zeile 2, und wer seine Mütze knetet, ist unruhig."
 - id: "p2"
   modus: "pruefen"
@@ -164,7 +164,7 @@
   zeile: 7
   angabe: 7
   urteil: "passt"
-  grund: "Frag: Was muss jemand tun, um einen Text auswendig zu können?"
+  grund: "Prüf beides: Steht das Zitat in dieser Zeile? Und zeigt es, was behauptet wird?"
   loesung: "Das Zitat steht in Zeile 7. Wer den ganzen Text auswendig kann, hat viel geübt."
 - id: "p3"
   modus: "pruefen"
@@ -173,7 +173,7 @@
   zeile: 14
   angabe: 14
   urteil: "passt"
-  grund: "Frag: Wer hat den Zettel, und wessen Satz steht darauf?"
+  grund: "Prüf beides: Steht das Zitat in dieser Zeile? Und zeigt es, was behauptet wird?"
   loesung: "Das Zitat steht in Zeile 14. Der Zettel aus Neles Tasche trägt Tims ersten Satz."
 - id: "p4"
   modus: "pruefen"
@@ -182,7 +182,7 @@
   zeile: 16
   angabe: 16
   urteil: "passt"
-  grund: "Frag: Was hört man, und von wem?"
+  grund: "Prüf beides: Steht das Zitat in dieser Zeile? Und zeigt es, was behauptet wird?"
   loesung: "Das Zitat steht in Zeile 16. Wer draußen klatscht, ist schon da."
 - id: "p5"
   modus: "pruefen"
@@ -191,7 +191,7 @@
   zeile: 11
   angabe: 10
   urteil: "zeile"
-  grund: "Vergleich das Zitat Wort für Wort mit der Zeile."
+  grund: "Prüf beides: Steht das Zitat in dieser Zeile? Und zeigt es, was behauptet wird?"
   loesung: "Die Stelle trägt die Aussage, sie steht aber in Zeile 11."
 - id: "p6"
   modus: "pruefen"
@@ -200,7 +200,7 @@
   zeile: 12
   angabe: 9
   urteil: "zeile"
-  grund: "Vergleich das Zitat Wort für Wort mit der Zeile."
+  grund: "Prüf beides: Steht das Zitat in dieser Zeile? Und zeigt es, was behauptet wird?"
   loesung: "Die Stelle trägt die Aussage, sie steht aber in Zeile 12."
 - id: "p7"
   modus: "pruefen"
@@ -209,7 +209,7 @@
   zeile: 19
   angabe: 17
   urteil: "zeile"
-  grund: "Vergleich das Zitat Wort für Wort mit der Zeile."
+  grund: "Prüf beides: Steht das Zitat in dieser Zeile? Und zeigt es, was behauptet wird?"
   loesung: "Die Stelle trägt die Aussage, sie steht aber in Zeile 19."
 - id: "p8"
   modus: "pruefen"
@@ -218,7 +218,7 @@
   zeile: 5
   angabe: 4
   urteil: "zeile"
-  grund: "Vergleich das Zitat Wort für Wort mit der Zeile."
+  grund: "Prüf beides: Steht das Zitat in dieser Zeile? Und zeigt es, was behauptet wird?"
   loesung: "Die Stelle trägt die Aussage, sie steht aber in Zeile 5."
 - id: "p9"
   modus: "pruefen"
@@ -227,7 +227,7 @@
   zeile: 7
   angabe: 7
   urteil: "anderes"
-  grund: "Frag: Was sagt die Stelle über Tims Können?"
+  grund: "Prüf beides: Steht das Zitat in dieser Zeile? Und zeigt es, was behauptet wird?"
   loesung: "Die Stelle zeigt, dass Tim den Text kann. Unsicherheit zeigt sie nicht."
 - id: "p10"
   modus: "pruefen"
@@ -236,7 +236,7 @@
   zeile: 3
   angabe: 3
   urteil: "anderes"
-  grund: "Frag: Für wen tut Nele hier etwas?"
+  grund: "Prüf beides: Steht das Zitat in dieser Zeile? Und zeigt es, was behauptet wird?"
   loesung: "Die Stelle zeigt nur, dass Nele neben Tim die Kostüme ordnet. Für Tim tut sie hier nichts."
 - id: "p11"
   modus: "pruefen"
@@ -245,7 +245,7 @@
   zeile: 15
   angabe: 15
   urteil: "anderes"
-  grund: "Frag: Was erfährst du hier über die Art von Herrn Yilmaz?"
+  grund: "Prüf beides: Steht das Zitat in dieser Zeile? Und zeigt es, was behauptet wird?"
   loesung: "Die Stelle zeigt nur, dass Herr Yilmaz die Tür öffnet. Ob er streng ist, sagt sie nicht."
 - id: "p12"
   modus: "pruefen"
@@ -254,5 +254,5 @@
   zeile: 1
   angabe: 1
   urteil: "anderes"
-  grund: "Frag: Von wem oder wovon handelt der Satz?"
+  grund: "Prüf beides: Steht das Zitat in dieser Zeile? Und zeigt es, was behauptet wird?"
   loesung: "Der Satz beschreibt den Gang, nicht Tim."

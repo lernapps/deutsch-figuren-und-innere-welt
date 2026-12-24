@@ -77,7 +77,7 @@ blocks:
               {
                 seed: 1,
                 answer:
-                  { g1-0: monolog, b-schlange: bericht, b-halle: bericht, g0-1: monolog, m-sie: monolog, g3-1: rede },
+                  { g0-0: monolog, g3-1: rede, g1-0: monolog, b-halle: bericht, m-ruhig: monolog, b-schlange: bericht },
               },
             ]
           rejected: [{ seed: 1, answer: { g1-0: bericht } }]

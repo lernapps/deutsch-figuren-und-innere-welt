@@ -65,9 +65,9 @@
   sinne:
     - { sinn: "riechen", wort: "duftet" }
 - id: "koffer"
-  text: "der alte Koffer riecht muffig"
+  text: "aus dem alten Koffer kommt muffige Luft"
   sinne:
-    - { sinn: "riechen", wort: "muffig" }
+    - { sinn: "riechen", wort: "muffige" }
 - id: "chlor"
   text: "im Schwimmbad hängt Chlorgeruch"
   sinne:
@@ -77,9 +77,9 @@
   sinne:
     - { sinn: "riechen", wort: "mieft" }
 - id: "parfum"
-  text: "ein Hauch von Parfüm steigt dir in die Nase"
+  text: "im Aufzug hängt noch eine Wolke Parfüm"
   sinne:
-    - { sinn: "riechen", wort: "Nase" }
+    - { sinn: "riechen", wort: "Parfüm" }
 - id: "gras"
   text: "das frisch gemähte Gras duftet"
   sinne:
@@ -93,9 +93,9 @@
   sinne:
     - { sinn: "schmecken", wort: "versalzen" }
 - id: "erdbeere"
-  text: "die erste Erdbeere schmeckt süß"
+  text: "zuckersüßer Erdbeersaft"
   sinne:
-    - { sinn: "schmecken", wort: "schmeckt süß" }
+    - { sinn: "schmecken", wort: "zuckersüßer" }
 - id: "tee"
   text: "der Kräutertee ist bitter"
   sinne:

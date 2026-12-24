@@ -11,6 +11,8 @@ blocks:
     title: Womit nimmst du das wahr?
     blocks:
       - type: text
+        text: Ein Bericht sagt, was geschah. Eine **Schilderung** lässt miterleben, wie es war, und spricht dabei die Sinne an.
+      - type: text
         text: |
           Ich kann eine Situation oder Stimmung mit Sinneseindrücken anschaulich schildern.
 

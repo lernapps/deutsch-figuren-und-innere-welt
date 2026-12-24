@@ -4,29 +4,29 @@
   titel: Das kleine Schaubild
   auftrag: Wie stehen diese drei Figuren zueinander? Setz für jedes Paar, das im Text zusammenhängt, einen Pfeil.
   figuren:
-    - { id: mira, name: Mira }
+    - { id: rosa, name: Rosa }
     - { id: aylin, name: Aylin }
     - { id: jonas, name: Jonas }
   pfeile:
-    - { von: mira, zu: aylin, arten: [befreundet], zeile: 13 }
-    - { von: mira, zu: jonas, arten: [rivalen], zeile: 17 }
+    - { von: rosa, zu: aylin, arten: [befreundet], zeile: 13 }
+    - { von: rosa, zu: jonas, arten: [rivalen], zeile: 17 }
     - { von: aylin, zu: jonas, arten: [verliebt], zeile: 18 }
 - id: alle
   titel: Das ganze Schaubild
   auftrag: Baue das ganze Schaubild. Nicht jedes Paar hat im Text eine Beziehung.
   figuren:
-    - { id: mira, name: Mira }
+    - { id: rosa, name: Rosa }
     - { id: aylin, name: Aylin }
     - { id: jonas, name: Jonas }
     - { id: paul, name: Paul }
     - { id: brandt, name: Herr Brandt, vonName: von Herrn Brandt }
     - { id: kron, name: Frau Kron }
   pfeile:
-    - { von: mira, zu: aylin, arten: [befreundet], zeile: 13 }
-    - { von: mira, zu: jonas, arten: [rivalen], zeile: 17 }
+    - { von: rosa, zu: aylin, arten: [befreundet], zeile: 13 }
+    - { von: rosa, zu: jonas, arten: [rivalen], zeile: 17 }
     - { von: aylin, zu: jonas, arten: [verliebt], zeile: 18 }
-    - { von: mira, zu: paul, arten: [verwandt], zeile: 21 }
-    - { von: mira, zu: brandt, arten: [abhaengig], zeile: 3 }
+    - { von: rosa, zu: paul, arten: [verwandt], zeile: 21 }
+    - { von: rosa, zu: brandt, arten: [abhaengig], zeile: 3 }
     - { von: brandt, zu: kron, arten: [verfeindet], zeile: 8 }
 - id: vorher
   titel: Vorher

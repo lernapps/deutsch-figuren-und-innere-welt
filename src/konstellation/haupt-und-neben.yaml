@@ -37,8 +37,8 @@ blocks:
 
               **Falsch:** „Der Postbote ist die Hauptfigur, denn er kommt zuerst vor.“ Wer zuerst genannt wird, ist nicht deshalb wichtig. Frag, um wessen Problem es geht.
   - type: section
-    id: text
-    title: Die Seifenkiste
+    id: uebung
+    title: Geschichte und Übung
     blocks:
       - type: text
         text: Lies die Geschichte. Du brauchst sie auf dieser und der nächsten Seite. Am Rand steht jede fünfte Zeilennummer.
@@ -54,10 +54,6 @@ blocks:
             - { id: figur, name: Figur }
             - { id: beziehung, name: Beziehung }
         nojs: { file: konstellation-seifenkiste, as: markdown }
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
       - type: single-choice
         id: wer-haupt
         text: Wer ist in „Die Seifenkiste“ die Hauptfigur?
@@ -68,7 +64,7 @@ blocks:
           - text: Aylin
             correct: false
             info: Du erfährst von Aylins Gefühl, doch es treibt die Handlung nicht an.
-          - text: Mira
+          - text: Rosa
             correct: true
             info: Ihr Vorhaben eröffnet die Geschichte und entscheidet das Ende.
           - text: Herr Brandt
@@ -90,22 +86,22 @@ blocks:
           accepted: [{ seed: 1, answer: { n2: neben, h3: haupt, n4: neben, n3: neben, h2: haupt } }]
           rejected: [{ seed: 1, answer: { n2: neben, h3: neben, n4: neben, n3: neben, h2: haupt } }]
       - type: multiple-choice
-        id: warum-mira
-        text: Welche Stellen zeigen, dass sich die Geschichte um Mira dreht? Wähle alle.
+        id: warum-rosa
+        text: Welche Stellen zeigen, dass sich die Geschichte um Rosa dreht? Wähle alle.
         options:
           - text: „Ihre Knie waren weich.“ (Z. 26)
             correct: true
             info: Du erfährst, wie es ihr im entscheidenden Augenblick geht.
           - text: „Aylin wurde rot, als Jonas zu ihr herübersah.“ (Z. 18)
             correct: false
-            info: Hier geht es um Aylin und Jonas, nicht um Mira.
-          - text: „Am Samstag stand Mira früh vor der Werkstatt“ (Z. 1)
+            info: Hier geht es um Aylin und Jonas, nicht um Rosa.
+          - text: „Am Samstag stand Rosa früh vor der Werkstatt“ (Z. 1)
             correct: true
             info: Mit ihrem Vorhaben beginnt die Geschichte.
           - text: „Seit dem Streit um den Zaun gönnten sich die beiden“ (Z. 8)
             correct: false
-            info: Der Streit betrifft zwei Nachbarn und nicht Miras Ziel.
-        explanation: Stellen über Miras Ziel und ihre Gefühle zeigen, dass sie im Mittelpunkt steht.
+            info: Der Streit betrifft zwei Nachbarn und nicht Rosas Ziel.
+        explanation: Stellen über Rosas Ziel und ihre Gefühle zeigen, dass sie im Mittelpunkt steht.
       - type: true-false
         id: wer-gewinnt
         text: Am Ende der Geschichte steht nicht, wer das Rennen gewinnt. Deshalb weiß man nicht, wer die Hauptfigur ist.

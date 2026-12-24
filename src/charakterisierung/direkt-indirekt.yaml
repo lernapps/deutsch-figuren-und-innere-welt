@@ -12,6 +12,8 @@ blocks:
     title: Zwei Wege zur Figur
     blocks:
       - type: text
+        text: Opa Rudi ist ein erfundenes Beispiel. Den Text dazu musst du nicht kennen.
+      - type: text
         text: |
           Ich kann unterscheiden, ob ein Text eine Eigenschaft **sagt** oder nur **zeigt**.
 

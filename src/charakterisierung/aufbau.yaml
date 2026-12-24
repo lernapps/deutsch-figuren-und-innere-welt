@@ -29,6 +29,8 @@ blocks:
     id: beispiel
     title: Ein Beispiel
     blocks:
+      - type: text
+        text: Opa Rudi ist ein erfundenes Beispiel. Den Text dazu musst du nicht kennen.
       - type: example
         title: Opa Rudi, kurz
         blocks:

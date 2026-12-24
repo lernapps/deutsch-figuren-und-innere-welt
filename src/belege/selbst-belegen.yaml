@@ -34,8 +34,8 @@ blocks:
             info: Die Zeilenangabe fehlt. So findet niemand die Stelle.
         explanation: Zitat in Anführungszeichen, unverändert, dahinter die Zeile. Der Satzpunkt steht nach der Klammer.
   - type: section
-    id: text
-    title: Der Text
+    id: schreiben
+    title: Text und dein Beleg
     blocks:
       - type: vue-component
         id: lesetext
@@ -49,10 +49,6 @@ blocks:
             - { id: gefuehl, name: Gefühl }
           credit: { file: vor-dem-auftritt, as: credit }
         nojs: { file: vor-dem-auftritt }
-  - type: section
-    id: schreiben
-    title: Dein Beleg
-    blocks:
       - type: open-task
         id: eigener-beleg
         task: Schreib eine Aussage darüber, wie es Tim oder Nele geht, und belege sie mit einem Zitat und der Zeile. Ein Satz oder zwei.

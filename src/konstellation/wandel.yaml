@@ -39,8 +39,8 @@ blocks:
 
               **Falsch:** „Noor und Leon sind befreundet.“ Ein Schaubild für alles verschweigt, dass sie zuerst um das Beet stritten.
   - type: section
-    id: text
-    title: Der alte Großvater und der Enkel
+    id: uebung
+    title: Märchen und Übung
     blocks:
       - type: text
         text: Ein Märchen der Brüder Grimm. Ein **irdenes** Schüsselchen ist aus Ton, **Heller** sind kleine Münzen, **alsofort** heißt sofort, ein **Tröglein** ist ein kleiner Futtertrog.
@@ -56,10 +56,6 @@ blocks:
             - { id: figur, name: Figur }
             - { id: beziehung, name: Beziehung }
         nojs: { file: konstellation-grossvater, as: markdown }
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
       - type: ordering
         id: reihenfolge
         text: In welcher Reihenfolge geschieht es?
@@ -82,7 +78,7 @@ blocks:
             info: Das zeigt den Stand vorher, nichts ändert sich dadurch.
           - text: Der Vater fragt den Enkel, warum er nicht mit am Tisch isst.
             correct: false
-            info: Lies genau, was der Vater fragt und wer davon spricht.
+            info: Der Vater fragt nur, was der Junge da macht. Ändert sich schon durch die Frage etwas?
           - text: Der Enkel sagt, für wen er das Tröglein baut.
             correct: true
             info: Die Eltern sehen, dass ihnen dasselbe geschehen könnte.
@@ -162,10 +158,6 @@ blocks:
             correct: false
             info: Hier geht es um den Großvater, und zwar vor der Änderung.
         explanation: Die Änderung sieht man am Tun von Sohn und Frau nach dem Wendepunkt.
-  - type: section
-    id: erklaeren
-    title: Jetzt erklärst du
-    blocks:
       - type: open-task
         id: schaubild-erklaeren
         task: |

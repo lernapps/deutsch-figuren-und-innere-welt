@@ -83,8 +83,8 @@ test("typische Fehler bekommen eigene Rückmeldungen, ohne die Lösung zu nennen
   const verkehrt = basis().map((x) => (x.art === "verliebt" ? { von: x.zu, zu: x.von, art: x.art } : x));
   expect(check(t, { trio: verkehrt })).toBe(false);
   expect(falsch(verkehrt)).toBe("richtung Jonas Aylin Z. 18");
-  expect(falsch(basis().slice(1))).toBe("fehlt Mira Aylin Z. 13");
-  expect(falsch([...basis(), { von: "mira", zu: "aylin", art: "verwandt" }])).toBe("zuviel Mira Aylin");
+  expect(falsch(basis().slice(1))).toBe("fehlt Rosa Aylin Z. 13");
+  expect(falsch([...basis(), { von: "rosa", zu: "aylin", art: "verwandt" }])).toBe("zuviel Rosa Aylin");
   expect(check(t, undefined)).toBe(false);
 });
 

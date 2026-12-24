@@ -50,5 +50,5 @@
         id: z3,
         text: "Ich frage ihn gleich, ob wir zusammen Sprünge üben.",
         feld: ziele,
-        grund: "„Ich frage ihn gleich“ ist ein Plan.",
+        grund: "Überleg: Geschieht das im Kopf, im Bauch oder erst gleich?",
       }

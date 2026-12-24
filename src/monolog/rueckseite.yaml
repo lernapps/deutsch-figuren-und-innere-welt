@@ -132,6 +132,6 @@ blocks:
         explanation: Ein Gedanke passt, wenn die Figur das an dieser Stelle wissen oder vermuten kann.
       - type: true-false
         id: wunsch-auf-rueckseite
-        text: "„Ich wünschte, ich könnte auch so zeichnen.“ Das ist ein Ziel für Jules Rückseite."
+        text: "„Irgendwann möchte ich so gut zeichnen wie Kemal.“ Das ist ein Ziel für Jules Rückseite."
         answer: false
         explanation: Es ist ein allgemeiner Wunsch. Er sagt nicht, was Jule gleich tut.

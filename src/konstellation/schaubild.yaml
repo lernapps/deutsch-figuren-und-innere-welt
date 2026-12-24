@@ -132,14 +132,14 @@ blocks:
           accepted:
             - answer:
                 trio:
-                  - { von: mira, zu: aylin, art: befreundet }
-                  - { von: jonas, zu: mira, art: rivalen }
+                  - { von: rosa, zu: aylin, art: befreundet }
+                  - { von: jonas, zu: rosa, art: rivalen }
                   - { von: aylin, zu: jonas, art: verliebt }
           rejected:
             - answer:
                 trio:
-                  - { von: mira, zu: aylin, art: befreundet }
-                  - { von: mira, zu: jonas, art: rivalen }
+                  - { von: rosa, zu: aylin, art: befreundet }
+                  - { von: rosa, zu: jonas, art: rivalen }
                   - { von: jonas, zu: aylin, art: verliebt }
       - type: text
         text: Nun alle sechs Figuren. Achtung, nicht jedes Paar bekommt einen Pfeil.
@@ -177,28 +177,28 @@ blocks:
           accepted:
             - answer:
                 alle:
-                  - { von: aylin, zu: mira, art: befreundet }
-                  - { von: mira, zu: jonas, art: rivalen }
+                  - { von: aylin, zu: rosa, art: befreundet }
+                  - { von: rosa, zu: jonas, art: rivalen }
                   - { von: aylin, zu: jonas, art: verliebt }
-                  - { von: paul, zu: mira, art: verwandt }
-                  - { von: mira, zu: brandt, art: abhaengig }
+                  - { von: paul, zu: rosa, art: verwandt }
+                  - { von: rosa, zu: brandt, art: abhaengig }
                   - { von: kron, zu: brandt, art: verfeindet }
           rejected:
             - answer:
                 alle:
-                  - { von: aylin, zu: mira, art: befreundet }
-                  - { von: mira, zu: jonas, art: rivalen }
+                  - { von: aylin, zu: rosa, art: befreundet }
+                  - { von: rosa, zu: jonas, art: rivalen }
                   - { von: aylin, zu: jonas, art: verliebt }
-                  - { von: paul, zu: mira, art: verwandt }
-                  - { von: brandt, zu: mira, art: abhaengig }
+                  - { von: paul, zu: rosa, art: verwandt }
+                  - { von: brandt, zu: rosa, art: abhaengig }
                   - { von: kron, zu: brandt, art: verfeindet }
             - answer:
                 alle:
-                  - { von: aylin, zu: mira, art: befreundet }
-                  - { von: mira, zu: jonas, art: rivalen }
+                  - { von: aylin, zu: rosa, art: befreundet }
+                  - { von: rosa, zu: jonas, art: rivalen }
                   - { von: aylin, zu: jonas, art: verliebt }
-                  - { von: paul, zu: mira, art: verwandt }
-                  - { von: mira, zu: brandt, art: abhaengig }
+                  - { von: paul, zu: rosa, art: verwandt }
+                  - { von: rosa, zu: brandt, art: abhaengig }
       - type: single-choice
         id: pfeil-pruefen
         text: Jemand zeichnet „Aylin und Jonas sind befreundet“. Was spricht am stärksten gegen diesen Pfeil?
@@ -209,7 +209,7 @@ blocks:
           - text: Der Text zeigt Aylins heimliches Schwärmen, aber keine Freundschaft zwischen den beiden.
             correct: true
             info: Das Rotwerden und das Herz im Heft zeigen ein Gefühl von einer Seite.
-          - text: Aylin ist schon mit Mira befreundet, also kann sie nicht noch jemanden mögen.
+          - text: Aylin ist schon mit Rosa befreundet, also kann sie nicht noch jemanden mögen.
             correct: false
             info: Eine Figur kann mehrere Beziehungen haben.
           - text: Jonas will den Pokal gewinnen und ist deshalb mit niemandem befreundet.
