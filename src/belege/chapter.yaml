@@ -1,0 +1,12 @@
+title: Textbelege
+summary: Du belegst Aussagen über einen Text mit einer Stelle und der Zeile.
+pages: [das-brauchst-du, zeile-waehlen, belege-pruefen, selbst-belegen]
+scope: Belegen heißt, eine Aussage mit einer Textstelle und ihrer Zeile zu stützen. Trennen muss man, was im Text steht, und was man nur daraus schließt.
+selfAssessment:
+  pages:
+    - exercises:
+        - /belege/zeile-waehlen/#zeile-indirekt
+        - /belege/zeile-waehlen/#aussage-waehlen
+    - exercises:
+        - /belege/belege-pruefen/#belege-urteilen
+        - /belege/selbst-belegen/#schreibweise

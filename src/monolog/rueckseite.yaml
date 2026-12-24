@@ -1,0 +1,137 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Rückseite der Karte
+description: "Vor dem Schreiben sammeln: was die Figur denkt, fühlt und sich jetzt vornimmt."
+competencies: [innerer-monolog]
+scope: |
+  Die Rückseite der Figurenkarte sammelt zu einer Leerstelle Gedanken (Was denkt sie?), Gefühle (Was fühlt sie?) und
+  Ziele (der Plan für jetzt). Ein Wunsch ist allgemein und gehört nicht zu den Zielen. Alles muss zu dem passen, was
+  die Figur an dieser Stelle weiß. Geübt wird an der Geschichte „Das Skizzenheft“.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was geht in ihr vor?
+    blocks:
+      - type: text
+        text: |
+          Ich kann zu einer Leerstelle sammeln, was eine Figur denkt, fühlt und sich vornimmt.
+
+          Von der Figurenkarte kennst du die Vorderseite: Aussehen, Eigenschaften, Wünsche, Beziehungen. Die **Rückseite** zeigt die innere Welt:
+      - type: table
+        caption: Welche Frage gehört zu welchem Feld?
+        header: [Feld, Frage]
+        rows:
+          - ["**Gedanken**", "Was denkt sie?"]
+          - ["**Gefühle**", "Was fühlt sie?"]
+          - ["**Ziele**", "Was nimmt sie sich jetzt vor?"]
+      - type: note
+        title: Ziel oder Wunsch?
+        blocks:
+          - type: text
+            text: |
+              Ein **Ziel** ist ein Plan für jetzt: „Ich will das Heft zurücklegen.“ Es steht auf der Rückseite.
+
+              Ein **Wunsch** ist allgemein: „Ich wünschte, ich wäre mutiger.“ Er sagt nicht, was die Figur gleich tut. Wünsche stehen auf der Vorderseite.
+  - type: section
+    id: beispiel
+    title: Was weiß die Figur?
+    blocks:
+      - type: example
+        title: Ole und das Geschenk
+        blocks:
+          - type: text
+            text: |
+              Text: „Alle stellten ihre Päckchen auf den Tisch. Ole griff in seinen Rucksack. Der Rucksack war leer.“
+
+              **Passt:** Gedanke: Das Päckchen liegt noch auf der Treppe. Gefühl: Mir wird ganz heiß. Ziel: Ich sage Alma, dass ich das Geschenk morgen bringe.
+
+              **Passt nicht:** Gedanke: Morgen bringt Papa das Geschenk vorbei. Davon kann Ole an dieser Stelle nichts wissen.
+  - type: section
+    id: szene
+    title: "Die Szene: Das Skizzenheft"
+    blocks:
+      - type: text
+        text: "Lies die Geschichte. Sie bricht ab, bevor Kemal hereinkommt. Was in Jule in diesem Augenblick vorgeht, erzählt sie nicht: Das ist die Leerstelle."
+      - type: vue-component
+        id: skizzenheft-lesen
+        component: TextReader
+        props:
+          id: monolog-skizzenheft
+          name: Das Skizzenheft
+          text: { file: monolog-skizzenheft }
+          credit: { file: monolog-skizzenheft, as: credit }
+          categories:
+            - { id: weiss, name: Das weiß Jule }
+            - { id: fuehlt, name: So geht es Jule }
+        nojs: { file: monolog-skizzenheft }
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: ziel-oder-wunsch
+        text: "Ole steht mit leerem Rucksack da. Welcher Satz nennt ein Ziel?"
+        options:
+          - text: Ich wäre so gern jemand, der nie etwas vergisst.
+            correct: false
+            info: Das ist allgemein. Ole sagt nicht, was er gleich tut.
+          - text: Hoffentlich habe ich nächstes Jahr mehr Glück.
+            correct: false
+            info: Eine Hoffnung für irgendwann ist kein Plan für jetzt.
+          - text: Mir ist das furchtbar peinlich vor den anderen.
+            correct: false
+            info: Das sagt, wie es Ole geht, nicht was er vorhat.
+          - text: Ich laufe schnell zurück und schaue auf der Treppe nach.
+            correct: true
+            info: Ole nimmt sich etwas vor, das er sofort tun kann.
+        explanation: Ein Ziel sagt, was die Figur jetzt tun will.
+      - type: text
+        text: Fülle jetzt die Rückseite für Jule. Tippe ein Kärtchen an und dann ein Feld.
+      - type: vue-component
+        id: jule-rueckseite
+        component: Figurenkarte
+        props:
+          modus: innen
+          figuren: { data: monolog-figuren }
+          anzahl: 6
+          texte:
+            aufgabe: "Die Tür quietscht. Was geht in {name} vor?"
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            felder:
+              - { id: gedanken, name: Gedanken, frage: Was denkt sie?, zeichen: "◆" }
+              - { id: gefuehle, name: Gefühle, frage: Was fühlt sie?, zeichen: "●" }
+              - { id: ziele, name: Ziele, frage: Was nimmt sie sich jetzt vor?, zeichen: "▶" }
+            ablegen: hier ablegen
+            vorrat: Kärtchen
+            feld: "Feld {feld}, {n} Kärtchen"
+            gelegt: "„{karte}“ liegt jetzt bei {ziel}."
+            zurueck: "„{karte}“ liegt wieder unten."
+            falschFeld: "Schau noch einmal auf dieses Kärtchen: „{stelle}“ {grund}"
+            falschEigenschaft: "{grund}"
+            unbeantwortet: Lege erst jedes Kärtchen in ein Feld.
+        examples:
+          accepted:
+            [{ seed: 1, answer: { z3: ziele, d2: gedanken, d3: gedanken, f1: gefuehle, z2: ziele, f3: gefuehle } }]
+          rejected: [{ seed: 1, answer: { z3: gedanken } }]
+      - type: multiple-choice
+        id: jule-wissen
+        text: Welche Gedanken kann Jule in diesem Augenblick haben? Kreuze alle an.
+        options:
+          - text: Kemal hat das Bild bestimmt für die Ausstellung nächste Woche gemalt.
+            correct: false
+            info: Von einer Ausstellung steht nichts im Text.
+          - text: "Gestern hat er mir das Heft doch selbst gezeigt!"
+            correct: false
+            info: "Im Text zieht er das Heft weg. Gezeigt hat er es niemandem."
+          - text: Er findet, dass ich gut springe?
+            correct: true
+            info: Die Zeichnung und der Satz darunter legen das nahe. Als Frage passt es.
+          - text: Kemal ist mir nicht böse, das hat er mir gerade gesagt.
+            correct: false
+            info: Kemal hat bisher nur gerufen, ob Jule noch da ist.
+        explanation: Ein Gedanke passt, wenn die Figur das an dieser Stelle wissen oder vermuten kann.
+      - type: true-false
+        id: wunsch-auf-rueckseite
+        text: "„Irgendwann möchte ich so gut zeichnen wie Kemal.“ Das ist ein Ziel für Jules Rückseite."
+        answer: false
+        explanation: Es ist ein allgemeiner Wunsch. Er sagt nicht, was Jule gleich tut.

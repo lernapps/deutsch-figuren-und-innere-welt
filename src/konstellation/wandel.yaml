@@ -1,0 +1,181 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wenn sich eine Beziehung ändert
+description: Eine Beziehung vorher und nachher zeigen und das Schaubild erklären.
+competencies: [figurenkonstellation]
+scope: |
+  Eine Beziehung kann sich im Lauf einer Geschichte ändern. Dann zeigen zwei Schaubilder den Stand vorher und nachher,
+  und ein Ereignis erklärt den Wandel. Ein Schaubild erklärt man in Sätzen: wer mit wem wie verbunden ist, woran man das
+  sieht und was sich ändert. Im Märchen „Der alte Großvater und der Enkel“ (Grimm, KHM 78) führen der Sohn und dessen
+  Frau den Großvater vom Tisch weg, bis das Tröglein des Enkels sie umstimmt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Vorher und nachher
+    blocks:
+      - type: text
+        text: |
+          Ich kann eine Beziehung, die sich ändert, in zwei Schaubildern zeigen und erklären.
+
+          Geschichten erzählen oft, wie sich etwas zwischen Figuren ändert. Ein Schaubild zeigt aber immer nur **einen Augenblick**. Deshalb zeichnest du zwei: **vorher** und **nachher**. Dazwischen liegt der **Wendepunkt**, also das Ereignis, das die Änderung auslöst.
+      - type: table
+        caption: So erklärst du ein Schaubild in drei Sätzen
+        header: [Satz, Er sagt]
+        rows:
+          - ["1", "Wie die Figuren am Anfang zueinander stehen, mit Beleg."]
+          - ["2", "Was die Änderung auslöst."]
+          - ["3", "Wie sie danach zueinander stehen, mit Beleg."]
+  - type: section
+    id: beispiel
+    title: Beispiel und typischer Fehler
+    blocks:
+      - type: example
+        title: Noor und Leon
+        blocks:
+          - type: text
+            text: |
+              *Noor und Leon wollten beide das letzte Beet im Schulgarten. Dann brach Leon beim Gießen die Kanne. Noor hielt ihm ihre hin, und von da an gossen sie gemeinsam.*
+
+              **Vorher:** Noor und Leon sind Rivalen („wollten beide das letzte Beet“). **Wendepunkt:** Noor gibt Leon ihre Kanne. **Nachher:** Sie sind befreundet („gossen sie gemeinsam“).
+
+              **Falsch:** „Noor und Leon sind befreundet.“ Ein Schaubild für alles verschweigt, dass sie zuerst um das Beet stritten.
+  - type: section
+    id: uebung
+    title: Märchen und Übung
+    blocks:
+      - type: text
+        text: Ein Märchen der Brüder Grimm. Ein **irdenes** Schüsselchen ist aus Ton, **Heller** sind kleine Münzen, **alsofort** heißt sofort, ein **Tröglein** ist ein kleiner Futtertrog.
+      - type: vue-component
+        id: lesen
+        component: TextReader
+        props:
+          id: grossvater
+          name: Der alte Großvater und der Enkel
+          text: { file: konstellation-grossvater }
+          credit: { file: konstellation-grossvater, as: credit }
+          categories:
+            - { id: figur, name: Figur }
+            - { id: beziehung, name: Beziehung }
+        nojs: { file: konstellation-grossvater, as: markdown }
+      - type: ordering
+        id: reihenfolge
+        text: In welcher Reihenfolge geschieht es?
+        items:
+          - Der Großvater verschüttet bei Tisch die Suppe.
+          - Er muss in der Ecke hinter dem Ofen essen.
+          - Er bekommt ein hölzernes Schüsselchen.
+          - Der Enkel sammelt kleine Brettlein.
+          - Der Großvater darf wieder mit am Tisch essen.
+        explanation: Erst kommt das Verschütten, dann die Ecke, dann das Holzschüsselchen. Nach den Brettlein holen die Eltern ihn zurück.
+      - type: single-choice
+        id: wendepunkt
+        text: Was bringt Sohn und Frau dazu, den Großvater anders zu behandeln?
+        options:
+          - text: Das irdene Schüsselchen fällt zur Erde und zerbricht.
+            correct: false
+            info: Danach wird der Großvater noch schlechter behandelt.
+          - text: Die junge Frau schalt, und der Großvater seufzte nur.
+            correct: false
+            info: Das zeigt den Stand vorher, nichts ändert sich dadurch.
+          - text: Der Vater fragt den Enkel, warum er nicht mit am Tisch isst.
+            correct: false
+            info: Der Vater fragt nur, was der Junge da macht. Ändert sich schon durch die Frage etwas?
+          - text: Der Enkel sagt, für wen er das Tröglein baut.
+            correct: true
+            info: Die Eltern sehen, dass ihnen dasselbe geschehen könnte.
+        explanation: Der Wendepunkt ist das, was der Enkel antwortet. Darauf weinen Mann und Frau.
+      - type: text
+        text: |
+          Jetzt zwei Schaubilder: **vorher** und **nachher**. Verwandt sind die drei die ganze Zeit, deshalb steht „verwandt“ hier nicht zur Wahl. Der Pfeil zeigt, was zwischen ihnen in diesem Teil zählt. Bei „abhängig“ wählst du auch die Richtung.
+      - type: vue-component
+        id: wandel-bild
+        component: Figurenkonstellation
+        props:
+          bilder: { data: konstellation-bilder }
+          auswahl: "vorher,nachher"
+          arten: { data: konstellation-arten }
+          text: { file: konstellation-grossvater }
+          credit: { file: konstellation-grossvater, as: credit }
+          texte:
+            figurA: Figur A
+            figurB: Figur B
+            art: Art der Beziehung
+            richtung: Richtung
+            waehlen: Bitte wählen
+            setzen: Pfeil setzen
+            entfernen: Entfernen
+            liste: Deine Pfeile als Liste
+            leer: Noch kein Pfeil.
+            gesetzt: "Pfeil gesetzt: {pfeil}."
+            entfernt: "Pfeil entfernt: {pfeil}."
+            schaubild: "Schaubild: {titel}. Die Pfeile stehen auch als Liste darunter."
+            textZeigen: Text nachlesen
+            zeilename: "Z. {zeile}"
+            falschArt: "{bild}, {a} und {b}: Lies Z. {zeile}. Was tun oder sagen die beiden zueinander? Passt deine Art dazu?"
+            falschRichtung: "{bild}, {a} und {b}: Lies Z. {zeile}. Was tun oder sagen die beiden zueinander? Wer von beiden fühlt oder braucht etwas?"
+            zuviel: "{bild}, {a} und {b}: Such eine Stelle, an der die beiden etwas zueinander tun oder sagen. Findest du keine, gehört dort kein Pfeil hin."
+            fehlt: "{bild}: Ein Pfeil fehlt noch, bei diesem Paar: {a} und {b}. Lies Z. {zeile}. Was tun oder sagen die beiden zueinander?"
+            gleich: "{a} und {b}: Dein Pfeil ist vorher und nachher gleich. Lies Z. {zeile}. Was tun die beiden jetzt anders?"
+            unbeantwortet: Setz zuerst mindestens einen Pfeil.
+        examples:
+          accepted:
+            - answer:
+                vorher:
+                  - { von: opa, zu: sohn, art: abhaengig }
+                  - { von: opa, zu: frau, art: verfeindet }
+                nachher:
+                  - { von: opa, zu: sohn, art: befreundet }
+                  - { von: frau, zu: opa, art: befreundet }
+            - answer:
+                vorher:
+                  - { von: sohn, zu: opa, art: verfeindet }
+                  - { von: frau, zu: opa, art: verfeindet }
+                  - { von: sohn, zu: frau, art: befreundet }
+                nachher:
+                  - { von: opa, zu: sohn, art: befreundet }
+                  - { von: opa, zu: frau, art: befreundet }
+          rejected:
+            - answer:
+                vorher:
+                  - { von: opa, zu: sohn, art: abhaengig }
+                  - { von: opa, zu: frau, art: verfeindet }
+                nachher:
+                  - { von: opa, zu: sohn, art: abhaengig }
+                  - { von: opa, zu: frau, art: verfeindet }
+      - type: multiple-choice
+        id: nachher-belege
+        text: Welche Stellen zeigen, wie die Erwachsenen den Großvater jetzt anders behandeln? Wähle alle.
+        options:
+          - text: „holten alsofort den alten Großvater an den Tisch“
+            correct: true
+            info: Sie holen ihn zurück in ihre Runde.
+          - text: „und noch dazu nicht einmal satt“
+            correct: false
+            info: Das gehört in die Zeit davor, als er in der Ecke essen musste.
+          - text: „sagten auch nichts, wenn er ein wenig verschüttete“
+            correct: true
+            info: Was früher Ekel auslöste, nehmen sie nun hin.
+          - text: „er sagte aber nichts und seufzte nur“
+            correct: false
+            info: Hier geht es um den Großvater, und zwar vor der Änderung.
+        explanation: Die Änderung sieht man am Tun von Sohn und Frau nach dem Wendepunkt.
+      - type: open-task
+        id: schaubild-erklaeren
+        task: |
+          Erkläre das Schaubild zu „Der alte Großvater und der Enkel“ in drei Sätzen: vorher, Wendepunkt, nachher. Nenne mindestens zwei Zeilen.
+        points:
+          - {
+              text: "Vorher: Du sagst, wie Sohn und Frau zum Großvater stehen, und nennst eine Zeile.",
+              source: /konstellation/wandel/#einstieg,
+            }
+          - { text: "Wendepunkt: Du nennst, was der Enkel tut oder sagt.", source: /konstellation/wandel/#einstieg }
+          - {
+              text: "Nachher: Du sagst, was sich geändert hat, und nennst eine Zeile.",
+              source: /konstellation/wandel/#einstieg,
+            }
+          - {
+              text: "Du verwendest die Arten als Wörter für die Pfeile und nennst bei „abhängig“ die Richtung.",
+              source: /konstellation/schaubild/#regel,
+            }
+          - { text: "Ganze Sätze mit Zeilenangaben in Klammern, etwa (Z. 10).", kind: form }
+        solution: |
+          Am Anfang stehen der Sohn und dessen Frau gegen den Großvater, der von ihnen abhängig ist: Er muss „hinter den Ofen in die Ecke“ (Z. 10). Dann baut der Enkel ein Tröglein und sagt, daraus sollten Vater und Mutter essen, wenn er groß sei (Z. 25–27). Daraufhin holen die Eltern den Großvater „an den Tisch“ (Z. 30) und gehen nun gut mit ihm um.

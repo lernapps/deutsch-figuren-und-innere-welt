@@ -1,0 +1,38 @@
+# Karten zum Sortieren: Merkmale von Haupt- und Nebenfiguren. Für diese App geschrieben (CC BY 4.0).
+- id: rollen
+  auftrag: Spricht das Merkmal eher für eine Hauptfigur oder für eine Nebenfigur?
+  faecher:
+    - { id: haupt, name: Hauptfigur }
+    - { id: neben, name: Nebenfigur }
+  karten:
+    - id: h1
+      text: Du erfährst immer wieder, was die Figur fühlt und denkt.
+      fach: haupt
+      hinweis: Über wessen Inneres erzählt eine Geschichte am meisten?
+    - id: h2
+      text: Am Ende wartest du gespannt, ob sie ihr Ziel erreicht.
+      fach: haupt
+      hinweis: Um wessen Ziel dreht sich die Spannung?
+    - id: h3
+      text: Sie redet weniger als andere, aber alles dreht sich um ihr Vorhaben.
+      fach: haupt
+      hinweis: Zählt die Zahl der Sätze, oder worum es geht?
+      grenzfall: Wer wenig sagt, kann trotzdem die Hauptfigur sein. Entscheidend ist, um wen sich die Handlung dreht.
+    - id: n1
+      text: Sie kommt nur in einer Szene vor.
+      fach: neben
+      hinweis: Wie viel Platz hat die Figur in der ganzen Geschichte?
+    - id: n2
+      text: Sie hilft oder stört jemanden, dessen Ziel die Geschichte erzählt.
+      fach: neben
+      hinweis: Wessen Ziel ist das eigentliche Thema?
+    - id: n3
+      text: Sie wird ganz am Anfang genannt und spielt danach nicht mehr mit.
+      fach: neben
+      hinweis: Sagt die Reihenfolge etwas darüber, wie wichtig eine Figur ist?
+      grenzfall: Zuerst genannt zu werden macht niemanden zur Hauptfigur.
+    - id: n4
+      text: Sie will auch gewinnen, aber die Geschichte folgt nicht ihrem Weg.
+      fach: neben
+      hinweis: Ist ihr Ziel das, dem die Geschichte vom Anfang bis zum Ende folgt?
+      grenzfall: Auch eine Nebenfigur kann ein Ziel haben. Die Geschichte folgt aber nicht diesem Ziel.

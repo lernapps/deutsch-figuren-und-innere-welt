@@ -1,0 +1,142 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die richtige Zeile finden
+description: Eine Aussage über einen Text mit der Zeile belegen, die sie wirklich trägt.
+competencies: [textbelege-angeben]
+scope: |
+  Ein Textbeleg ist eine Stelle mit ihrer Zeile, die eine Aussage trägt. Manche Aussagen stehen fast wörtlich im Text,
+  andere zeigt der Text nur durch das Verhalten einer Figur. Steht keine Stelle da, gibt es keinen Beleg.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was trägt deine Aussage?
+    blocks:
+      - type: text
+        text: |
+          Ich kann eine Aussage über einen Text mit einer Stelle und der **Zeile** belegen.
+
+          Stell dir eine Treppe vor. Unten liegt die **Beobachtung**: Was steht da? Eine Stufe höher liegt der **Beleg**: die Stelle, die sie stützt. Erst mit Beleg darf die Aussage nach oben.
+      - type: table
+        caption: Die Treppe mit zwei Stufen (von unten nach oben gelesen)
+        header: [Stufe, Beispiel]
+        rows:
+          - ["**2 · Beleg:** Wo steht es?", "Neben Tim „ordnete Nele die Kostüme“ (Z. 3)."]
+          - ["**1 · Beobachtung:** Was steht da?", "Nele ordnet die Kostüme."]
+  - type: section
+    id: beispiel
+    title: So belegst du
+    blocks:
+      - type: example
+        title: Richtig belegt und falsch belegt
+        blocks:
+          - type: text
+            text: |
+              **Richtig:** Nele bereitet den Auftritt mit vor, denn neben Tim „ordnete Nele die Kostüme“ (Z. 3). Die Stelle zeigt, was Nele tut.
+
+              **Falsch:** Nele hat die Kostüme selbst genäht (Z. 3). In Zeile 3 steht nur, dass sie die Kostüme ordnet. Vom Nähen steht da nichts.
+
+              Die **Zeilenangabe** steht in Klammern hinter der Stelle: (Z. 3). Am Rand steht jede fünfte Nummer. Leerzeilen zählen nicht mit.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Erst leicht. Diese Aussagen stehen fast wörtlich im Text. Tippe die Zeile an, die sie belegt, und drück „Prüfen“.
+      - type: vue-component
+        id: zeile-woertlich
+        component: Belegsuche
+        props:
+          text: { file: vor-dem-auftritt }
+          credit: { file: vor-dem-auftritt, as: credit }
+          aufgaben: { data: belege-auftritt }
+          modus: zeile
+          auswahl: woertlich
+          texte: &texte
+            zeile: "Welche Zeile belegt diese Aussage? „{aussage}“"
+            aussage: "Welche Aussage kannst du mit Zeile {zeile} belegen?"
+            pruefen: "Jemand belegt: „{aussage}“ mit „{zitat}“ (Z. {zeile}). Stimmt das?"
+            keiner: Kein Beleg im Text
+            gewaehlt: "Gewählt: Zeile {zeile}"
+            nichts: Noch nichts gewählt.
+            zeilename: "Zeile {zeile}"
+            belegmarke: Hier steht der Beleg
+            zeilen: Text mit Zeilennummern
+            scrollen: Der Text geht im Kasten weiter. Schieb ihn mit dem Finger oder der Maus.
+            jede: Jede markierte Zeile gilt.
+            urteile:
+              - { id: passt, name: Der Beleg passt. }
+              - { id: zeile, name: Die Zeilenangabe ist falsch. }
+              - { id: anderes, name: Die Stelle zeigt etwas anderes. }
+            falschZeile: "Steht das hier, oder schließt du es nur? Lies Zeile {zeile} noch einmal. {grund} {ort}"
+            falschIndirekt: "Zeigt Zeile {zeile} das wirklich, oder passt sie nur zum Thema? {grund} {ort}"
+            falschKeiner: "Steht das hier, oder schließt du es nur? Lies Zeile {zeile} genau. {grund} Gibt es überhaupt eine Stelle?"
+            falschNicht: "Es gibt eine Stelle, die das trägt. {grund} {ort}"
+            ort: "Schau im {absatz} Absatz."
+            falschAussage: "Steht das in Zeile {zeile}, oder liest du etwas hinein? {grund}"
+            falschPruefen: "Lies Zeile {zeile} noch einmal. {grund}"
+            unbeantwortet: Wähle erst eine Antwort.
+        examples:
+          accepted: [{ seed: 1, answer: 16 }]
+          rejected: [{ seed: 1, answer: 1 }]
+      - type: text
+        text: |
+          Jetzt schwerer. Gefühle stehen oft nicht da. Der Text zeigt sie durch das, was jemand **tut** oder **sagt**. Such dafür eine Stelle.
+      - type: vue-component
+        id: zeile-indirekt
+        component: Belegsuche
+        props:
+          text: { file: vor-dem-auftritt }
+          credit: { file: vor-dem-auftritt, as: credit }
+          aufgaben: { data: belege-auftritt }
+          modus: zeile
+          auswahl: indirekt
+          texte: *texte
+        examples:
+          accepted: [{ seed: 1, answer: 13 }]
+          rejected: [{ seed: 1, answer: 1 }]
+      - type: text
+        text: |
+          Manchmal steht gar kein Beleg da. Dann ist die Aussage nur vermutet. Wähle dann **Kein Beleg im Text**.
+      - type: vue-component
+        id: zeile-gemischt
+        component: Belegsuche
+        props:
+          text: { file: vor-dem-auftritt }
+          credit: { file: vor-dem-auftritt, as: credit }
+          aufgaben: { data: belege-auftritt }
+          modus: zeile
+          auswahl: woertlich,indirekt,keiner
+          texte: *texte
+        examples:
+          accepted: [{ seed: 1, answer: 16 }]
+          rejected: [{ seed: 1, answer: 1 }]
+      - type: text
+        text: Umgekehrt gefragt. Eine Zeile ist vorgegeben. Welche Aussage trägt sie?
+      - type: vue-component
+        id: aussage-waehlen
+        component: Belegsuche
+        props:
+          text: { file: vor-dem-auftritt }
+          credit: { file: vor-dem-auftritt, as: credit }
+          aufgaben: { data: belege-auftritt }
+          modus: aussage
+          texte: *texte
+        examples:
+          accepted: [{ seed: 1, answer: r }]
+          rejected: [{ seed: 1, answer: f0 }]
+      - type: single-choice
+        id: beleg-begriff
+        text: Jemand schreibt, Nele helfe Tim. Welcher Beleg trägt diese Aussage am besten?
+        options:
+          - text: „Neben ihm ordnete Nele die Kostüme“ (Z. 3)
+            correct: false
+            info: Nele ordnet Kostüme. Für Tim tut sie hier noch nichts.
+          - text: „Tim nickte, aber er sah nicht hoch“ (Z. 5)
+            correct: false
+            info: Hier handelt Tim, nicht Nele. Wer hilft, muss etwas tun.
+          - text: „Nele legte ihm die Hand auf die Schulter“ (Z. 10)
+            correct: true
+            info: Die Stelle zeigt, was Nele für Tim tut.
+          - text: „Draußen klatschten die Eltern schon“ (Z. 16)
+            correct: false
+            info: Die Stelle ist aus dem Text, hat aber mit Neles Hilfe nichts zu tun.
+        explanation: Ein guter Beleg zeigt genau das, was die Aussage behauptet, hier eine Handlung von Nele für Tim.

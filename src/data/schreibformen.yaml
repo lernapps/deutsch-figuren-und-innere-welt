@@ -1,0 +1,78 @@
+# Schreibformen für den Schreibfahrplan (K-01). Für diese App geschrieben (CC BY 4.0). Jede Karte: Ich-Form, Präsens,
+# eine Tätigkeit. Die Checklisten sind die aus Issue #1496.
+- id: charakterisierung
+  name: Charakterisierung
+  checkliste:
+    - Nennt die Einleitung Titel, Autorin oder Autor und Figur?
+    - Hat jede Eigenschaft einen Beleg mit Zeile?
+    - Steht der Text im Präsens?
+    - Trennt der Schluss deine eigene Einschätzung vom Text?
+  auftraege:
+    - id: ch-lesetagebuch
+      anlass: Für das Lesetagebuch deiner Klasse stellst du eine Figur vor.
+      adressat: deine Mitschülerinnen und Mitschüler
+      schreibform: Charakterisierung
+    - id: ch-leseecke
+      anlass: An der Lesewand soll stehen, warum diese Figur interessant ist.
+      adressat: Kinder, die die Geschichte noch lesen wollen
+      schreibform: Charakterisierung
+  karten:
+    - { id: ch-k1, text: "Ich frage mich, für wen ich schreibe und was diese Leute schon wissen.", stationen: [1] }
+    - { id: ch-k2, text: "Ich sammle zu meiner Figur Eigenschaften mit Belegen auf der Figurenkarte.", stationen: [2] }
+    - { id: ch-k3, text: "Ich ordne meine Notizen: erst Äußeres, dann Verhalten, dann Beziehungen.", stationen: [2] }
+    - { id: ch-k4, text: "Ich schreibe die Einleitung mit Titel, Autorin oder Autor und Figur.", stationen: [3] }
+    - { id: ch-k5, text: "Ich schreibe jede Eigenschaft mit ihrem Zitat und der Zeile auf.", stationen: [3] }
+    - { id: ch-k6, text: "Ich ändere ein ‚war‘ in ‚ist‘.", stationen: [4] }
+    - { id: ch-k7, text: "Ich prüfe, ob jede Eigenschaft eine Zeile hat.", stationen: [4] }
+- id: monolog
+  name: Innerer Monolog
+  checkliste:
+    - Schreibst du in der Ich-Form?
+    - Schreibst du im Präsens?
+    - Passt jeder Gedanke zu dem, was die Figur weiß und fühlt?
+    - Kommt kein Redebegleitsatz wie „sagte sie“ vor?
+  auftraege:
+    - id: mo-leerstelle
+      anlass: Die Geschichte sagt nicht, was die Figur in diesem Augenblick denkt. Du füllst die Lücke.
+      adressat: deine Mitschülerinnen und Mitschüler
+      schreibform: Innerer Monolog
+    - id: mo-lesung
+      anlass: Bei der Lesung spielst du die Figur und sprichst aus, was sie sonst für sich behält.
+      adressat: deine Zuhörerinnen und Zuhörer
+      schreibform: Innerer Monolog
+  karten:
+    - { id: mo-k1, text: "Ich lege fest, in welchem Augenblick der Geschichte die Figur denkt.", stationen: [1, 2] }
+    - { id: mo-k2, text: "Ich notiere Gedanken, Gefühle und Ziele auf der Rückseite der Karte.", stationen: [2] }
+    - { id: mo-k3, text: "Ich überlege, was die Figur in diesem Augenblick noch nicht wissen kann.", stationen: [2] }
+    - { id: mo-k4, text: "Ich lasse die Figur in der Ich-Form mit sich selbst sprechen.", stationen: [3] }
+    - { id: mo-k5, text: "Ich breche einen Satz ab, wenn die Figur erschrickt.", stationen: [3] }
+    - { id: mo-k6, text: "Ich streiche ‚dachte ich‘ aus meinem Text.", stationen: [4] }
+    - { id: mo-k7, text: "Ich lese meinen Monolog laut vor und höre, ob er nach der Figur klingt.", stationen: [4] }
+- id: schilderung
+  name: Schilderung
+  checkliste:
+    - Kommen mindestens drei Sinne vor?
+    - Verwendest du treffende Adjektive und Verben?
+    - Gibt es ein Bild oder einen Vergleich?
+    - Bleibt die Zeitform gleich?
+  auftraege:
+    - id: sc-schulzeitung
+      anlass: Die Schülerzeitung sucht Schilderungen von Augenblicken, die man nicht vergisst.
+      adressat: die Leserinnen und Leser der Schülerzeitung
+      schreibform: Schilderung
+    - id: sc-brief
+      anlass: Eine Freundin, die weit weg wohnt, soll spüren, wie es bei deinem Fest war.
+      adressat: deine Freundin
+      schreibform: Schilderung
+  karten:
+    - { id: sc-k1, text: "Ich überlege, welche Stimmung meine Leserinnen und Leser spüren sollen.", stationen: [1] }
+    - { id: sc-k2, text: "Ich sammle zu jedem Sinn Eindrücke im Sinnesrad.", stationen: [2] }
+    - { id: sc-k3, text: "Ich entscheide, in welcher Reihenfolge die Eindrücke kommen.", stationen: [2] }
+    - {
+        id: sc-k4,
+        text: "Ich beschreibe den Augenblick in ganzen Sätzen, ohne eine lange Handlung zu erzählen.",
+        stationen: [3],
+      }
+    - { id: sc-k5, text: "Ich vergleiche das Rascheln der Blätter mit etwas, das man kennt.", stationen: [3, 4] }
+    - { id: sc-k6, text: "Ich ersetze ‚schön‘ durch ein treffenderes Wort.", stationen: [4] }
+    - { id: sc-k7, text: "Ich prüfe, ob ich überall in derselben Zeitform schreibe.", stationen: [4] }

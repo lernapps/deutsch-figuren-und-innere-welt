@@ -1,0 +1,35 @@
+# Baupläne für zusätzliche Karten zu sortieren-monolog.yaml (CC BY 4.0). Absurd ist nur „die Giraffe“ (1 von 7).
+- runde: monolog-erkennen
+  fach: monolog
+  saetze:
+    - Warum schaut {a} so? Hab ich etwa {b}? Nein. Oder doch?
+  woerter:
+    a: [der Busfahrer, die Nachbarin, mein Bruder, die Bäckerin, der Hausmeister, meine Lehrerin, die Giraffe]
+    b: [Spinat am Zahn, Zahnpasta am Kinn, einen Fleck auf der Nase, Mehl im Haar, Marmelade am Ärmel]
+  hinweis: Wem stellt die Figur diese Fragen? Bekommt jemand sie zu hören?
+- runde: monolog-erkennen
+  fach: monolog
+  saetze:
+    - Oh nein, habe ich wirklich {a} vergessen? {b}
+  woerter:
+    a: [meinen Turnbeutel, mein Matheheft, den Haustürschlüssel, mein Pausenbrot, meine Fahrkarte]
+    b: [Das darf nicht wahr sein!, Was mache ich jetzt?, Ausgerechnet heute!]
+  hinweis: Wer spricht hier über wen, und wann passiert es?
+- runde: monolog-erkennen
+  fach: bericht
+  saetze:
+    - Jonas sah, wie {a} zu ihm schaute. Er fragte sich, ob er {b} hatte.
+    - Sara merkte, dass {a} zu ihr schaute. Sie fragte sich, ob sie {b} hatte.
+  woerter:
+    a: [der Busfahrer, die Nachbarin, die Bäckerin, der Hausmeister]
+    b: [Spinat am Zahn, Zahnpasta am Kinn, einen Fleck auf der Nase, Mehl im Haar, Marmelade am Ärmel]
+  hinweis: Redet hier die Figur selbst, oder redet jemand über sie?
+- runde: monolog-erkennen
+  fach: rede
+  saetze:
+    - „Hast du {a} gesehen?“, fragte {b}.
+    - „Ich habe {a} vergessen!“, rief {b}.
+  woerter:
+    a: [meinen Turnbeutel, mein Matheheft, den Haustürschlüssel, mein Pausenbrot, meine Fahrkarte]
+    b: [Paul, Lina, Emre, Sofia]
+  hinweis: Achte auf die Zeichen um den ersten Teil und auf das Verb danach.

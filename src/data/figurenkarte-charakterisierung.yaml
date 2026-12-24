@@ -1,0 +1,54 @@
+# Figurenkarte zu charakterisierung-bohnen (CC BY 4.0). Stellen wörtlich aus dem Text.
+- id: mira
+  name: Mira
+  rolle: haupt
+  stellen:
+    - id: s1
+      feld: aussehen
+      text: Sie trug fast immer einen grünen Pullover
+      grund: Einen Pullover kann man sehen.
+    - id: s2
+      feld: aussehen
+      text: dessen Ärmel weit über ihre Hände hingen
+      grund: So sieht sie von außen aus.
+    - id: s3
+      feld: eigenschaften
+      text: Mira war ein stilles Mädchen
+      grund: Der Erzähler sagt mit „still“, wie sie ist.
+    - id: s4
+      feld: eigenschaften
+      text: Kein einziges Mal fehlte ein Haken.
+      grund: Das zeigt, wie sorgfältig sie bei jeder Aufgabe ist.
+    - id: s5
+      feld: wuensche
+      text: Wenn Frau Aydin heimkam, sollte alles noch grün sein.
+      grund: Das „sollte“ zeigt, was Mira hofft.
+    - id: s6
+      feld: beziehungen
+      text: ihre Nachbarin, Frau Aydin
+      grund: Hier steht, wie Mira zu einer anderen Figur steht.
+    - id: s7
+      feld: beziehungen
+      text: ihr Bruder Jaro
+      grund: Hier steht, wie Mira zu einer anderen Figur steht.
+  handlungen:
+    - id: h1
+      text: Mira hakt auf einem Zettel ab, welches Beet schon Wasser hatte.
+      passend: [gewissenhaft, sorgfältig, ordentlich]
+      falsch: [misstrauisch, ängstlich, ungeduldig, großzügig]
+      grund: Sie prüft bei jedem Beet, ob es wirklich erledigt ist.
+    - id: h2
+      text: Als die Stange zum dritten Mal kippt, holt Mira Steine und stützt sie ab.
+      passend: [hartnäckig, ausdauernd, beharrlich]
+      falsch: [wütend, sparsam, leichtsinnig, bequem]
+      grund: Sie gibt auch nach zwei Fehlschlägen nicht auf.
+    - id: h3
+      text: Mira schreibt Frau Aydin nichts von den umgefallenen Stangen, damit sie sich keine Sorgen macht.
+      passend: [rücksichtsvoll, fürsorglich, feinfühlig]
+      falsch: [ehrlich, neugierig, ängstlich, schadenfroh]
+      grund: Sie denkt daran, wie es Frau Aydin im Krankenhaus geht.
+    - id: h4
+      text: Mira wird rot, holt tief Luft und bittet den brummigen Nachbarn um Hilfe.
+      passend: [mutig, tapfer]
+      falsch: [frech, vorlaut, neugierig, hilfsbereit]
+      grund: Obwohl es ihr schwerfällt, fragt sie. Das ist mehr, als man ihr zutraut.

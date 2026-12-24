@@ -1,0 +1,54 @@
+# Die Rückseite der Figurenkarte zu „Das Skizzenheft“ (CC BY 4.0). Keine Wünsche und keine Zweifelsfälle im Vorrat.
+- id: jule
+  name: Jule
+  rolle: haupt
+  stellen:
+    - {
+        id: d1,
+        text: "Das Mädchen auf der Zeichnung, das bin ja ich!",
+        feld: gedanken,
+        grund: "Jule erkennt etwas auf dem Bild. Was passiert da in ihrem Kopf?",
+      }
+    - {
+        id: d2,
+        text: "Was, wenn er gleich sieht, dass das Heft offen ist?",
+        feld: gedanken,
+        grund: "Jule stellt sich eine Frage und überlegt.",
+      }
+    - {
+        id: d3,
+        text: "Sonst darf doch niemand seine Bilder sehen.",
+        feld: gedanken,
+        grund: "Jule erinnert sich an etwas, das sie weiß.",
+      }
+    - {
+        id: f1,
+        text: "Ich bin so erschrocken, dass meine Hände zittern.",
+        feld: gefuehle,
+        grund: "„erschrocken“ sagt, wie es ihr geht.",
+      }
+    - { id: f2, text: "Ich schäme mich richtig.", feld: gefuehle, grund: "„schäme“ nennt, wie es ihr geht." }
+    - {
+        id: f3,
+        text: "Ich freue mich und bin ganz verlegen.",
+        feld: gefuehle,
+        grund: "„freue“ und „verlegen“ sagen, wie es ihr geht.",
+      }
+    - {
+        id: z1,
+        text: "Ich halte ihm das Heft hin und verstecke nichts.",
+        feld: ziele,
+        grund: "Jule legt fest, was sie gleich tut.",
+      }
+    - {
+        id: z2,
+        text: "Ich sage ihm sofort, dass ich die Zeichnung gesehen habe.",
+        feld: ziele,
+        grund: "„sofort“ zeigt: Das hat sie als Nächstes vor.",
+      }
+    - {
+        id: z3,
+        text: "Ich frage ihn gleich, ob wir zusammen Sprünge üben.",
+        feld: ziele,
+        grund: "Überleg: Geschieht das im Kopf, im Bauch oder erst gleich?",
+      }

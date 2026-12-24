@@ -1,0 +1,12 @@
+title: Schildern
+summary: Du lässt andere einen Augenblick miterleben, mit Sinneseindrücken und treffenden Wörtern.
+pages: [das-brauchst-du, sinne, bericht-oder-schilderung, treffend, schreiben]
+scope: Schildern heißt, eine Situation oder Stimmung so zu beschreiben, dass andere sie miterleben, mit Sinneseindrücken, treffenden Wörtern, Vergleichen und gleicher Zeitform. Die Handlung tritt zurück.
+selfAssessment:
+  pages:
+    - exercises:
+        - /schildern/sinne/#sinnesrad
+        - /schildern/bericht-oder-schilderung/#paare-sortieren
+    - exercises:
+        - /schildern/treffend/#ersatzprobe
+        - /schildern/schreiben/#fahrplan

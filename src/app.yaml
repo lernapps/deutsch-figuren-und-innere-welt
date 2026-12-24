@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+subject: deutsch
+title: Figuren und innere Welt
+intro: Du zeigst mit Stellen aus dem Text, wie eine Figur ist, mit wem sie verbunden ist und was in ihr vorgeht. Und du schreibst selbst aus ihrem Inneren heraus.
+languages: [de]
+chapters: [belege, konstellation, charakterisierung, monolog, schildern]
+scope:
+  text: Aussagen über Erzähltexte mit Zeilenangaben belegen, Figurenbeziehungen darstellen, Figuren charakterisieren, innere Monologe schreiben und schildern.
+  out:
+    - Zitate mit Auslassungen und im eigenen Satz
+    - Deutungshypothesen zu einem ganzen Text
+    - Erzähler und Erzählperspektive als Mittel des Erzählens

@@ -1,0 +1,12 @@
+title: Innerer Monolog
+summary: Du lässt eine Figur still mit sich selbst sprechen.
+pages: [das-brauchst-du, erkennen, merkmale, rueckseite, schreiben]
+scope: Ein innerer Monolog zeigt, was in einer Figur gerade vorgeht. Die Figur denkt still, in der Ich-Form und im Präsens.
+selfAssessment:
+  pages:
+    - exercises:
+        - /monolog/erkennen/#monolog-sortieren
+        - /monolog/schreiben/#ueberarbeiten
+    - exercises:
+        - /monolog/merkmale/#merkmal-benennen
+        - /monolog/schreiben/#monolog-fahrplan

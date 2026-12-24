@@ -1,0 +1,306 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Treppe zur Eigenschaft
+description: Aus Beobachtung und Beleg auf eine Eigenschaft schließen und sie auf die Figurenkarte legen.
+competencies: [figur-charakterisieren]
+scope: |
+  Die Treppe hat drei Stufen: Beobachtung (was die Figur tut oder sagt), Beleg (die Stelle mit Zeile), Deutung
+  (die Eigenschaft, die du daraus schließt). Eine Deutung gilt, wenn ein Beleg sie trägt. Mehrere Deutungen können
+  vertretbar sein. Erst dann kommt die Eigenschaft auf die Figurenkarte.
+blocks:
+  - type: section
+    id: prinzip
+    title: Drei Stufen
+    blocks:
+      - type: text
+        text: |
+          Ich kann aus einer Beobachtung und ihrem Beleg auf eine Eigenschaft schließen.
+
+          Die Treppe bekommt eine dritte Stufe: die **Deutung**. Du gehst von unten nach oben. Fehlt eine Stufe,
+          hält die nächste nicht.
+      - type: text
+        text: Opa Rudi ist ein erfundenes Beispiel. Den Text dazu musst du nicht kennen.
+      - type: table
+        caption: Die Treppe mit drei Stufen (von unten nach oben gelesen)
+        header: [Stufe, Beispiel]
+        rows:
+          - ["**3 · Deutung:** Was bedeutet es?", "Opa Rudi ist sparsam."]
+          - ["**2 · Beleg:** Wo steht es?", "„… dreht er die Heizung ab“ (Z. 6)"]
+          - ["**1 · Beobachtung:** Was steht da?", "Opa Rudi dreht die Heizung ab, wenn niemand im Zimmer ist."]
+      - type: definition
+        term: Deutung
+        explanation: Was eine Stelle über die Figur bedeutet. Sie steht nicht im Text, du schließt sie, und ein Beleg trägt sie.
+      - type: example
+        title: Typische Fehler
+        blocks:
+          - type: text
+            text: |
+              **Deutung als Beobachtung:** „Opa Rudi ist sparsam“ auf Stufe 1. Frag dich: Steht das so im Text,
+              oder schließt du es?
+
+              **Eigenschaft ohne Beleg:** „Opa Rudi ist einsam“, aber keine Stelle zeigt es. Dann bleibt Stufe 2
+              leer, und die Deutung trägt nicht.
+
+              **Nacherzählung als Deutung:** „Er dreht die Heizung ab“ sagt nur, was passiert, nicht, wie er ist.
+
+              Oft passen mehrere Deutungen, etwa „sparsam“ und „achtet auf jeden Cent“. Wichtig ist, dass eine
+              Stelle sie trägt.
+  - type: section
+    id: text
+    title: Der Text und seine Belege
+    blocks:
+      - type: text
+        text: |
+          Lies die Erzählung „Die Bohnenstangen“. Such dann zu jeder Eigenschaft die Stelle: Wähle die Wörter im Text
+          aus (mit der Maus, dem Finger oder den Pfeiltasten) und drück auf **Beleg**.
+      - type: vue-component
+        id: belege-markieren
+        component: MarkingExercise
+        props:
+          text: { file: charakterisierung-bohnen }
+          credit: { file: charakterisierung-bohnen, as: credit }
+          tasks:
+            - task: Markiere die Stelle, die zeigt, dass Mira auf Frau Aydin Rücksicht nimmt.
+              category: Beleg
+              passages:
+                ["Dass die Stangen umgefallen waren, verschwieg sie, damit Frau Aydin sich im Bett keine Sorgen machte"]
+              share: 0.3
+              extra: 2
+            - task: Markiere die Stelle, die zeigt, dass Mira sehr genau mit ihrer Aufgabe ist.
+              category: Beleg
+              passages:
+                ["Auf einem Zettel hakte sie ab, welches Beet schon Wasser hatte. Kein einziges Mal fehlte ein Haken."]
+              share: 0.3
+              extra: 2
+            - task: Markiere die Stelle, die zeigt, dass Mira sich etwas traut.
+              category: Beleg
+              passages: ["Dann holte sie tief Luft und fragte: „Zeigen Sie es mir?“"]
+              share: 0.3
+              extra: 2
+        examples:
+          accepted:
+            - seed: 2
+              answer: [{ quote: "Auf einem Zettel hakte sie ab, welches Beet schon Wasser hatte." }]
+          rejected:
+            - seed: 2
+              answer: [{ quote: "Der Wind hatte in der Nacht die Stangen umgeworfen." }]
+  - type: section
+    id: treppe
+    title: Die Treppe bauen
+    blocks:
+      - type: text
+        text: Lege jeden Baustein auf seine Stufe. Was nicht passt, kommt auf „passt nicht“.
+      - type: vue-component
+        id: treppe-bauen
+        component: Deutungstreppe
+        props:
+          modus: bauen
+          stufen: 3
+          ketten: 1
+          text: { file: charakterisierung-bohnen }
+          credit: { file: charakterisierung-bohnen, as: credit }
+          bausteine: { data: deutungen-charakterisierung }
+          texte: &treppe
+            bauen: Lege jeden Baustein auf seine Stufe. Was nicht passt, kommt auf „passt nicht“.
+            pruefen: Was sagen die Belege zur Hypothese? Entscheide dann.
+            stufen:
+              - { stufe: 1, name: Beobachtung, frage: Was steht da? }
+              - { stufe: 2, name: Beleg, frage: Wo steht es? }
+              - { stufe: 3, name: Deutung, frage: Was bedeutet es? }
+            passtNicht: passt nicht
+            vorrat: Bausteine
+            ablegen: hier ablegen
+            textAufklappen: Der Text zum Nachlesen
+            zeilen: Text mit Zeilennummern
+            zeilename: "Zeile {zeile}"
+            zeileKurz: "Z. {zeile}"
+            zeilenKurz: "Z. {von}–{bis}"
+            stufe: "Stufe {stufe} {name}, {n} Bausteine"
+            gelegt: "Liegt jetzt bei {ziel}: {karte}"
+            zurueck: "Wieder bei den Bausteinen: {karte}"
+            unbeantwortet: Lege erst jeden Baustein auf eine Stufe oder auf „passt nicht“. Fehlt noch ein Beleg zu einer Deutung, wähle ihn aus.
+            paarFrage: Welcher Beleg stützt das?
+            paarLeer: Beleg wählen
+            meldungen:
+              deutungAlsBeobachtung: "Auf {stufe} liegt: {baustein} – Steht das so im Text, oder schließt du es? Lies Zeile {zeile}."
+              obenBeobachtung: "Auf {stufe} liegt: {baustein} – Das steht so im Text (Zeile {zeile}). Du schließt hier noch nichts."
+              belegVerlegt: "Auf {stufe} liegt: {baustein} – Ein Zitat mit Zeile zeigt, wo etwas steht."
+              keinBeleg: "Auf {stufe} liegt: {baustein} – Ein Beleg ist ein Zitat mit Zeile. Dieser Satz zeigt keine Stelle."
+              deutungTief: "Auf {stufe} liegt: {baustein} – Das gehört höher."
+              hypotheseTief: "Auf {stufe} liegt: {baustein} – Das gilt für den ganzen Text."
+              zuHoch: "Auf {stufe} liegt: {baustein} – Das gilt nur für diese Stelle."
+              passtDoch: "Bei „{stufe}“ liegt: {baustein} – Lies Zeile {zeile}: Gibt es dafür nicht doch eine Stufe?"
+              belegAnderes: "Auf {stufe} liegt: {baustein} – Diese Stelle zeigt nichts, was zu den anderen Bausteinen passt. Lies sie noch einmal."
+              ohneGrundlage: "Auf {stufe} liegt: {baustein} – Dafür findest du keine Zeile im Text."
+              nacherzaehlung: "Auf {stufe} liegt: {baustein} – Das erzählt nur nach, was passiert. Eine Deutung sagt, was es bedeutet."
+              hypotheseEng: "Auf {stufe} liegt: {baustein} – Das gilt nur für eine Stelle."
+              paarFalsch: "„{baustein}“: Der gewählte Beleg zeigt etwas anderes. Lies seine Zeile noch einmal."
+              fehltBeleg: "Hier fehlt noch der Beleg: {baustein} – Ohne Stelle mit Zeile trägt die Deutung nicht."
+        examples:
+          accepted: [{ seed: 1, answer: { "karte-d1": 3, "fehl-zaun": 0, "karte-e": 2, "karte-b": 1 } }]
+          rejected: [{ seed: 1, answer: { "karte-d1": 1, "fehl-zaun": 0, "karte-e": 2, "karte-b": 1 } }]
+      - type: text
+        text: Jetzt zwei Ketten auf einmal. Wähle zu jeder Deutung den Beleg, der sie stützt.
+      - type: vue-component
+        id: treppe-zwei
+        component: Deutungstreppe
+        props:
+          modus: bauen
+          stufen: 3
+          ketten: 2
+          text: { file: charakterisierung-bohnen }
+          credit: { file: charakterisierung-bohnen, as: credit }
+          bausteine: { data: deutungen-charakterisierung }
+          texte: *treppe
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "steine-b": 1,
+                    "steine-e": 2,
+                    "steine-d1": 3,
+                    "fehl-wind": 0,
+                    "karte-b": 1,
+                    "karte-d1": 3,
+                    "karte-e": 2,
+                    "paar:karte-d1": "karte-e",
+                    "paar:steine-d1": "steine-e",
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "steine-b": 1,
+                    "steine-e": 2,
+                    "steine-d1": 3,
+                    "fehl-wind": 0,
+                    "karte-b": 1,
+                    "karte-d1": 3,
+                    "karte-e": 2,
+                    "paar:karte-d1": "steine-e",
+                    "paar:steine-d1": "karte-e",
+                  },
+              },
+            ]
+      - type: open-task
+        id: eigene-deutung
+        task: |
+          Jetzt deine Deutung: Schreib einen Satz über Mira, etwa „Mira ist …, denn …“, mit einem Beleg und der Zeile. Der Text steht oben auf dieser Seite. Der Satz wird nicht automatisch geprüft.
+        points:
+          - { text: Der Satz nennt eine Deutung und erzählt nicht nur nach., source: /charakterisierung/treppe/#treppe }
+          - { text: Ein Zitat in Anführungszeichen mit Zeile steht dabei., source: /charakterisierung/treppe/#treppe }
+          - { text: "Die Stelle zeigt wirklich, was du behauptest.", source: /charakterisierung/treppe/#treppe }
+        solution: |
+          Zum Beispiel: Mira ist zuverlässig, denn „Jeden Morgen vor der Schule stand sie mit der Kanne im Garten“ (Z. 6). Auch andere Deutungen gelten, wenn deine Stelle sie zeigt.
+      - type: single-choice
+        id: deutung-erkennen
+        text: Welcher Satz über Herrn Wenzel gehört auf die Stufe Deutung?
+        options:
+          - text: Herr Wenzel kommt herüber und knotet eine Schlinge.
+            correct: false
+            info: Das steht so im Text. Es ist eine Beobachtung.
+          - text: „Herr Wenzel brummte etwas, kam aber herüber“ (Z. 23)
+            correct: false
+            info: Ein Zitat mit Zeile ist ein Beleg.
+          - text: Herr Wenzel hat den Zaun selbst gebaut.
+            correct: false
+            info: Dafür gibt es keine Stelle im Text. Das ist eine Vermutung ohne Grundlage.
+          - text: Herr Wenzel ist hilfsbereit, obwohl er brummig wirkt.
+            correct: true
+            info: Das steht nicht da. Du schließt es aus seinem Tun.
+        explanation: Eine Deutung nennt die Eigenschaft, die du aus dem Verhalten schließt und mit einer Stelle stützen kannst.
+  - type: section
+    id: karte
+    title: Auf die Figurenkarte
+    blocks:
+      - type: text
+        text: |
+          Ist eine Deutung belegt, kommt die Eigenschaft auf die **Figurenkarte**. Welches Wort passt zu Miras
+          Verhalten? Danach sortierst du Textstellen in die vier Felder der Karte.
+      - type: vue-component
+        id: karte-eigenschaft
+        component: Figurenkarte
+        props:
+          modus: eigenschaft
+          figuren: { data: figurenkarte-charakterisierung }
+          texte:
+            aufgabe: "Welche Eigenschaft von {name} zeigt diese Handlung?"
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            felder:
+              - { id: aussehen, name: Aussehen, frage: Wie sieht sie aus?, zeichen: "◼" }
+              - { id: eigenschaften, name: Eigenschaften, frage: Wie ist sie?, zeichen: "●" }
+              - { id: wuensche, name: Wünsche, frage: Was will sie?, zeichen: "★" }
+              - { id: beziehungen, name: Beziehungen, frage: Zu wem steht sie wie?, zeichen: "⇄" }
+            ablegen: hier ablegen
+            vorrat: Textstellen
+            feld: "Feld {feld}, {n} Kärtchen"
+            gelegt: "„{karte}“ liegt jetzt im Feld {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Textstellen."
+            falschFeld: "„{stelle}“ passt nicht ins Feld {gewaehlt}. {grund}"
+            falschEigenschaft: "„{wort}“ passt nicht zu dem, was sie tut: {handlung} {grund}"
+            unbeantwortet: Wähle zuerst aus.
+        examples:
+          accepted: [{ seed: 1, answer: "gewissenhaft" }]
+          rejected: [{ seed: 1, answer: "eitel" }]
+      - type: vue-component
+        id: karte-felder
+        component: Figurenkarte
+        props:
+          modus: felder
+          figuren: { data: figurenkarte-charakterisierung }
+          anzahl: 6
+          texte:
+            aufgabe: "Die Figurenkarte für {name}"
+            haupt: Hauptfigur
+            neben: Nebenfigur
+            felder:
+              - { id: aussehen, name: Aussehen, frage: Wie sieht sie aus?, zeichen: "◼" }
+              - { id: eigenschaften, name: Eigenschaften, frage: Wie ist sie?, zeichen: "●" }
+              - { id: wuensche, name: Wünsche, frage: Was will sie?, zeichen: "★" }
+              - { id: beziehungen, name: Beziehungen, frage: Zu wem steht sie wie?, zeichen: "⇄" }
+            ablegen: hier ablegen
+            vorrat: Textstellen
+            feld: "Feld {feld}, {n} Kärtchen"
+            gelegt: "„{karte}“ liegt jetzt im Feld {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Textstellen."
+            falschFeld: "„{stelle}“ passt nicht ins Feld {gewaehlt}. {grund}"
+            falschEigenschaft: "„{wort}“ passt nicht zu dem, was sie tut: {handlung} {grund}"
+            unbeantwortet: Wähle zuerst aus.
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "s4": "eigenschaften",
+                    "s2": "aussehen",
+                    "s3": "eigenschaften",
+                    "s7": "beziehungen",
+                    "s5": "wuensche",
+                    "s6": "beziehungen",
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "s4": "aussehen",
+                    "s2": "aussehen",
+                    "s3": "eigenschaften",
+                    "s7": "beziehungen",
+                    "s5": "wuensche",
+                    "s6": "beziehungen",
+                  },
+              },
+            ]

@@ -1,0 +1,154 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Treffend und bildhaft
+description: Blasse Wörter durch treffende ersetzen und mit einem Vergleich ein Bild malen.
+competencies: [schildern]
+scope: |
+  Blasse Wörter wie gehen, machen, schön oder gut sagen wenig. Ein treffendes Wort passt zur Situation und lässt mehr
+  wahrnehmen (Ersatzprobe). Ein Vergleich mit „wie“ nimmt etwas, das man kennt, das diese Eigenschaft hat und zur
+  Stimmung passt.
+blocks:
+  - type: section
+    id: einstieg
+    title: Blass oder treffend?
+    blocks:
+      - type: text
+        text: |
+          Ich kann blasse Wörter durch treffende ersetzen und einen Vergleich einbauen.
+
+          Wörter wie **gehen**, **machen**, **schön** oder **gut** passen fast überall. Darum zeigen sie wenig. Ein **treffendes** Wort zeigt genau, wie etwas ist.
+      - type: table
+        caption: Was zeigt mehr?
+        header: [Blass, Treffend]
+        rows:
+          - [Der Vogel **macht** Geräusche., Der Vogel **zwitschert**.]
+          - [Der Stoff ist **nicht schön**., Der Stoff ist **fleckig**.]
+      - type: note
+        title: Die Ersatzprobe
+        blocks:
+          - type: text
+            text: |
+              Setz das neue Wort in den Satz ein und stell zwei Fragen:
+
+              1. **Passt** es zu dem, was passiert?
+              2. Siehst, hörst oder spürst du jetzt **mehr** als vorher?
+
+              Nur wenn du zweimal Ja sagst, ist das Wort treffend.
+  - type: section
+    id: beispiel
+    title: Der Hund nach dem Regen
+    blocks:
+      - type: example
+        title: Vorher und nachher
+        blocks:
+          - type: text
+            text: |
+              **Blass:** Der Hund kommt rein. Er ist nass und macht etwas mit dem Fell.
+
+              **Treffend:** Der Hund **tappt** herein. Er **schüttelt** sein **triefendes** Fell, und Tropfen **prasseln** wie ein kleiner Schauer an die Wand.
+      - type: example
+        title: Typische Fehler
+        blocks:
+          - type: text
+            text: |
+              „Der Hund **tänzelt** erschöpft herein.“ Ein schickes Wort, aber wer erschöpft ist, tänzelt nicht: Frage 1 sagt Nein.
+
+              „Der Hund ist nass **wie etwas sehr Nasses**.“ Der Vergleich zeigt nichts Neues.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: verb-waehlen
+        text: "„Nach der langen Wanderung ___ wir mit schweren Beinen den Berg hinunter.“ Welches Verb ist treffend?"
+        options:
+          - text: stapfen
+            correct: true
+            info: "Passt zu schweren Beinen, und du siehst und hörst die Schritte."
+          - text: flitzen
+            correct: false
+            info: Mit schweren Beinen flitzt niemand. Frage 1 der Ersatzprobe sagt Nein.
+          - text: gehen
+            correct: false
+            info: Passt, zeigt aber nicht, wie man geht. Frage 2 sagt Nein.
+          - text: flattern
+            correct: false
+            info: So bewegen sich Vögel oder Fahnen. Frage 1 sagt Nein.
+        explanation: Ein treffendes Verb besteht beide Fragen der Ersatzprobe.
+      - type: text
+        text: Jetzt die Ersatzprobe an vielen Wörtern.
+      - type: vue-component
+        id: ersatzprobe
+        component: Sortieren
+        props:
+          runden: { data: sortieren-schildern }
+          auswahl: ersatz-1,ersatz-2,ersatz-3
+          anzahl: 6
+          texte:
+            karte: Was ergibt die Ersatzprobe für das neue Wort?
+            falsch: "„{karte}“ liegt noch nicht richtig. {hinweis} (Falsch zugeordnet: {n})"
+            unbeantwortet: Prüfe erst jede Karte.
+            grenzfall: Grenzfälle
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "e25": "passtnicht",
+                    "e23": "blass",
+                    "e27": "treffend",
+                    "e22": "passtnicht",
+                    "e26": "blass",
+                    "e28": "blass",
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer: { e25: "blass", e23: "blass", e27: "treffend", e22: "passtnicht", e26: "blass", e28: "blass" },
+              },
+            ]
+  - type: section
+    id: vergleich
+    title: Ein Bild mit „wie“
+    blocks:
+      - type: definition
+        term: Vergleich
+        explanation: Ein Bild mit „wie“, zum Beispiel „Der Schnee liegt wie eine dicke Decke auf dem Dach.“ Er zeigt etwas Unbekanntes mit etwas, das man kennt.
+      - type: note
+        title: Die Vergleichsprobe
+        blocks:
+          - type: text
+            text: |
+              Ein guter Vergleich besteht drei Fragen: Kennt man das Bild? Hat es genau die Eigenschaft, um die es geht? Passt es zur Stimmung?
+      - type: multiple-choice
+        id: vergleich-probe
+        text: "Ein stiller, eisiger See am Morgen. Welche Vergleiche bestehen die Vergleichsprobe? Kreuze alle an."
+        options:
+          - text: Der See liegt glatt wie ein Spiegel.
+            correct: true
+            info: Einen Spiegel kennt jeder, er ist glatt, und er ist still.
+          - text: Der See liegt glatt wie ein Trampolin.
+            correct: false
+            info: Ein Trampolin steht für Springen und Wippen. Das passt nicht zur stillen Stimmung.
+          - text: Die Luft ist kalt wie ein Eis am Stiel.
+            correct: false
+            info: Ein Eis ist kalt, aber es klingt nach Sommer und Naschen. Das passt nicht zur stillen Stimmung am Morgen.
+          - text: Die Luft ist kalt wie ein Sommernachmittag.
+            correct: false
+            info: Ein Sommernachmittag ist nicht kalt. Die Eigenschaft fehlt.
+        explanation: Ein Vergleich braucht ein bekanntes Bild mit der passenden Eigenschaft und Stimmung.
+      - type: open-task
+        id: vergleich-schreiben
+        task: "Mach aus dem blassen Satz „Der Baum im Wind war schön.“ einen bis zwei treffende Sätze mit einem Vergleich. Bleib im Präteritum."
+        points:
+          - { text: Ich habe blasse Wörter durch treffende ersetzt, source: /schildern/treffend/#einstieg }
+          - { text: Mein Vergleich mit „wie“ besteht die Vergleichsprobe, source: /schildern/treffend/#vergleich }
+          - { text: Alle Verben stehen im Präteritum, kind: form }
+        solution: |
+          Der Baum bog sich im Wind, und seine Blätter rauschten wie eine ferne Brandung.
+
+          „Bog sich“ und „rauschten“ zeigen mehr als „war schön“. Die Brandung kennt man, sie rauscht, und sie passt zum Wind.

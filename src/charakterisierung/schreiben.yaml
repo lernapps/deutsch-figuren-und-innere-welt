@@ -1,0 +1,154 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Überarbeiten und selbst schreiben
+description: Fehler in einer Charakterisierung finden und eine eigene schreiben.
+competencies: [figur-charakterisieren]
+scope: |
+  Checkliste der Charakterisierung: Die Einleitung nennt Titel, Autorin oder Autor und Figur. Jede Eigenschaft hat
+  einen Beleg mit Zeile. Der Text steht im Präsens. Der Schluss trennt die eigene Einschätzung vom Text.
+blocks:
+  - type: section
+    id: checkliste
+    title: Die Checkliste
+    blocks:
+      - type: text
+        text: |
+          Ich kann eine Charakterisierung prüfen, verbessern und selbst schreiben.
+
+          Lies deinen Text mit vier Fragen:
+
+          - Nennt die Einleitung **Titel, Autorin oder Autor und Figur**?
+          - Hat **jede Eigenschaft** einen **Beleg mit Zeile**?
+          - Steht alles im **Präsens** (auch wenn die Geschichte in der Vergangenheit erzählt ist)?
+          - Trennt der Schluss **deine Einschätzung** vom Text?
+  - type: section
+    id: fehler
+    title: Fehler finden und selbst schreiben
+    blocks:
+      - type: vue-component
+        id: lesen-bohnen
+        component: TextReader
+        props:
+          id: charakterisierung-bohnen-schreiben
+          name: Die Bohnenstangen
+          text: { file: charakterisierung-bohnen }
+          credit: { file: charakterisierung-bohnen, as: credit }
+          categories:
+            - { id: beleg, name: Beleg }
+        nojs: { file: charakterisierung-bohnen }
+      - type: text
+        text: |
+          Jemand hat Herrn Wenzel aus der Erzählung „Die Bohnenstangen“
+          charakterisiert. Die Sätze sind nummeriert.
+
+          1. In der Geschichte geht es um Herrn Wenzel, einen Nachbarn von Frau Aydin.
+          2. In der Straße gilt er als Brummbär (vgl. Z. 19).
+          3. Er half Mira, denn er „kam aber herüber“ (Z. 23).
+          4. Er ist sehr großzügig und klug.
+          5. Am nächsten Tag legt er „weiche Schnur vor Frau Aydins Tür“ (Z. 25).
+          6. Er ist ein toller Mensch.
+      - type: matching
+        id: fehler-zuordnen
+        text: Vier Sätze haben je einen anderen Fehler. Ordne zu.
+        pairs:
+          - left: Satz 1
+            right: Titel und Angabe zur Autorschaft fehlen
+          - left: Satz 3
+            right: Der Satz steht nicht im Präsens
+          - left: Satz 4
+            right: Zwei Eigenschaften ohne Stelle und Zeile
+          - left: Satz 6
+            right: Ein Urteil, das nicht als eigene Meinung erkennbar ist
+        distractors: [Falsche Zeilenangabe]
+        explanation: Das sind die vier Fragen der Checkliste, je an einem Satz.
+      - type: multiple-choice
+        id: belege-waehlen
+        text: Welche Stellen tragen die Aussage „Herr Wenzel hilft Mira“? Kreuze alle an.
+        options:
+          - text: „kam aber herüber“ (Z. 23)
+            correct: true
+            info: Er kommt zu ihr. Das ist der Anfang seiner Hilfe.
+          - text: „Nebenan schaute Herr Wenzel über den Zaun“ (Z. 18)
+            correct: false
+            info: Hier schaut er nur. Geholfen hat er noch nicht.
+          - text: „Er knotete ihr eine lockere Schlinge vor“ (Z. 24)
+            correct: true
+            info: Er zeigt ihr, wie es geht.
+          - text: "„legte er weiche Schnur vor Frau Aydins Tür“ (Z. 25)"
+            correct: true
+            info: "Er bringt, was Mira zum Festbinden braucht."
+        explanation: Ein Beleg trägt eine Aussage nur, wenn die Stelle genau das zeigt.
+      - type: single-choice
+        id: praesens-verbessern
+        text: Welcher Satz verbessert Satz 3 richtig?
+        options:
+          - text: Er half Mira sofort, denn er „kam aber herüber“ (Z. 23).
+            correct: false
+            info: „half“ steht noch in der Vergangenheit.
+          - text: Er hilft Mira, denn er „kommt aber herüber“ (Z. 23).
+            correct: false
+            info: Im Zitat änderst du nichts. Im Text steht „kam“.
+          - text: Er hilft Mira, denn er „kam aber herüber“ (Z. 23).
+            correct: true
+            info: Dein eigener Satz steht im Präsens, das Zitat bleibt wörtlich.
+          - text: Er wird Mira helfen, denn er „kam aber herüber“ (Z. 23).
+            correct: false
+            info: Das ist die Zukunft. Eine Charakterisierung steht im Präsens.
+        explanation: Du schreibst im Präsens. Nur was in Anführungszeichen steht, bleibt wie im Text.
+      - type: single-choice
+        id: schluss-verbessern
+        text: Welcher Satz verbessert Satz 6 am besten?
+        options:
+          - text: Ich finde ihn freundlich, weil er Mira ungefragt Schnur bringt.
+            correct: true
+            info: „Ich finde“ trennt deine Meinung vom Text, „weil“ begründet sie.
+          - text: Er ist wirklich und auf jeden Fall ein ganz besonders toller Mensch.
+            correct: false
+            info: Lauter, aber weder begründet noch als Meinung gekennzeichnet.
+          - text: Er war nett zu Mira, weil er ihr sogar die weiche Schnur brachte.
+            correct: false
+            info: Er steht im Präteritum und sagt nicht, dass du urteilst.
+          - text: Herr Wenzel wohnt nebenan und schaut oft über den Gartenzaun.
+            correct: false
+            info: Das sind Angaben zur Figur, aber kein Schluss mit Einschätzung.
+        explanation: Im Schluss steht deine begründete Einschätzung, als deine erkennbar.
+      - type: table
+        caption: Figurenkarte zu Mira, falls du deine nicht mehr hast
+        header: [Feld, Stellen]
+        rows:
+          - ["Aussehen", "grüner Pullover, lange Ärmel (Z. 2–3)"]
+          - [
+              "Eigenschaften",
+              "still (Z. 1); Haken auf dem Zettel (Z. 7–8); Steine (Z. 17); fragt trotz Rotwerden (Z. 21–22)",
+            ]
+          - ["Wünsche", "Alles soll noch grün sein (Z. 9)"]
+          - ["Beziehungen", "Frau Aydin (Z. 4–5), Bruder Jaro (Z. 12), Herr Wenzel (Z. 22–24)"]
+      - type: open-task
+        id: mira-charakterisieren
+        task: |
+          Schreibe eine Charakterisierung von **Mira** aus der Erzählung „Die Bohnenstangen“. Die Geschichte wurde für
+          diese App geschrieben: Schreib das an die Stelle von Autorin oder Autor. Nutze deine Figurenkarte als Plan.
+          Der Text steht oben auf dieser Seite.
+        points:
+          - {
+              text: "Die Einleitung nennt Titel, Autorin oder Autor und die Figur.",
+              source: /charakterisierung/aufbau/#bauplan,
+            }
+          - { text: Jede Eigenschaft hat einen Beleg mit Zeile., source: /charakterisierung/treppe/#prinzip }
+          - { text: "Auch das Äußere und die Beziehungen kommen vor.", source: /charakterisierung/aufbau/#bauplan }
+          - { text: Der Text steht im Präsens., kind: form }
+          - { text: Der Schluss trennt deine eigene Einschätzung vom Text., source: /charakterisierung/aufbau/#bauplan }
+        solution: |
+          In der Erzählung „Die Bohnenstangen“, die für diese App geschrieben wurde, lernt man das Mädchen Mira kennen.
+
+          Mira trägt fast immer einen grünen Pullover, dessen Ärmel über ihre Hände hängen (vgl. Z. 2–3).
+
+          Sie ist still, denn sie ist ein Mädchen, „das lieber zuhörte als redete“ (Z. 1). Außerdem ist sie gewissenhaft: „Kein einziges Mal
+          fehlte ein Haken“ (Z. 8). Sie ist hartnäckig, denn als die Stange zum dritten Mal kippt, holt sie Steine
+          (vgl. Z. 17). Trotz ihrer Scheu ist sie mutig: Sie holt tief Luft und fragt Herrn Wenzel um Hilfe (vgl. Z. 22).
+
+          Mira hat ein gutes Verhältnis zu ihrer Nachbarin Frau Aydin, für die sie die Beete gießt (vgl. Z. 4–5). Ihr
+          Bruder Jaro nimmt die Sache leichter als sie (vgl. Z. 12). Den Nachbarn Herrn Wenzel traut sie sich um Hilfe
+          zu bitten, und er hilft ihr (vgl. Z. 22–24).
+
+          Ich finde Mira besonders rücksichtsvoll, weil sie Frau Aydin die umgefallenen Stangen verschweigt, damit
+          sie sich keine Sorgen macht (vgl. Z. 28–29).

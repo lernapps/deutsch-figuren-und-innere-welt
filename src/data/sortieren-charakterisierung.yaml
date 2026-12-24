@@ -1,0 +1,77 @@
+# Karten „direkte oder indirekte Charakterisierung“ (CC BY 4.0). Mit den Bauplänen aus
+# textbausteine-charakterisierung.yaml ist etwa jeder siebte Satz absurd.
+- id: direktindirekt
+  auftrag: Sagt der Satz, wie jemand ist, oder zeigt er es nur?
+  faecher:
+    - { id: direkt, name: direkt (es wird gesagt) }
+    - { id: indirekt, name: indirekt (es wird gezeigt) }
+  karten:
+    - id: dk1
+      fach: direkt
+      text: "„Meine Schwester ist ein richtiger Angsthase“, flüsterte Ida."
+      hinweis: Steht ein Wort für die Eigenschaft da, das jemand über eine Figur sagt?
+      grenzfall: Eine Figur sagt, wie eine andere ist. Das ist direkt, auch wenn es Rede ist.
+    - id: ik1
+      fach: indirekt
+      text: "„Nimm du die letzte Waffel“, sagte Ben."
+      hinweis: Steht ein Wort für die Eigenschaft da, oder schließt du es aus dem, was die Figur tut oder sagt?
+      grenzfall: Ben redet, aber er sagt nichts darüber, wie er ist. Dass er großzügig ist, schließt du.
+    - id: ik2
+      fach: indirekt
+      text: "„Schon wieder habe ich meinen Schlüssel vergessen“, rief Opa."
+      hinweis: Steht ein Wort für die Eigenschaft da, oder schließt du es aus dem, was die Figur tut oder sagt?
+      grenzfall: Ein Verb wie „vergessen“ ist noch kein Wort für eine Eigenschaft. Dass Opa vergesslich ist, schließt du.
+    - id: ik3
+      fach: indirekt
+      text: Paul zählte sein Taschengeld am Abend zweimal nach.
+      hinweis: Steht ein Wort für die Eigenschaft da, oder siehst du nur, was die Figur tut?
+    - id: ik4
+      fach: indirekt
+      text: Lea ließ ihre kleine Schwester vorgehen und trug beide Taschen.
+      hinweis: Steht ein Wort für die Eigenschaft da, oder siehst du nur, was die Figur tut?
+    - id: ik5
+      fach: indirekt
+      text: Als das Licht ausging, hielt Tom die Luft an und griff nach der Hand seiner Mutter.
+      hinweis: Steht ein Wort für die Eigenschaft da, oder siehst du nur, was die Figur tut?
+    - id: dk2
+      fach: direkt
+      text: Frau Lohmann war eine sehr geduldige Lehrerin.
+      hinweis: Sagt der Erzähler selbst, wie die Figur ist?
+    - id: dk3
+      fach: direkt
+      text: In der Klasse galt Emil als der ehrlichste Junge.
+      hinweis: Steht ein Wort für die Eigenschaft da?
+    - id: dk4
+      fach: direkt
+      text: "„Du bist aber neugierig“, lachte der Onkel."
+      hinweis: Steht ein Wort für die Eigenschaft da, das jemand über eine Figur sagt?
+    - id: sa1
+      fach: direkt
+      text: "„Ich bin total mutig“, sagte Tom."
+      hinweis: Steht ein Wort für die Eigenschaft da? Wer sagt es über wen?
+      grenzfall: Tom nennt die Eigenschaft selbst, das ist direkt. Ob es stimmt, zeigt erst sein Verhalten.
+    - id: ik9
+      fach: indirekt
+      text: Lina trug die schwere Tasche ihrer kleinen Schwester.
+      hinweis: Gehört „schwere“ zur Figur oder zu einem Ding?
+      grenzfall: „schwer“ beschreibt die Tasche, nicht Lina. Wie Lina ist, schließt du aus dem, was sie tut.
+    - id: dk9
+      fach: direkt
+      text: Der ehrgeizige Malik übte noch eine Stunde länger.
+      hinweis: Steht ein Wort für die Eigenschaft da, auch ohne „ist“ oder „war“?
+    - id: a1
+      fach: indirekt
+      text: Der Hamster Bodo gab sein letztes Sonnenblumenkern-Eis an die Nachbarskatze ab.
+      hinweis: Auch bei einem Hamster gilt die Probe. Steht ein Wort für die Eigenschaft da?
+    - id: a2
+      fach: direkt
+      text: Die Giraffe Gundula war außerordentlich ordentlich.
+      hinweis: Auch bei einer Giraffe gilt die Probe. Sagt der Erzähler, wie sie ist?
+    - id: a3
+      fach: indirekt
+      text: Die Schnecke Sigrid wartete beim Wettlauf auf den Regenwurm, obwohl sie führte.
+      hinweis: Auch bei einer Schnecke gilt die Probe. Steht ein Wort für die Eigenschaft da?
+    - id: a4
+      fach: direkt
+      text: "„Du bist aber eitel“, sagte die Gießkanne zum Spiegel."
+      hinweis: Auch bei einer Gießkanne gilt die Probe. Sagt jemand, wie die Figur ist?

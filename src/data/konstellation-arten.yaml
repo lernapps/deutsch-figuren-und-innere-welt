@@ -1,0 +1,19 @@
+# Beziehungsarten der Figurenkonstellation (K-05, Modus konstellation). Für diese App geschrieben (CC BY 4.0).
+- id: befreundet
+  name: befreundet
+  satz: "{a} und {b}: befreundet"
+- id: verwandt
+  name: verwandt
+  satz: "{a} und {b}: verwandt"
+- id: verfeindet
+  name: verfeindet
+  satz: "{a} und {b}: verfeindet"
+- id: verliebt
+  name: verliebt
+  satz: "{a} ist verliebt in {b}"
+- id: abhaengig
+  name: abhängig
+  satz: "{a} ist abhängig {vonb}"
+- id: rivalen
+  name: Rivalen
+  satz: "{a} und {b}: Rivalen"

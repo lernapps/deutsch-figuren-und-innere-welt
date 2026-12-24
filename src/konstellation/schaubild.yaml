@@ -1,0 +1,228 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Schaubild der Beziehungen
+description: Die Figuren eines Textes mit Pfeilen verbinden, jeden Pfeil benennen und belegen.
+competencies: [figurenkonstellation]
+scope: |
+  Ein Schaubild (Figurenkonstellation) zeigt die Figuren und je Paar höchstens einen Pfeil mit einer Art: befreundet,
+  verwandt, verfeindet, verliebt, abhängig oder Rivalen. Nur „verliebt“ und „abhängig“ haben eine Richtung. Jeder Pfeil
+  braucht eine Textstelle; ohne Stelle gibt es keinen Pfeil.
+blocks:
+  - type: section
+    id: einstieg
+    title: Figuren auf einer Fläche
+    blocks:
+      - type: text
+        text: |
+          Ich kann die Beziehungen zwischen den Figuren eines Textes in einem Schaubild darstellen und erklären.
+
+          Stell dir vor, die Figurenkarten liegen auf einem Tisch. Aus dem Feld „Beziehungen“ werden nun **Pfeile** zwischen den Karten. Das Ergebnis heißt **Figurenkonstellation**: Sie zeigt, wer mit wem wie verbunden ist. Jeder Pfeil braucht eine **Textstelle**.
+      - type: definition
+        term: Figurenkonstellation
+        explanation: Ein Schaubild, das die Figuren eines Textes und ihre Beziehungen zueinander zeigt.
+  - type: section
+    id: regel
+    title: Sechs Arten von Beziehungen
+    blocks:
+      - type: table
+        caption: Welche Art passt?
+        header: [Art, Daran erkennst du sie]
+        rows:
+          - [befreundet, "Sie mögen sich, vertrauen sich, halten zusammen."]
+          - [verwandt, "Sie gehören zur selben Familie."]
+          - [verfeindet, "Sie lehnen sich ab, streiten oder sind schlecht zueinander."]
+          - ["verliebt (mit Richtung)", "Jemand schwärmt für eine andere Figur, oft heimlich."]
+          - ["abhängig (mit Richtung)", "Jemand kommt ohne die andere Figur nicht weiter."]
+          - [Rivalen, "Beide wollen dasselbe, und nur eine Seite kann es bekommen."]
+      - type: text
+        text: |
+          Zwei Arten haben eine **Richtung**, weil sie nur von einer Seite ausgehen können: „A ist verliebt in B“ heißt nicht, dass B auch in A verliebt ist. Genauso bei „A ist abhängig von B“. Die Pfeilspitze zeigt auf die Figur, in die jemand verliebt ist oder von der jemand abhängt. Bei den anderen vier gilt der Pfeil für beide.
+
+          **Merke:** Erst die Textstelle suchen, dann die Art wählen. Frag: Was tun oder sagen die beiden zueinander?
+  - type: section
+    id: beispiel
+    title: Beispiel und typischer Fehler
+    blocks:
+      - type: example
+        title: Ben, Ole und Frau Sommer
+        blocks:
+          - type: text
+            text: |
+              *„Ich zuerst!“, rief Ben. Er und Ole wollten beide der Torwart sein. Frau Sommer, die Trainerin, hatte die Handschuhe. Ohne sie konnte keiner ins Tor.*
+
+              **Richtig:** Ben und Ole: Rivalen („wollten beide der Torwart sein“). Ben ist abhängig von Frau Sommer („Ohne sie konnte keiner ins Tor“).
+
+              **Falsch:** „Ben und Ole sind verfeindet, denn sie reden laut.“ Beide wollen denselben Platz, mehr steht nicht da. Dass sie sich hassen, hat man sich nur dazugedacht.
+
+              **Falsch:** „Frau Sommer ist abhängig von Ben.“ Die Richtung ist vertauscht: Ben braucht die Handschuhe, nicht Frau Sommer.
+  - type: section
+    id: text
+    title: Die Seifenkiste
+    blocks:
+      - type: text
+        text: Lies die Geschichte noch einmal. Am Rand steht jede fünfte Zeilennummer.
+      - type: vue-component
+        id: lesen
+        component: TextReader
+        props:
+          id: seifenkiste-schaubild
+          name: Die Seifenkiste
+          text: { file: konstellation-seifenkiste }
+          credit: { file: konstellation-seifenkiste, as: credit }
+          categories:
+            - { id: figur, name: Figur }
+            - { id: beziehung, name: Beziehung }
+        nojs: { file: konstellation-seifenkiste, as: markdown }
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Erst leicht. Welche Art zeigt jeder Satz?
+      - type: matching
+        id: art-zum-satz
+        text: Ordne jedem Satz die Art der Beziehung zu.
+        pairs:
+          - { left: "Seit sie klein sind, erzählen Lia und Sara sich jedes Geheimnis.", right: befreundet }
+          - { left: "Onkel Ben holt seine Nichte vom Zug ab.", right: verwandt }
+          - {
+              left: "Nur Kim kann Noras Fahrrad reparieren, und ohne Fahrrad kommt Nora nicht zur Probe.",
+              right: abhängig,
+            }
+          - { left: "Jan und Enno wollen beide Klassensprecher werden.", right: Rivalen }
+        distractors: [verfeindet, verliebt]
+        explanation: Das Signal steht im Satz, etwa „jedes Geheimnis“, „Onkel … Nichte“, „ohne … nicht“ und „beide wollen“.
+      - type: true-false
+        id: richtung
+        text: Steht im Schaubild „A ist verliebt in B“, dann ist B auch in A verliebt.
+        answer: false
+        explanation: „Verliebt“ hat eine Richtung. Ob die andere Figur dasselbe fühlt, muss der Text eigens zeigen.
+      - type: text
+        text: |
+          Jetzt das Schaubild. Wähle **Figur A**, **Figur B** und die **Art**, bei „verliebt“ und „abhängig“ auch die **Richtung**, und drück „Pfeil setzen“. Ein neuer Pfeil für dasselbe Paar ersetzt den alten. Fang mit drei Figuren an.
+      - type: vue-component
+        id: trio
+        component: Figurenkonstellation
+        props:
+          bilder: { data: konstellation-bilder }
+          auswahl: trio
+          arten: { data: konstellation-arten }
+          text: { file: konstellation-seifenkiste }
+          credit: { file: konstellation-seifenkiste, as: credit }
+          texte:
+            figurA: Figur A
+            figurB: Figur B
+            art: Art der Beziehung
+            richtung: Richtung
+            waehlen: Bitte wählen
+            setzen: Pfeil setzen
+            entfernen: Entfernen
+            liste: Deine Pfeile als Liste
+            leer: Noch kein Pfeil.
+            gesetzt: "Pfeil gesetzt: {pfeil}."
+            entfernt: "Pfeil entfernt: {pfeil}."
+            schaubild: "Schaubild: {titel}. Die Pfeile stehen auch als Liste darunter."
+            textZeigen: Text nachlesen
+            zeilename: "Z. {zeile}"
+            falschArt: "{bild}, {a} und {b}: Lies Z. {zeile}. Was tun oder sagen die beiden zueinander? Passt deine Art dazu?"
+            falschRichtung: "{bild}, {a} und {b}: Lies Z. {zeile}. Was tun oder sagen die beiden zueinander? Wer von beiden fühlt oder braucht etwas?"
+            zuviel: "{bild}, {a} und {b}: Such eine Stelle, an der die beiden etwas zueinander tun oder sagen. Findest du keine, gehört dort kein Pfeil hin."
+            fehlt: "{bild}: Ein Pfeil fehlt noch, bei diesem Paar: {a} und {b}. Lies Z. {zeile}. Was tun oder sagen die beiden zueinander?"
+            gleich: "{a} und {b}: Dein Pfeil ist vorher und nachher gleich. Lies Z. {zeile}. Was tun die beiden jetzt anders?"
+            unbeantwortet: Setz zuerst mindestens einen Pfeil.
+        examples:
+          accepted:
+            - answer:
+                trio:
+                  - { von: rosa, zu: aylin, art: befreundet }
+                  - { von: jonas, zu: rosa, art: rivalen }
+                  - { von: aylin, zu: jonas, art: verliebt }
+          rejected:
+            - answer:
+                trio:
+                  - { von: rosa, zu: aylin, art: befreundet }
+                  - { von: rosa, zu: jonas, art: rivalen }
+                  - { von: jonas, zu: aylin, art: verliebt }
+      - type: text
+        text: Nun alle sechs Figuren. Achtung, nicht jedes Paar bekommt einen Pfeil.
+      - type: vue-component
+        id: alle
+        component: Figurenkonstellation
+        props:
+          bilder: { data: konstellation-bilder }
+          auswahl: alle
+          arten: { data: konstellation-arten }
+          text: { file: konstellation-seifenkiste }
+          credit: { file: konstellation-seifenkiste, as: credit }
+          texte:
+            figurA: Figur A
+            figurB: Figur B
+            art: Art der Beziehung
+            richtung: Richtung
+            waehlen: Bitte wählen
+            setzen: Pfeil setzen
+            entfernen: Entfernen
+            liste: Deine Pfeile als Liste
+            leer: Noch kein Pfeil.
+            gesetzt: "Pfeil gesetzt: {pfeil}."
+            entfernt: "Pfeil entfernt: {pfeil}."
+            schaubild: "Schaubild: {titel}. Die Pfeile stehen auch als Liste darunter."
+            textZeigen: Text nachlesen
+            zeilename: "Z. {zeile}"
+            falschArt: "{bild}, {a} und {b}: Lies Z. {zeile}. Was tun oder sagen die beiden zueinander? Passt deine Art dazu?"
+            falschRichtung: "{bild}, {a} und {b}: Lies Z. {zeile}. Was tun oder sagen die beiden zueinander? Wer von beiden fühlt oder braucht etwas?"
+            zuviel: "{bild}, {a} und {b}: Such eine Stelle, an der die beiden etwas zueinander tun oder sagen. Findest du keine, gehört dort kein Pfeil hin."
+            fehlt: "{bild}: Ein Pfeil fehlt noch, bei diesem Paar: {a} und {b}. Lies Z. {zeile}. Was tun oder sagen die beiden zueinander?"
+            gleich: "{a} und {b}: Dein Pfeil ist vorher und nachher gleich. Lies Z. {zeile}. Was tun die beiden jetzt anders?"
+            unbeantwortet: Setz zuerst mindestens einen Pfeil.
+        examples:
+          accepted:
+            - answer:
+                alle:
+                  - { von: aylin, zu: rosa, art: befreundet }
+                  - { von: rosa, zu: jonas, art: rivalen }
+                  - { von: aylin, zu: jonas, art: verliebt }
+                  - { von: paul, zu: rosa, art: verwandt }
+                  - { von: rosa, zu: brandt, art: abhaengig }
+                  - { von: kron, zu: brandt, art: verfeindet }
+          rejected:
+            - answer:
+                alle:
+                  - { von: aylin, zu: rosa, art: befreundet }
+                  - { von: rosa, zu: jonas, art: rivalen }
+                  - { von: aylin, zu: jonas, art: verliebt }
+                  - { von: paul, zu: rosa, art: verwandt }
+                  - { von: brandt, zu: rosa, art: abhaengig }
+                  - { von: kron, zu: brandt, art: verfeindet }
+            - answer:
+                alle:
+                  - { von: aylin, zu: rosa, art: befreundet }
+                  - { von: rosa, zu: jonas, art: rivalen }
+                  - { von: aylin, zu: jonas, art: verliebt }
+                  - { von: paul, zu: rosa, art: verwandt }
+                  - { von: rosa, zu: brandt, art: abhaengig }
+      - type: matching
+        id: pfeil-zur-zeile
+        text: In „Die Seifenkiste“ steht zu jeder Beziehung eine Stelle. Welche Stelle gehört zu welchem Pfeil?
+        pairs:
+          - { left: Rosa ist abhängig von Herrn Brandt, right: "„Nur er hatte eine Säge und Schrauben“ (Z. 2)" }
+          - { left: Rosa und Jonas sind Rivalen, right: "„Beide wollten ihn, und nur einer konnte ihn holen.“ (Z. 17)" }
+          - { left: Rosa und Aylin sind befreundet, right: "„erzählten die beiden sich alles“ (Z. 13)" }
+        distractors: ["„Rosa nickte sofort.“ (Z. 5)"]
+        explanation: Zu jedem Pfeil gehört eine Stelle, an der die beiden etwas tun, sagen oder voneinander brauchen.
+      - type: single-choice
+        id: pfeil-pruefen
+        text: Jemand zeichnet „Aylin und Jonas sind befreundet“. Was spricht am stärksten gegen diesen Pfeil?
+        options:
+          - text: Jonas ruft nur etwas über den Pokal, also reden die beiden nie miteinander.
+            correct: false
+            info: Dass wenig geredet wird, entscheidet die Art nicht.
+          - text: Der Text zeigt Aylins heimliches Schwärmen, aber keine Freundschaft zwischen den beiden.
+            correct: true
+            info: Das Rotwerden und das Herz im Heft zeigen ein Gefühl von einer Seite.
+          - text: Aylin ist schon mit Rosa befreundet, also kann sie nicht noch jemanden mögen.
+            correct: false
+            info: Eine Figur kann mehrere Beziehungen haben.
+          - text: Jonas will den Pokal gewinnen und ist deshalb mit niemandem befreundet.
+            correct: false
+            info: Wer gewinnen will, kann trotzdem Freunde haben. Such Stellen über die zwei.
+        explanation: Die Art muss zu dem passen, was der Text zwischen genau diesen zwei Figuren zeigt.

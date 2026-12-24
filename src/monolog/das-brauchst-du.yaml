@@ -1,0 +1,44 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Wiederholung: Leerstellen füllen und aus der Sicht einer Figur schreiben."
+recap: deutsch/fortsetzen-und-umschreiben
+recapTitles:
+  deutsch/fortsetzen-und-umschreiben: Fortsetzen und Umschreiben
+scope: |
+  Wiederholung: Eine Leerstelle ist etwas, das eine Geschichte nicht erzählt. Man füllt sie so, dass es zum Text passt,
+  auch aus der Sicht einer Figur. Noch nicht hier: die Merkmale des inneren Monologs.
+blocks:
+  - type: section
+    id: fortsetzen
+    title: Leerstellen füllen
+    blocks:
+      - type: text
+        text: |
+          Kannst du das schon? „Fortsetzen und Umschreiben“: Ich kann eine Geschichte fortsetzen, Leerstellen füllen oder sie aus der Sicht einer anderen Figur neu schreiben.
+
+          Eine **Leerstelle** ist etwas, das der Text nicht erzählt. Du darfst es dir ausdenken, aber es muss zu dem passen, was im Text steht.
+      - type: example
+        title: Eine Leerstelle
+        blocks:
+          - type: text
+            text: |
+              Im Text steht: „Paula las den Brief. Dann lief sie ohne Jacke aus dem Haus.“
+
+              Was im Brief steht, erfährst du nicht. Passend ist eine Nachricht, die Eile macht, etwa: Ihr Hund ist beim Nachbarn aufgetaucht. Eine Werbung für Zahnpasta passt nicht, denn deshalb läuft niemand ohne Jacke los.
+      - type: single-choice
+        id: leerstelle-fuellen
+        text: "„Emil öffnete die Brotdose, lachte und steckte den Zettel in die Hosentasche.“ Was füllt die Leerstelle passend aus der Sicht von Emil?"
+        options:
+          - text: Ich ärgere mich, dass schon wieder jemand an meiner Dose war.
+            correct: false
+            info: Wer lacht und den Zettel behält, ärgert sich nicht.
+          - text: Papa und seine Witze! Den zeige ich nachher Luca.
+            correct: true
+            info: Das passt zum Lachen und dazu, dass Emil den Zettel aufhebt.
+          - text: Emil freut sich über den Zettel und will ihn aufheben.
+            correct: false
+            info: Hier erzählt jemand über Emil. Gefragt war seine eigene Sicht.
+          - text: Ich habe Angst, dass jemand den Zettel liest, und zerreiße ihn.
+            correct: false
+            info: Im Text steckt Emil den Zettel ein. Er zerreißt ihn nicht.
+        explanation: Eine passende Füllung widerspricht dem Text nicht und bleibt bei der Sicht der Figur.

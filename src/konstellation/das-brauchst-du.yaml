@@ -1,0 +1,48 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Die Figurenkarte mit ihren vier Feldern zur Wiederholung.
+recap: deutsch/figuren-untersuchen
+recapTitles: { deutsch/figuren-untersuchen: Figuren untersuchen }
+scope: |
+  Wiederholung der Figurenkarte: Aussehen, Eigenschaften, Wünsche und Beziehungen einer Figur.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann beschreiben, wie eine Figur ist, was sie fühlt und warum sie so handelt.
+
+      Dabei hilft dir die **Figurenkarte** mit vier Feldern. In diesem Kapitel nimmst du das Feld **Beziehungen** genauer in den Blick.
+  - type: table
+    caption: Die vier Felder der Figurenkarte
+    header: [Feld, Frage]
+    rows:
+      - [Aussehen, Wie sieht sie aus?]
+      - [Eigenschaften, Wie ist die Figur?]
+      - [Wünsche, "Was will sie, was hofft oder fürchtet sie?"]
+      - [Beziehungen, Zu wem steht sie wie?]
+  - type: vue-component
+    id: karte
+    component: Figurenkarte
+    props:
+      modus: felder
+      figuren: { data: konstellation-karte }
+      anzahl: 4
+      texte:
+        aufgabe: Wohin gehört jede Stelle über {name}?
+        haupt: Hauptfigur
+        neben: Nebenfigur
+        felder:
+          - { id: aussehen, name: Aussehen, frage: "Wie sieht sie aus?", zeichen: "◼" }
+          - { id: eigenschaften, name: Eigenschaften, frage: "Wie ist die Figur?", zeichen: "●" }
+          - { id: wuensche, name: Wünsche, frage: "Was will sie?", zeichen: "★" }
+          - { id: beziehungen, name: Beziehungen, frage: "Zu wem steht sie wie?", zeichen: "⇄" }
+        ablegen: hier ablegen
+        vorrat: Textstellen
+        feld: "Feld {feld}, {n} Kärtchen"
+        gelegt: "„{karte}“ liegt in {ziel}."
+        zurueck: "„{karte}“ liegt wieder bei den Textstellen."
+        falschFeld: "Prüf noch einmal „{stelle}“. Du hast das Feld {gewaehlt} gewählt. Welche Frage der Felder beantwortet die Stelle?"
+        falschEigenschaft: "„{wort}“ passt nicht zu: {handlung} {grund}"
+        unbeantwortet: Leg jede Stelle in ein Feld.
+    examples:
+      accepted: [{ seed: 1, answer: { k8: beziehungen, k2: aussehen, k5: wuensche, k3: eigenschaften } }]
+      rejected: [{ seed: 1, answer: { k8: beziehungen, k2: aussehen, k5: wuensche, k3: aussehen } }]

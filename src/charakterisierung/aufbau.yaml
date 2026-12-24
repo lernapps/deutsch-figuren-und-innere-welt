@@ -1,0 +1,150 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: So ist eine Charakterisierung gebaut
+description: Die Teile einer Charakterisierung kennen, ordnen und das Schreiben planen.
+competencies: [figur-charakterisieren]
+scope: |
+  Eine Charakterisierung hat eine Einleitung (Titel, Autorin oder Autor, Figur), einen Hauptteil (äußere Merkmale,
+  dann Verhalten und Eigenschaften mit Belegen, dann Beziehungen) und einen Schluss mit einer eigenen Einschätzung,
+  die vom Text getrennt wird. Sie steht im Präsens. Die gefüllte Figurenkarte ist der Plan.
+blocks:
+  - type: section
+    id: bauplan
+    title: Der Bauplan
+    blocks:
+      - type: text
+        text: |
+          Ich kann die Teile einer Charakterisierung ordnen und mein Schreiben planen.
+
+          Die gefüllte Figurenkarte ist dein **Plan**. Du schreibst sie in einer festen Reihenfolge und im **Präsens**.
+      - type: table
+        caption: Die Teile in ihrer Reihenfolge
+        header: [Teil, Was steht darin?]
+        rows:
+          - ["1 · Einleitung", "Titel, Autorin oder Autor und die Figur"]
+          - ["2 · Äußere Merkmale", "Was man an der Figur sehen kann"]
+          - ["3 · Verhalten und Eigenschaften", "Jede Eigenschaft mit Beleg und Zeile"]
+          - ["4 · Beziehungen", "Wie die Figur zu anderen steht"]
+          - ["5 · Schluss", "Deine eigene Einschätzung, klar als deine Meinung gekennzeichnet"]
+  - type: section
+    id: beispiel
+    title: Ein Beispiel
+    blocks:
+      - type: text
+        text: Opa Rudi ist ein erfundenes Beispiel. Den Text dazu musst du nicht kennen.
+      - type: example
+        title: Opa Rudi, kurz
+        blocks:
+          - type: text
+            text: |
+              **Einleitung:** In der Erzählung „Die kalte Stube“ aus dieser App lernt man Opa Rudi kennen.
+
+              **Äußeres:** Er trägt auch im Haus eine dicke Wollweste.
+
+              **Verhalten:** Er ist sparsam, denn er „dreht die Heizung ab“ (Z. 6).
+
+              **Beziehungen:** Seine Enkelin Mia besucht er jede Woche.
+
+              **Schluss:** Ich finde, dass er zu streng mit sich ist.
+      - type: text
+        text: |
+          **Typischer Fehler:** „Am Ende war Opa Rudi nett.“ Der Satz steht im Präteritum, hat keinen Beleg und sagt
+          nicht, wessen Meinung es ist. Besser: „Ich halte Opa Rudi für freundlich, weil er die Enkelin abholt.“
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Gibst du eine Stelle mit eigenen Worten wieder, setzt du keine Anführungszeichen und schreibst „vgl.“ (vergleiche) vor die Zeile, zum Beispiel (vgl. Z. 4).
+      - type: single-choice
+        id: zitat-oder-vgl
+        text: Im Text steht „Opa Rudi dreht die Heizung ab“ (Z. 6). Welcher Satz gibt die Stelle mit eigenen Worten richtig wieder?
+        options:
+          - text: Er stellt die Heizung ab (vgl. Z. 6).
+            correct: true
+            info: Eigene Worte, keine Anführungszeichen, dazu „vgl.“ und die Zeile.
+          - text: Er „stellt die Heizung ab“ (Z. 6).
+            correct: false
+            info: Anführungszeichen stehen nur um Wörter, die so im Text stehen.
+          - text: Er stellt die Heizung ab (Z. 6).
+            correct: false
+            info: Ohne „vgl.“ sieht es aus, als stünden diese Wörter im Text.
+          - text: Er stellt die Heizung ab (vgl.).
+            correct: false
+            info: Die Zeile fehlt.
+        explanation: Zitat in Anführungszeichen mit (Z. …), eigene Worte mit (vgl. Z. …).
+      - type: ordering
+        id: teile-ordnen
+        text: Diese Sätze über Paul sind durcheinandergeraten. Ordne sie nach dem Bauplan.
+        items:
+          - Paul ist die Hauptfigur in „Das Zelt“, einer Geschichte aus dieser App.
+          - Er hat rote Haare.
+          - Er ist ängstlich (vgl. Z. 4).
+          - Zu Ida hält er immer.
+          - Ich finde ihn sympathisch.
+        explanation: Erst weiß man, um wen es geht, dann wie er aussieht und ist, dann zu wem er steht, zuletzt kommt deine Meinung.
+      - type: matching
+        id: satz-teil
+        text: Zu welchem Teil gehört jeder Satz aus einer Charakterisierung über Frau Kurz?
+        pairs:
+          - left: "In der Geschichte „Der Brief“ aus dieser App spielt Frau Kurz eine wichtige Rolle."
+            right: Einleitung
+          - left: "Sie hat graue Locken und trägt eine runde Brille."
+            right: Äußere Merkmale
+          - {
+              left: "Sie ist misstrauisch, denn sie „prüfte jedes Fenster zweimal“ (Z. 3).",
+              right: Verhalten und Eigenschaften,
+            }
+          - left: "Ich halte sie für vorsichtig, aber nicht für unfreundlich."
+            right: Schluss
+        distractors: [Beziehungen]
+        explanation: Jeder Teil hat sein Signal, etwa Titel, sichtbare Merkmale, Beleg mit Zeile oder „Ich halte“.
+      - type: single-choice
+        id: schluss-waehlen
+        text: Welcher Satz gehört in den Schluss und trennt die eigene Meinung vom Text?
+        options:
+          - text: Frau Kurz ist eine sehr nette Frau.
+            correct: false
+            info: So klingt es, als stünde das im Text. Es ist nicht als Meinung gekennzeichnet.
+          - text: Meiner Meinung nach übertreibt Frau Kurz ihre Vorsicht.
+            correct: true
+            info: „Meiner Meinung nach“ zeigt, dass du urteilst und nicht den Text wiedergibst.
+          - text: "Frau Kurz „prüfte jedes Fenster zweimal“ (Z. 3)."
+            correct: false
+            info: Das ist ein Beleg. Er gehört zum Verhalten.
+          - text: Frau Kurz hat graue Locken.
+            correct: false
+            info: Das ist ein äußeres Merkmal.
+        explanation: Im Schluss sagst du, was du über die Figur denkst, und kennzeichnest es als deine Sicht.
+      - type: text
+        text: |
+          Bevor du schreibst, hilft der **Schreibfahrplan**: erst Ziel und Adressat, dann Plan, dann Schreiben, dann
+          Überarbeiten.
+      - type: text
+        text: Zum Planen gibt es den **Schreibfahrplan** mit vier Stationen. Erst klärst du Ziel und Adressat, dann planst du (mit der Figurenkarte), dann schreibst du, zuletzt überarbeitest du.
+      - type: vue-component
+        id: fahrplan
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen }
+          auswahl: charakterisierung
+          anzahl: 4
+          texte:
+            aufgabe: An welche Station gehört jede Karte?
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
+              - { nr: 3, name: Schreiben, frage: Wie sage ich meinen Plan in Sätzen? }
+              - { nr: 4, name: Überarbeiten, frage: Erfüllt mein Text jede Frage der Checkliste? }
+            vorrat: Karten
+            station: "Station {nr}, {name}, {n} Karten"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt an Station {ziel}."
+            zurueck: "„{karte}“ liegt wieder bei den Karten."
+            falsch: "„{karte}“ passt nicht zu {gewaehltName}. Frag dich: {gewaehltFrage} Passt die Karte zu dieser Frage?"
+            unbeantwortet: Lege jede Karte an eine Station.
+        examples:
+          accepted: [{ seed: 1, answer: { "ch-k3": 2, "ch-k5": 3, "ch-k7": 4, "ch-k1": 1 } }]
+          rejected: [{ seed: 1, answer: { "ch-k3": 1, "ch-k5": 3, "ch-k7": 4, "ch-k1": 1 } }]

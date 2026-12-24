@@ -1,0 +1,109 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Haupt- und Nebenfiguren
+description: Erkennen, um welche Figur sich eine Geschichte dreht, bevor du ein Schaubild zeichnest.
+competencies: [figurenkonstellation]
+scope: |
+  Eine Hauptfigur ist die Figur, um deren Ziel oder Problem sich die Geschichte dreht; über sie erfährt man am meisten.
+  Nebenfiguren helfen, stören oder begleiten. Wer zuerst genannt wird oder gewinnt, ist nicht deshalb die Hauptfigur.
+blocks:
+  - type: section
+    id: einstieg
+    title: Um wen geht es?
+    blocks:
+      - type: text
+        text: |
+          Ich kann in einem Text bestimmen, welche Figur die Hauptfigur ist und welche Figuren Nebenfiguren sind.
+
+          Bevor du zeigst, wie die Figuren zueinander stehen, brauchst du die Mitte. Die **Hauptfigur** ist die Figur, um deren Ziel oder Problem sich die Geschichte dreht. Deshalb erfährst du über sie am meisten: was sie tut, denkt und fühlt. **Nebenfiguren** helfen ihr, stehen ihr im Weg oder begleiten sie.
+      - type: table
+        caption: Drei Fragen zum Entscheiden
+        header: [Frage, "Ja, dann eher …"]
+        rows:
+          - ["Dreht sich die Geschichte um das Ziel dieser Figur?", Hauptfigur]
+          - ["Erfährst du, was sie fühlt oder fürchtet?", Hauptfigur]
+          - ["Ist sie nur da, wenn sie einer anderen Figur hilft oder sie stört?", Nebenfigur]
+  - type: section
+    id: beispiel
+    title: Beispiel und typischer Fehler
+    blocks:
+      - type: example
+        title: Ida und der Schlüssel
+        blocks:
+          - type: text
+            text: |
+              *Der Postbote klingelte und gab Ida ein Päckchen. Ida sah es nicht einmal an. Seit dem Morgen suchte sie ihren Schlüssel und hatte Angst, zu spät zu kommen. Ihr Vater half ihr beim Suchen.*
+
+              **Richtig:** Ida ist die Hauptfigur. Ihr Problem ist der Schlüssel, und du erfährst, dass sie Angst hat. Der Vater und der Postbote sind Nebenfiguren.
+
+              **Falsch:** „Der Postbote ist die Hauptfigur, denn er kommt zuerst vor.“ Wer zuerst genannt wird, ist nicht deshalb wichtig. Frag, um wessen Problem es geht.
+  - type: section
+    id: uebung
+    title: Geschichte und Übung
+    blocks:
+      - type: text
+        text: Lies die Geschichte. Du brauchst sie auf dieser und der nächsten Seite. Am Rand steht jede fünfte Zeilennummer.
+      - type: vue-component
+        id: lesen
+        component: TextReader
+        props:
+          id: seifenkiste-haupt
+          name: Die Seifenkiste
+          text: { file: konstellation-seifenkiste }
+          credit: { file: konstellation-seifenkiste, as: credit }
+          categories:
+            - { id: figur, name: Figur }
+            - { id: beziehung, name: Beziehung }
+        nojs: { file: konstellation-seifenkiste, as: markdown }
+      - type: single-choice
+        id: wer-haupt
+        text: Wer ist in „Die Seifenkiste“ die Hauptfigur?
+        options:
+          - text: Jonas
+            correct: false
+            info: Jonas will auch gewinnen, die Geschichte erzählt aber nicht von seinem Weg dorthin.
+          - text: Aylin
+            correct: false
+            info: Du erfährst von Aylins Gefühl, doch es treibt die Handlung nicht an.
+          - text: Rosa
+            correct: true
+            info: Ihr Vorhaben eröffnet die Geschichte und entscheidet das Ende.
+          - text: Herr Brandt
+            correct: false
+            info: Er steht früh im Text und hilft, sein Ziel wird aber nicht erzählt.
+        explanation: Die Geschichte folgt dem Vorhaben, mit der Seifenkiste ins Rennen zu gehen.
+      - type: vue-component
+        id: merkmale
+        component: Sortieren
+        props:
+          runden: { data: konstellation-haupt }
+          anzahl: 5
+          texte:
+            karte: Wähle für jede Karte ein Fach.
+            falsch: "„{karte}“ passt nicht in {gewaehlt}. {hinweis}"
+            unbeantwortet: Wähle zu jeder Karte ein Fach.
+            grenzfall: Darauf kommt es an
+        examples:
+          accepted: [{ seed: 1, answer: { "n2": "neben", "h3": "haupt", "n4": "neben", "n3": "neben", "h2": "haupt" } }]
+          rejected: [{ seed: 1, answer: { n2: neben, h3: neben, n4: neben, n3: neben, h2: haupt } }]
+      - type: multiple-choice
+        id: warum-rosa
+        text: Welche Stellen zeigen, dass sich die Geschichte um Rosa dreht? Wähle alle.
+        options:
+          - text: „Ihre Knie waren weich.“ (Z. 26)
+            correct: true
+            info: Du erfährst, wie es ihr im entscheidenden Augenblick geht.
+          - text: "„Herr Brandt sah sie, knallte die Tür zu und schimpfte.“ (Z. 7)"
+            correct: false
+            info: Hier geht es um Herrn Brandt und die Nachbarin, nicht um Rosa.
+          - text: "„ohne seine Werkbank würde ihre Seifenkiste nie fertig“ (Z. 3)"
+            correct: true
+            info: Hier erfährst du, was Rosa erreichen will.
+          - text: "„Rosa nickte sofort. Was blieb ihr anderes übrig?“ (Z. 5)"
+            correct: true
+            info: "Du erfährst, dass Rosa keine Wahl hat, um ihr Ziel zu erreichen."
+        explanation: Stellen über Rosas Ziel und ihre Gefühle zeigen, dass sie im Mittelpunkt steht.
+      - type: true-false
+        id: wer-gewinnt
+        text: Am Ende der Geschichte steht nicht, wer das Rennen gewinnt. Deshalb weiß man nicht, wer die Hauptfigur ist.
+        answer: false
+        explanation: Die Hauptfigur ist nicht die, die gewinnt. Es ist die Figur, um deren Ziel und Gefühle es geht, und die steht schon vor dem Start fest.

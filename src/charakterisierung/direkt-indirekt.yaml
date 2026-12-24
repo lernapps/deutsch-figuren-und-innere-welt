@@ -1,0 +1,156 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gesagt oder gezeigt?
+description: Direkte und indirekte Charakterisierung unterscheiden.
+competencies: [figur-charakterisieren]
+scope: |
+  Direkte Charakterisierung: Der Erzähler oder eine Figur nennt die Eigenschaft mit einem Wort (geduldig, ängstlich).
+  Indirekte Charakterisierung: Der Text zeigt die Figur durch das, was sie tut oder sagt, und du schließt auf die
+  Eigenschaft. Was eine Figur über sich selbst sagt, muss nicht stimmen.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Wege zur Figur
+    blocks:
+      - type: text
+        text: |
+          Ich kann unterscheiden, ob ein Text eine Eigenschaft **sagt** oder nur **zeigt**.
+
+          Du kennst schon die Figurenkarte mit Aussehen, Eigenschaften, Wünschen und Beziehungen
+          ([Figuren untersuchen](https://lernapps.net/apps/map/deutsch/c/figuren-untersuchen/)). Und du belegst Aussagen
+          mit einer Stelle und der Zeile, etwa so (Opa Rudi ist ein erfundenes Beispiel): Opa Rudi friert, denn er „zieht den Schal höher“ (Z. 2). Wenn du
+          das auffrischen willst: [Die richtige Zeile finden](/belege/zeile-waehlen/).
+      - type: definition
+        term: Direkte Charakterisierung
+        explanation: Der Erzähler oder eine Figur sagt mit einem Wort, wie jemand ist.
+      - type: definition
+        term: Indirekte Charakterisierung
+        explanation: Der Text zeigt, was eine Figur tut oder sagt. Die Eigenschaft schließt du selbst daraus.
+      - type: text
+        text: Die Texte zu Opa Rudi musst du nicht kennen.
+      - type: table
+        caption: Derselbe Opa Rudi, zweimal
+        header: [Satz, Weg]
+        rows:
+          - ["„Opa Rudi ist sparsam“, sagt die Nachbarin.", "direkt: Das Wort „sparsam“ steht da."]
+          - [
+              "Opa Rudi dreht die Heizung ab, sobald jemand aus dem Zimmer geht.",
+              "indirekt: Du schließt: Er ist sparsam.",
+            ]
+  - type: section
+    id: beispiel
+    title: So prüfst du es
+    blocks:
+      - type: text
+        text: |
+          Die **Wort-Probe**: Steht im Satz ein Wort für die Eigenschaft, das der Erzähler oder eine Figur über
+          jemanden sagt? Dann ist es **direkt**. Musst du die Eigenschaft selbst finden? Dann ist es **indirekt**.
+      - type: example
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Jemand liest „Oma Lotte lachte so laut, dass die Tassen klirrten“ und nennt das direkt, weil man
+              sofort merkt, wie fröhlich sie ist. **Falsch:** Das Wort „fröhlich“ steht nicht da. Du hast es
+              geschlossen. Also ist der Satz indirekt.
+
+              Vorsicht auch hier: Sagt eine Figur etwas über sich selbst („Ich bin mutig“), ist das direkt. Ob es
+              stimmt, zeigt erst ihr Verhalten.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: text
+        text: Prüfe jeden Satz mit der Wort-Probe.
+      - type: vue-component
+        id: direkt-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-charakterisierung }
+          bausteine: { data: textbausteine-charakterisierung }
+          anzahl: 6
+          texte:
+            karte: Wie erfährst du die Eigenschaft in jedem Satz?
+            falsch: "Diese Karte passt nicht in das Fach „{gewaehlt}“: {karte}. {hinweis} So viele Karten liegen falsch: {n}."
+            unbeantwortet: Wähle bei jeder Karte ein Fach.
+            grenzfall: Gut unterschieden. Diese Karten waren knifflig.
+        examples:
+          accepted:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "a2": "direkt",
+                    "g1-1": "direkt",
+                    "dk4": "direkt",
+                    "sa1": "direkt",
+                    "ik3": "indirekt",
+                    "g0-0": "direkt",
+                  },
+              },
+            ]
+          rejected:
+            [
+              {
+                seed: 1,
+                answer:
+                  {
+                    "dk4": "indirekt",
+                    "g3-1": "indirekt",
+                    "g0-1": "direkt",
+                    "dk2": "direkt",
+                    "g1-1": "direkt",
+                    "ik2": "indirekt",
+                  },
+              },
+            ]
+      - type: single-choice
+        id: indirekt-finden
+        text: Welcher Satz über Ben charakterisiert ihn indirekt?
+        options:
+          - text: Ben ist ein großzügiger Junge.
+            correct: false
+            info: Das Wort „großzügig“ steht da. Der Erzähler sagt, wie Ben ist.
+          - text: "„Ben ist vielleicht ein Geizhals“, schimpfte Tara."
+            correct: false
+            info: Hier nennt eine Figur mit „Geizhals“ die Eigenschaft.
+          - text: Ben legte sein Taschengeld in die Dose mit der Aufschrift Tierheim.
+            correct: true
+            info: Du siehst nur, was er tut. Auf die Eigenschaft schließt du selbst.
+          - text: Seine Freunde nannten Ben den hilfsbereitesten Jungen der Straße.
+            correct: false
+            info: Das Wort „hilfsbereit“ steht da, auch wenn Freunde es sagen.
+        explanation: Indirekt ist nur ein Satz, in dem kein Wort für die Eigenschaft steht.
+      - type: text
+        text: Jetzt umgekehrt. Die Sätze zeigen nur. Welche Eigenschaft schließt du daraus?
+      - type: matching
+        id: tun-eigenschaft
+        text: Ordne jedem Verhalten die passende Eigenschaft zu.
+        pairs:
+          - left: "Sie schraubt das alte Radio auf, um zu sehen, wie es klingt."
+            right: neugierig
+          - left: "Er bindet seinem Bruder zum fünften Mal den Schuh und lächelt."
+            right: geduldig
+          - left: "Sie verschenkt die letzte Eintrittskarte an das Kind hinter ihr."
+            right: großzügig
+          - left: "Er sucht seine Brille, die auf seiner Stirn sitzt."
+            right: zerstreut
+        distractors: [ehrgeizig, sparsam]
+        explanation: Die Eigenschaft steht in keinem Satz. Du erschließt sie aus dem, was die Figur tut.
+      - type: multiple-choice
+        id: welche-indirekt
+        text: In welchen Sätzen über Frau Kurz steht kein Wort für eine Eigenschaft? Kreuze alle an.
+        options:
+          - text: Frau Kurz prüfte am Abend jedes Fenster zweimal.
+            correct: true
+            info: Nur ein Verhalten. Die Eigenschaft schließt du.
+          - text: "„Sie sind aber misstrauisch“, sagte der Postbote zu Frau Kurz."
+            correct: false
+            info: Der Postbote nennt „misstrauisch“, also direkt.
+          - text: "„Ich bin eben vorsichtig“, sagte Frau Kurz."
+            correct: false
+            info: "Sie sagt selbst, wie sie ist. Das Wort „vorsichtig“ steht da, also direkt."
+          - text: Der Nachbar nennt Frau Kurz eine freundliche Frau.
+            correct: false
+            info: Das Wort „freundlich“ steht da, also direkt.
+        explanation: Indirekt ist ein Satz, in dem sie nur handelt oder redet, ohne eine Eigenschaft zu nennen.

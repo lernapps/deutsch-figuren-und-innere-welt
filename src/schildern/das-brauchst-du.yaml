@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: deutsch/spannend-erzaehlen
+recapTitles:
+  deutsch/spannend-erzaehlen: Spannend erzählen
+scope: Wiederholung zum lebendigen Erzählen mit treffenden Wörtern. Hier wird nichts Neues geübt.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann eine Geschichte mit Spannungsbogen, wörtlicher Rede und treffenden Wörtern lebendig erzählen.
+
+      Für dieses Kapitel brauchst du vor allem die **treffenden Wörter**. „Er ging zur Tür“ sagt wenig. „Er tappte zur Tür“ zeigt, wie er geht.
+  - type: self-test
+    question: In welchem Satz steht das treffendste Verb für jemanden, der Angst hat und nicht gehört werden will?
+    options:
+      - { text: Ida geht über den Flur., correct: false, info: "„Geht“ sagt nicht, wie Ida sich bewegt." }
+      - { text: Ida huscht über den Flur., correct: true, info: "„Huscht“ heißt schnell und leise." }
+      - {
+          text: Ida trampelt über den Flur.,
+          correct: false,
+          info: "„Trampeln“ ist laut. Das passt nicht zu jemandem, der nicht gehört werden will.",
+        }
+      - {
+          text: Ida macht sich über den Flur.,
+          correct: false,
+          info: "„Sich machen“ zeigt keine Bewegung, die man sehen oder hören kann.",
+        }

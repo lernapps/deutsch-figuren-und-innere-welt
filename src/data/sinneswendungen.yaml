@@ -1,0 +1,216 @@
+# Sinneswendungen für das Sinnesrad (Kapitel Schildern). Für diese App geschrieben (CC BY 4.0). Jede Wendung spricht
+# genau die genannten Sinne an; bei zwei Sinnen gilt jeder von beiden. „wort“ ist das Wort, das den Sinn trägt.
+- id: "laterne"
+  text: "die Straßenlaterne flackert"
+  sinne:
+    - { sinn: "sehen", wort: "flackert" }
+- id: "pfuetze"
+  text: "die Pfütze glitzert in der Sonne"
+  sinne:
+    - { sinn: "sehen", wort: "glitzert" }
+- id: "nebel"
+  text: "grauer Nebel liegt über dem Feld"
+  sinne:
+    - { sinn: "sehen", wort: "grauer" }
+- id: "konfetti"
+  text: "buntes Konfetti wirbelt durch die Luft"
+  sinne:
+    - { sinn: "sehen", wort: "buntes" }
+- id: "schatten"
+  text: "ein langer Schatten fällt auf die Wand"
+  sinne:
+    - { sinn: "sehen", wort: "Schatten" }
+- id: "fahne"
+  text: "die rote Fahne leuchtet vor dem blauen Himmel"
+  sinne:
+    - { sinn: "sehen", wort: "leuchtet" }
+- id: "anzeige"
+  text: "die Ziffern an der Anzeige blinken"
+  sinne:
+    - { sinn: "sehen", wort: "blinken" }
+- id: "feuer"
+  text: "das Feuer im Ofen knistert"
+  sinne:
+    - { sinn: "hören", wort: "knistert" }
+- id: "treppe"
+  text: "die alte Treppe knarrt"
+  sinne:
+    - { sinn: "hören", wort: "knarrt" }
+- id: "regen"
+  text: "der Regen trommelt aufs Dach"
+  sinne:
+    - { sinn: "hören", wort: "trommelt" }
+- id: "schluessel"
+  text: "ein Schlüsselbund klimpert im Flur"
+  sinne:
+    - { sinn: "hören", wort: "klimpert" }
+- id: "fluestern"
+  text: "hinter dir flüstert jemand"
+  sinne:
+    - { sinn: "hören", wort: "flüstert" }
+- id: "publikum"
+  text: "das Publikum murmelt"
+  sinne:
+    - { sinn: "hören", wort: "murmelt" }
+- id: "tuer"
+  text: "die Tür der Turnhalle quietscht"
+  sinne:
+    - { sinn: "hören", wort: "quietscht" }
+- id: "wind"
+  text: "der Wind pfeift um die Ecke"
+  sinne:
+    - { sinn: "hören", wort: "pfeift" }
+- id: "zimt"
+  text: "es duftet nach Zimt"
+  sinne:
+    - { sinn: "riechen", wort: "duftet" }
+- id: "koffer"
+  text: "aus dem alten Koffer kommt muffige Luft"
+  sinne:
+    - { sinn: "riechen", wort: "muffige" }
+- id: "chlor"
+  text: "im Schwimmbad hängt Chlorgeruch"
+  sinne:
+    - { sinn: "riechen", wort: "Chlorgeruch" }
+- id: "hund"
+  text: "es mieft nach nassem Hund"
+  sinne:
+    - { sinn: "riechen", wort: "mieft" }
+- id: "parfum"
+  text: "im Aufzug hängt noch eine Wolke Parfüm"
+  sinne:
+    - { sinn: "riechen", wort: "Parfüm" }
+- id: "gras"
+  text: "das frisch gemähte Gras duftet"
+  sinne:
+    - { sinn: "riechen", wort: "duftet" }
+- id: "saft"
+  text: "der Zitronensaft ist furchtbar sauer"
+  sinne:
+    - { sinn: "schmecken", wort: "sauer" }
+- id: "suppe"
+  text: "die Suppe ist versalzen"
+  sinne:
+    - { sinn: "schmecken", wort: "versalzen" }
+- id: "erdbeere"
+  text: "zuckersüßer Erdbeersaft"
+  sinne:
+    - { sinn: "schmecken", wort: "zuckersüßer" }
+- id: "tee"
+  text: "der Kräutertee ist bitter"
+  sinne:
+    - { sinn: "schmecken", wort: "bitter" }
+- id: "meer"
+  text: "salziges Meerwasser liegt dir auf der Zunge"
+  sinne:
+    - { sinn: "schmecken", wort: "salziges" }
+- id: "radieschen"
+  text: "das Radieschen schmeckt scharf"
+  sinne:
+    - { sinn: "schmecken", wort: "schmeckt scharf" }
+- id: "pulli"
+  text: "der Pulli kratzt am Hals"
+  sinne:
+    - { sinn: "fühlen", wort: "kratzt" }
+- id: "finger"
+  text: "deine Finger sind eiskalt"
+  sinne:
+    - { sinn: "fühlen", wort: "eiskalt" }
+- id: "stein"
+  text: "ein Steinchen drückt im Schuh"
+  sinne:
+    - { sinn: "fühlen", wort: "drückt" }
+- id: "haende"
+  text: "deine Hände sind ganz klebrig"
+  sinne:
+    - { sinn: "fühlen", wort: "klebrig" }
+- id: "sonne"
+  text: "die Sonne wärmt deinen Nacken"
+  sinne:
+    - { sinn: "fühlen", wort: "wärmt" }
+- id: "teppich"
+  text: "der raue Teppich pikt an den nackten Füßen"
+  sinne:
+    - { sinn: "fühlen", wort: "pikt" }
+- id: "arme"
+  text: "auf deinen Armen kribbelt es"
+  sinne:
+    - { sinn: "fühlen", wort: "kribbelt" }
+- id: "kakao"
+  text: "der Kakao dampft und duftet"
+  sinne:
+    - { sinn: "sehen", wort: "dampft" }
+    - { sinn: "riechen", wort: "duftet" }
+- id: "glocke"
+  text: "die goldene Glocke läutet"
+  sinne:
+    - { sinn: "sehen", wort: "goldene" }
+    - { sinn: "hören", wort: "läutet" }
+- id: "zwiebel"
+  text: "in der Pfanne zischt es und riecht nach Zwiebeln"
+  sinne:
+    - { sinn: "hören", wort: "zischt" }
+    - { sinn: "riechen", wort: "riecht" }
+- id: "lagerfeuer"
+  text: "das Lagerfeuer knackt und wärmt deine Knie"
+  sinne:
+    - { sinn: "hören", wort: "knackt" }
+    - { sinn: "fühlen", wort: "wärmt" }
+- id: "decke"
+  text: "eine weiße, flauschige Decke"
+  sinne:
+    - { sinn: "sehen", wort: "weiße" }
+    - { sinn: "fühlen", wort: "flauschige" }
+- id: "gummibaer"
+  text: "ein knallgrüner, saurer Gummibär"
+  sinne:
+    - { sinn: "sehen", wort: "knallgrüner" }
+    - { sinn: "schmecken", wort: "saurer" }
+- id: "pudding"
+  text: "der Pudding singt laut ein Lied"
+  absurd: true
+  sinne:
+    - { sinn: "hören", wort: "singt" }
+- id: "kuh"
+  text: "eine lila Kuh sitzt im Klassenzimmer"
+  absurd: true
+  sinne:
+    - { sinn: "sehen", wort: "lila" }
+- id: "aufgaben"
+  text: "die Hausaufgaben duften nach Erdbeeren"
+  absurd: true
+  sinne:
+    - { sinn: "riechen", wort: "duften" }
+- id: "mond"
+  text: "der Mond schmeckt salzig"
+  absurd: true
+  sinne:
+    - { sinn: "schmecken", wort: "schmeckt salzig" }
+- id: "socke"
+  text: "deine Socke niest laut"
+  absurd: true
+  sinne:
+    - { sinn: "hören", wort: "niest" }
+- id: "sofa"
+  text: "das Sofa kitzelt dich am Bauch"
+  absurd: true
+  sinne:
+    - { sinn: "fühlen", wort: "kitzelt" }
+- id: "pinguin"
+  text: "ein Pinguin trägt einen rosa Bademantel"
+  absurd: true
+  sinne:
+    - { sinn: "sehen", wort: "rosa" }
+- id: "toaster"
+  text: "der Toaster schnurrt zufrieden"
+  absurd: true
+  sinne:
+    - { sinn: "hören", wort: "schnurrt" }
+- id: "suppedampf"
+  text: "die Suppe dampft"
+  sinne:
+    - { sinn: "sehen", wort: "dampft" }
+- id: "kuchenwarm"
+  text: "der Kuchen ist noch warm"
+  sinne:
+    - { sinn: "fühlen", wort: "warm" }
