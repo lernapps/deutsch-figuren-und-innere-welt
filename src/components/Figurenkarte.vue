@@ -13,7 +13,7 @@ import { figurVon, generate, type Answer } from "./Figurenkarte.ts";
 import { fuellen } from "./Zufall.ts";
 
 const props = defineProps<{
-  modus: "felder" | "eigenschaft" | "urteil";
+  modus: "felder" | "eigenschaft" | "urteil" | "innen";
   /** Die Figuren (Daten). */
   figuren: {
     /** @verbatim */

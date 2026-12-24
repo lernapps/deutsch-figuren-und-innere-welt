@@ -41,7 +41,7 @@
       adressat: deine Zuhörerinnen und Zuhörer
       schreibform: Innerer Monolog
   karten:
-    - { id: mo-k1, text: "Ich lege fest, in welchem Augenblick der Geschichte die Figur denkt.", stationen: [1] }
+    - { id: mo-k1, text: "Ich lege fest, in welchem Augenblick der Geschichte die Figur denkt.", stationen: [1, 2] }
     - { id: mo-k2, text: "Ich notiere Gedanken, Gefühle und Ziele auf der Rückseite der Karte.", stationen: [2] }
     - { id: mo-k3, text: "Ich überlege, was die Figur in diesem Augenblick noch nicht wissen kann.", stationen: [2] }
     - { id: mo-k4, text: "Ich lasse die Figur in der Ich-Form mit sich selbst sprechen.", stationen: [3] }

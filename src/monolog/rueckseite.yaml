@@ -88,8 +88,9 @@ blocks:
         text: Fülle jetzt die Rückseite für Jule. Tippe ein Kärtchen an und dann ein Feld.
       - type: vue-component
         id: jule-rueckseite
-        component: FigurenkarteInnen
+        component: Figurenkarte
         props:
+          modus: innen
           figuren: { data: monolog-figuren }
           anzahl: 6
           texte:
@@ -106,6 +107,7 @@ blocks:
             gelegt: "„{karte}“ liegt jetzt bei {ziel}."
             zurueck: "„{karte}“ liegt wieder unten."
             falschFeld: "Schau noch einmal auf dieses Kärtchen: „{stelle}“ {grund}"
+            falschEigenschaft: "{grund}"
             unbeantwortet: Lege erst jedes Kärtchen in ein Feld.
         examples:
           accepted:
