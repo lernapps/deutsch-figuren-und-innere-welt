@@ -1,8 +1,8 @@
 # Die Merkmale
 
-Merkmale des inneren Monologs: Ich-Form, Präsens für das, was gerade geschieht (Rückblicke dürfen in der
-Vergangenheit stehen), kein Redebegleitsatz, sprunghafte Gedanken mit Fragen an sich selbst, Ausrufen und
-abgebrochenen Sätzen. Nicht hier: Erzähler und Erzählperspektive als Mittel.
+Zum inneren Monolog gehören Ich-Form, Präsens für das, was gerade geschieht (Rückblicke dürfen in der Vergangenheit
+stehen), kein Redebegleitsatz und Gedanken und Gefühle statt einer Aufzählung von Handlungen. Sprunghafte Gedanken,
+Fragen, Ausrufe und abgebrochene Sätze sind typisch, aber nicht Pflicht. Nicht hier: Erzähler und Erzählperspektive.
 
 ## Gehört nicht dazu
 

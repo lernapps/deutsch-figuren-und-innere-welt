@@ -43,17 +43,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Eine eigene Aussage über eine Figur aufschreiben und mit Zitat und Zeilenangabe belegen.
 
-### So schreibst du einen Beleg
+Du kannst Stellen suchen und prüfen. In einer Klassenarbeit oder wenn du jemandem widersprichst, musst du den Beleg
+aber selbst aufschreiben, und zwar so, dass niemand raten muss, was du meinst.
 
-Ich kann eine eigene Aussage mit Zitat und Zeilenangabe aufschreiben.
-
-Ein Beleg im Satz hat drei Teile: deine **Aussage**, das **Zitat** in Anführungszeichen und die **Zeile** in Klammern. Zum Beispiel: Nele bereitet den Auftritt mit vor, denn neben Tim „ordnete Nele die Kostüme“ (Z. 3).
-
-Das Zitat schreibst du genau so ab, wie es im Text steht. Hier übst du das Zitat. Später darfst du eine Stelle auch mit eigenen Worten wiedergeben, dann schreibst du (vgl. Z. …).
+### Welcher Satz lässt sich nachprüfen?
 
 - Aufgabe `schreibweise` (unten)
 
-### Text und dein Beleg
+### Aussage, Zitat, Zeile
+
+Der richtige Satz hat drei Teile: deine **Aussage** („Tim ist unruhig“), das **Zitat** in Anführungszeichen und die
+**Zeile** in Klammern. Die Anführungszeichen sagen: Genau so steht es da. Deshalb änderst du im Zitat kein Wort,
+auch nicht, wenn dir ein anderes besser gefällt. Gibst du eine Stelle mit eigenen Worten wieder, lässt du sie
+weg und schreibst (vgl. Z. …). Der Satzpunkt steht nach der Klammer.
+
+**Merke: In Anführungszeichen steht nur, was genau so im Text steht.**
+
+### Deine Antwort an Mika
 
 Interaktiv: Im Gang hinter der Bühne war es eng und warm. Tim saß auf einer Kiste und knetete seine Mütze. Neben ihm ordnete Nele die Kostüme. „Gleich sind wir dran“, sagte sie leise. Tim nickte, aber er sah nicht hoch. Seit drei Wochen übten sie das Stück jeden Tag. Tim kannte seinen ganzen Text auswendig. Trotzdem flüsterte er ihn jetzt noch einmal. Bei der dritten Zeile stockte er. Nele legte ihm die Hand auf die Schulter. „Du kannst das doch“, sagte sie. „Und wenn ich es vergesse?“, fragte Tim. Nele zog einen Zettel aus der Tasche. Darauf stand in großen Buchstaben sein erster Satz. Herr Yilmaz öffnete die Tür zum Saal einen Spalt. Draußen klatschten die Eltern schon. Tim stand auf, steckte die Mütze in die Tasche und atmete dreimal tief ein. Dann trat er als Erster auf die Bühne.
 
@@ -61,7 +67,7 @@ Interaktiv: Im Gang hinter der Bühne war es eng und warm. Tim saß auf einer Ki
 
 ### Aufgabe schreibweise
 
-- Aufgabe: Welcher Satz belegt richtig?
+- Aufgabe: Vier Kinder wollen dasselbe über Tim aus „Vor dem Auftritt“ sagen. Bei welchem Satz findest du die Stelle sofort und siehst, welche Wörter aus der Geschichte stammen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Tim ist unruhig, denn er knetet seine Mütze (Z. 2). – Hier fehlt das Zitat. Ohne Anführungszeichen sieht man nicht, was aus dem Text stammt.
@@ -74,13 +80,13 @@ Interaktiv: Im Gang hinter der Bühne war es eng und warm. Tim saß auf einer Ki
 
 ### Aufgabe eigener-beleg
 
-- Aufgabe: Wie geht es Tim am Ende? Schreib eine Aussage darüber und belege sie mit einem Zitat aus den Zeilen 15 bis 19. Ein Satz oder zwei.
+- Aufgabe: Nach der Aufführung schreibt Mika in den Chat der Theatergruppe (ausgedacht): „Nele war total genervt von Tim. Die wollte nur, dass er endlich aufhört zu jammern.“ Du hast die Geschichte gelesen und siehst das anders. Antworte Mika in drei bis vier Sätzen und zeig an zwei Stellen, warum.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Aussage sagt etwas über Tim, das die Stelle zeigt. Quelle: [/belege/zeile-waehlen/#einstieg](../../../belege/zeile-waehlen/#einstieg)
-  - P2 (Inhalt) Das Zitat steht genau so im Text und in Anführungszeichen. Quelle: [/belege/selbst-belegen/#einstieg](../../../belege/selbst-belegen/#einstieg)
-  - P3 (Inhalt) Die Zeilenangabe stimmt und steht in Klammern hinter dem Zitat. Quelle: [/belege/zeile-waehlen/#beispiel](../../../belege/zeile-waehlen/#beispiel)
-  - P4 (Form) Ein ganzer Satz mit Begründung (denn …, weil …, das sieht man daran, dass …).
-- Musterantwort: Zum Beispiel: Tim nimmt sich zusammen, denn er „atmete dreimal tief ein“ (Z. 18). Oder: Tim traut sich nun, denn „Dann trat er als Erster auf die Bühne“ (Z. 19).
+  - P1 (Inhalt) Ich sage, dass nirgends steht, Nele sei genervt oder wolle, dass Tim aufhört. Quelle: [/belege/zeile-waehlen/#einstieg](../../../belege/zeile-waehlen/#einstieg)
+  - P2 (Inhalt) Ich nenne zwei Dinge, die Nele für Tim tut, zum Beispiel die Hand auf der Schulter, „Du kannst das doch“ oder den Zettel mit seinem ersten Satz. Quelle: [/belege/belege-pruefen/#einstieg](../../../belege/belege-pruefen/#einstieg)
+  - P3 (Inhalt) Ich sage dazu, was diese Stellen zeigen: Nele will Tim helfen und ihm Mut machen. Quelle: [/belege/belege-pruefen/#einstieg](../../../belege/belege-pruefen/#einstieg)
+  - P4 (Form) Meine Zitate stehen genau so im Text, in Anführungszeichen und mit Zeile in Klammern.
+- Musterantwort: Das stimmt nicht, Mika. Nirgends steht, dass Nele genervt ist. Sie will ihm helfen: Als er stockt, legt sie ihm „die Hand auf die Schulter“ (Z. 10) und sagt: „Du kannst das doch“ (Z. 11). Außerdem zieht sie einen Zettel hervor, auf dem „sein erster Satz“ steht (Z. 14). Sie macht ihm also Mut.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#eigener-beleg](../?via=tutor#eigener-beleg)

@@ -43,33 +43,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Einen inneren Monolog von einem Bericht und von wörtlicher Rede unterscheiden.
 
+Bisher hast du Figuren von außen untersucht: was sie tun, wie sie sind, zu wem sie stehen. Was in ihnen vorgeht,
+erzählt eine Geschichte oft nicht. Wenn du es selbst zeigen willst, etwa bei einer Lesung oder einem Theaterstück,
+brauchst du eine Art zu schreiben, die wie Denken klingt.
+
 ### Wer hört das?
 
-Ich kann erkennen, ob ein Text ein **innerer Monolog**, ein **Bericht** oder **wörtliche Rede** ist.
+- Aufgabe `wer-hoert` (unten)
 
-Im inneren Monolog spricht eine Figur **stumm mit sich selbst**. Du liest ihre Gedanken so, wie sie kommen. Niemand hört sie.
+### Gedanken, Bericht, Rede
 
 - **Innerer Monolog**: Die Gedanken und Gefühle einer Figur, so wie sie ihr gerade durch den Kopf gehen, in der Ich-Form.
 
-Ein Augenblick, dreimal erzählt. Woran erkennst du, was was ist?:
-- So steht es da | Das ist es
-- Der Bus ist weg. Was mache ich jetzt? Zu Fuß? Niemals! | **Innerer Monolog:** Die Figur denkt still, „ich“, jetzt.
-- Finn sah den Bus wegfahren und überlegte, ob er laufen sollte. | **Bericht:** Jemand erzählt über Finn.
-- „Der Bus ist weg!“, rief Finn. | **Wörtliche Rede:** Finn sagt es laut. Anführungszeichen und „rief Finn“.
+Im ersten Text liest du, was Finn durch den Kopf geht, so wie es kommt: Das ist ein **innerer Monolog**. Der zweite
+Text ist ein **Bericht**, denn jemand erzählt von außen, was Finn tat und überlegte. Der dritte ist **wörtliche
+Rede**: Finn sagt es laut, und Anführungszeichen und „rief Finn“ zeigen das. Das Wort „ich“ allein entscheidet nicht.
+„Ich ging nach Hause und dachte an den Test“ erzählt hinterher, was geschah, und ist deshalb ein Bericht. Ein
+Monolog darf auch kurz zurückschauen („Gestern war noch alles gut“), solange die Figur **jetzt** darüber nachdenkt.
 
-### Die Probe
+**Merke: Frag, ob jemand die Worte hört, ob jemand erzählt oder ob die Figur gerade für sich denkt.**
 
-**Beispiel: Drei Fragen**
-
-1. Hört jemand die Worte? Dann ist es **wörtliche Rede**.
-2. Erzählt jemand, was geschah, oft in der Vergangenheit? Dann ist es ein **Bericht**.
-3. Denkt die Figur gerade jetzt für sich, mit „ich“? Dann ist es ein **innerer Monolog**.
-
-**Typischer Fehler:** „Ich ging nach Hause und dachte an den Test.“ Das ist trotz „ich“ ein **Bericht**. Die Figur erzählt hinterher, was geschah. Im Monolog stünde etwa: „Morgen der Test. Und ich habe nichts gelernt!“
-
-Ein Monolog darf auch kurz zurückschauen („Gestern war noch alles gut“), solange die Figur **jetzt** darüber nachdenkt.
-
-### Übung
+### Jetzt unterscheidest du
 
 - Aufgabe `ich-reicht` (unten)
 
@@ -80,6 +74,18 @@ Lege jede Karte in ihr Fach. Die Probe mit den drei Fragen hilft.
 - Aufgabe `regen-monolog` (unten)
 
 - Aufgabe `zwei-monologe` (unten)
+
+### Aufgabe wer-hoert
+
+- Aufgabe: Dreimal derselbe Augenblick. Welchen Text hört niemand außer der Figur selbst, weil sie ihn gerade denkt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der Bus ist weg. Was mache ich jetzt? Zu Fuß? Niemals! – Die Figur fragt und antwortet sich selbst, gerade jetzt.
+  - ✗ Finn sah den Bus wegfahren und überlegte, ob er laufen sollte. – Hier erzählt jemand über Finn.
+  - ✗ „Der Bus ist weg!“, rief Finn. – Das ruft Finn laut, andere können es hören.
+- Lösung: Der Bus ist weg. Was mache ich jetzt? Zu Fuß? Niemals!
+- Erklärung: Nur im ersten Text liest du die Gedanken selbst.
+- Link: [../?via=tutor#wer-hoert](../?via=tutor#wer-hoert)
 
 ### Aufgabe ich-reicht
 

@@ -45,6 +45,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Die Figurenkarte mit ihren vier Feldern zur Wiederholung.
 
+In diesem Kapitel zeigst du, wie die Figuren einer Geschichte zueinander stehen, etwa wenn du jemandem erklärst,
+warum zwei sich streiten. Dafür brauchst du die Figurenkarte.
+
 Kannst du das schon? Ich kann beschreiben, wie eine Figur ist, was sie fühlt und warum sie so handelt.
 
 Dabei hilft dir die **Figurenkarte** mit vier Feldern. In diesem Kapitel nimmst du das Feld **Beziehungen** genauer in den Blick.

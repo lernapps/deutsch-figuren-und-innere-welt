@@ -45,6 +45,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz wiederholt, was du vor den Textbelegen kannst.
 
+In diesem Kapitel geht es darum, eine Meinung über eine Geschichte so zu stützen, dass andere sie nachprüfen können,
+zum Beispiel wenn ihr euch nach dem Lesen uneinig seid. Dafür musst du zuerst wissen, was in einem Text das Wichtige ist.
+
 Kannst du das schon? Ich kann nach dem Lesen die wichtigsten Aussagen eines Textes in eigenen Worten wiedergeben.
 
 So geht es: Lies den Text einmal ganz. Frag dann bei jedem Absatz: **Wer tut was, und warum ist das wichtig?** Antworte mit eigenen Worten. Einzelheiten lässt du weg.

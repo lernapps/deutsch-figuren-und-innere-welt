@@ -41,43 +41,32 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Die Rückseite der Karte“
 
-Vor dem Schreiben sammeln: was die Figur denkt, fühlt und sich jetzt vornimmt.
+Vor dem Schreiben sammeln, was die Figur denkt, fühlt und sich vornimmt.
 
-### Was geht in ihr vor?
+Du weißt, wie ein Monolog klingt. Aber was soll die Figur denken? Wer gleich losschreibt, erfindet leicht Dinge, die
+die Figur gar nicht wissen kann, und dann glaubt ihr niemand mehr. Deshalb sammelst du zuerst.
 
-Ich kann zu einer Leerstelle sammeln, was eine Figur denkt, fühlt und sich vornimmt.
+### Was kann Ole nicht wissen?
 
-Von der Figurenkarte kennst du die Vorderseite: Aussehen, Eigenschaften, Wünsche, Beziehungen. Die **Rückseite** zeigt die innere Welt:
+Lies (ausgedacht): *Alle stellten ihre Päckchen auf den Tisch. Ole griff in seinen Rucksack. Der Rucksack war leer.*
 
-Welche Frage gehört zu welchem Feld?:
-- Feld | Frage
-- **Gedanken** | Was denkt sie?
-- **Gefühle** | Was fühlt sie?
-- **Ziele** | Was nimmt sie sich jetzt vor?
+- Aufgabe `ole-wissen` (unten)
 
-**Merke: Ziel oder Wunsch?**
+### Die Rückseite der Karte
 
-Ein **Ziel** ist ein Plan für jetzt: „Ich will das Heft zurücklegen.“ Es steht auf der Rückseite.
+Auf der Vorderseite der Figurenkarte steht, was man an einer Figur sieht und wie sie ist. Zum Sammeln für einen
+Monolog drehst du sie um: Auf die **Rückseite** kommen **Gedanken** (was die Figur denkt), **Gefühle** (was sie
+fühlt) und **Ziele** (was sie sich jetzt vornimmt). Ein Ziel ist zwar auch ein Gedanke. Du legst es aber zu den
+Zielen, wenn es ein Plan für gleich ist: „Ich schaue auf der Treppe nach.“ Ein **Wunsch** wie „Ich wäre gern
+ordentlicher“ sagt nicht, was Ole gleich tut, und gehört deshalb auf die Vorderseite.
 
-Ein **Wunsch** ist allgemein: „Ich wünschte, ich wäre mutiger.“ Er sagt nicht, was die Figur gleich tut. Wünsche stehen auf der Vorderseite.
-
-### Was weiß die Figur?
-
-**Beispiel: Ole und das Geschenk**
-
-Text: „Alle stellten ihre Päckchen auf den Tisch. Ole griff in seinen Rucksack. Der Rucksack war leer.“
-
-**Passt:** Gedanke: Das Päckchen liegt noch auf der Treppe. Gefühl: Mir wird ganz heiß. Ziel: Ich sage Alma, dass ich das Geschenk morgen bringe.
-
-**Passt nicht:** Gedanke: Morgen bringt Papa das Geschenk vorbei. Davon kann Ole an dieser Stelle nichts wissen.
+**Merke: Sammle nur, was die Figur in diesem Augenblick wissen, fühlen oder vorhaben kann.**
 
 ### Die Szene: Das Skizzenheft
 
 Lies die Geschichte. Sie bricht ab, bevor Kemal hereinkommt. Was in Jule in diesem Augenblick vorgeht, erzählt sie nicht: Das ist die Leerstelle.
 
 Interaktiv: Nach dem Training war die Umkleide fast leer. Nur Jule band noch ihre Schuhe. Auf der Bank neben ihr lag Kemals Tasche. Ein blaues Heft war herausgerutscht. Jule hob es auf, und es klappte von allein auf. Auf der Seite sprang ein Mädchen nach einem Ball. Es hatte Jules Zopf und Jules Stirnband. Darunter stand: „So will ich auch einmal springen.“ Jule wurde heiß im Gesicht. Kemal zeigte niemandem, was er zeichnete. Das wusste die ganze Mannschaft. Gestern erst hatte er das Heft schnell weggezogen, als der Trainer einen Blick darauf werfen wollte. Da quietschte die Tür zur Turnhalle. „Jule, bist du noch da?“, rief Kemal. Seine Schritte kamen näher. Jule stand mit dem offenen Heft in der Hand da.
-
-### Übung
 
 - Aufgabe `ziel-oder-wunsch` (unten)
 
@@ -88,6 +77,19 @@ Fülle jetzt die Rückseite für Jule. Tippe ein Kärtchen an und dann ein Feld.
 - Aufgabe `jule-wissen` (unten)
 
 - Aufgabe `wunsch-auf-rueckseite` (unten)
+
+### Aufgabe ole-wissen
+
+- Aufgabe: Welcher Gedanke passt nicht zu Ole in diesem Augenblick?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Hab ich es auf der Treppe stehen lassen? – Das kann er vermuten.
+  - ✗ Alle schauen gleich zu mir. – Das kann er befürchten.
+  - ✓ Morgen bringt Papa das Päckchen vorbei. – Davon steht nichts da, und Ole kann es gerade nicht wissen.
+  - ✗ Mir wird ganz heiß. – So kann man sich in diesem Augenblick fühlen.
+- Lösung: Morgen bringt Papa das Päckchen vorbei.
+- Erklärung: Gedanken dürfen erfunden sein, müssen aber zu dem passen, was die Figur jetzt wissen oder vermuten kann.
+- Link: [../?via=tutor#ole-wissen](../?via=tutor#ole-wissen)
 
 ### Aufgabe ziel-oder-wunsch
 
@@ -173,8 +175,7 @@ Fülle jetzt die Rückseite für Jule. Tippe ein Kärtchen an und dann ein Feld.
   - Nr. 59: Die Tür quietscht. Was geht in Jule vor? - „Ich frage ihn gleich, ob wir zusammen Sprünge üben.“ - „Ich schäme mich richtig.“ - „Ich halte ihm das Heft hin und verstecke nichts.“ - „Ich sage ihm sofort, dass ich die Zeichnung gesehen habe.“ - „Ich bin so erschrocken, dass meine Hände zittern.“ - „Das Mädchen auf der Zeichnung, das bin ja ich!“ → Lösung: - „Ich frage ihn gleich, ob wir zusammen Sprünge üben.“ → Ziele - „Ich schäme mich richtig.“ → Gefühle - „Ich halte ihm das Heft hin und verstecke nichts.“ → Ziele - „Ich sage ihm sofort, dass ich die Zeichnung gesehen habe.“ → Ziele - „Ich bin so erschrocken, dass meine Hände zittern.“ → Gefühle - „Das Mädchen auf der Zeichnung, das bin ja ich!“ → Gedanken
   - Nr. 60: Die Tür quietscht. Was geht in Jule vor? - „Ich freue mich und bin ganz verlegen.“ - „Sonst darf doch niemand seine Bilder sehen.“ - „Ich bin so erschrocken, dass meine Hände zittern.“ - „Ich sage ihm sofort, dass ich die Zeichnung gesehen habe.“ - „Das Mädchen auf der Zeichnung, das bin ja ich!“ - „Ich halte ihm das Heft hin und verstecke nichts.“ → Lösung: - „Ich freue mich und bin ganz verlegen.“ → Gefühle - „Sonst darf doch niemand seine Bilder sehen.“ → Gedanken - „Ich bin so erschrocken, dass meine Hände zittern.“ → Gefühle - „Ich sage ihm sofort, dass ich die Zeichnung gesehen habe.“ → Ziele - „Das Mädchen auf der Zeichnung, das bin ja ich!“ → Gedanken - „Ich halte ihm das Heft hin und verstecke nichts.“ → Ziele
   - Nr. 61: Die Tür quietscht. Was geht in Jule vor? - „Ich bin so erschrocken, dass meine Hände zittern.“ - „Sonst darf doch niemand seine Bilder sehen.“ - „Was, wenn er gleich sieht, dass das Heft offen ist?“ - „Ich frage ihn gleich, ob wir zusammen Sprünge üben.“ - „Das Mädchen auf der Zeichnung, das bin ja ich!“ - „Ich schäme mich richtig.“ → Lösung: - „Ich bin so erschrocken, dass meine Hände zittern.“ → Gefühle - „Sonst darf doch niemand seine Bilder sehen.“ → Gedanken - „Was, wenn er gleich sieht, dass das Heft offen ist?“ → Gedanken - „Ich frage ihn gleich, ob wir zusammen Sprünge üben.“ → Ziele - „Das Mädchen auf der Zeichnung, das bin ja ich!“ → Gedanken - „Ich schäme mich richtig.“ → Gefühle
-  - Nr. 62: Die Tür quietscht. Was geht in Jule vor? - „Ich bin so erschrocken, dass meine Hände zittern.“ - „Ich halte ihm das Heft hin und verstecke nichts.“ - „Das Mädchen auf der Zeichnung, das bin ja ich!“ - „Ich sage ihm sofort, dass ich die Zeichnung gesehen habe.“ - „Ich schäme mich richtig.“ - „Ich freue mich und bin ganz verlegen.“ → Lösung: - „Ich bin so erschrocken, dass meine Hände zittern.“ → Gefühle - „Ich halte ihm das Heft hin und verstecke nichts.“ → Ziele - „Das Mädchen auf der Zeichnung, das bin ja ich!“ → Gedanken - „Ich sage ihm sofort, dass ich die Zeichnung gesehen habe.“ → Ziele - „Ich schäme mich richtig.“ → Gefühle - „Ich freue mich und bin ganz verlegen.“ → Gefühle
-- Hier stehen die Nummern 1 bis 62 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 61 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe jule-wissen
 

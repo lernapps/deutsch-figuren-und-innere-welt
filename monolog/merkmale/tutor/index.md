@@ -41,34 +41,34 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Die Merkmale“
 
-Ich-Form, Präsens, Fragen, Ausrufe, abgebrochene Sätze: woran du einen inneren Monolog erkennst.
+Woran man einen inneren Monolog erkennt: was dazugehört und was oft vorkommt.
 
-### So klingen Gedanken
+Du erkennst einen inneren Monolog. Sobald du selbst einen schreibst, etwa für eine Lesung, soll dein Publikum merken,
+dass da jemand denkt und nicht erzählt. Dafür musst du wissen, woran man das merkt.
 
-Ich kann die Merkmale eines inneren Monologs im Text finden.
+### Wo merkst du, was Nele denkt?
 
-Gedanken kommen nicht schön der Reihe nach. Sie springen. Deshalb hat ein innerer Monolog diese Merkmale:
+Nele hat ihre Fahrkarte verloren. Zwei Entwürfe (ausgedacht):
 
-Woran erkennst du einen inneren Monolog?:
-- Merkmal | So sieht es aus
-- **Ich-Form** | Die Figur sagt „ich“ zu sich. Andere dürfen „er“ oder „sie“ heißen.
-- **Präsens** | Was jetzt passiert, steht in der Gegenwart.
-- **Kein Redebegleitsatz** | Kein „sage ich“, „denke ich“, „rief sie“.
-- **Sprunghafte Gedanken** | Fragen an sich selbst, Ausrufe und abgebrochene Sätze mit „…“.
+A: *Ich stehe am Gleis. Ich suche in der Tasche. Ich finde nichts.*
 
-### Richtig und falsch
+B: *Wo ist sie? Eben war sie noch da! Bitte nicht jetzt …*
 
-**Beispiel: Leon auf dem Sprungturm**
+- Aufgabe `zwei-entwuerfe` (unten)
 
-**So ist es ein innerer Monolog:** Ganz schön hoch hier. Warum habe ich Ben gesagt, dass ich springe? Umdrehen? Auf keinen Fall! Wenn er lacht, dann …
+### Was dazugehört und was oft vorkommt
 
-„Warum habe ich … gesagt“ schaut zurück, deshalb steht es in der Vergangenheit. Alles, was jetzt passiert, steht im Präsens.
+Vier Dinge **gehören** zu einem inneren Monolog. Die Figur spricht in der **Ich-Form**, auch wenn sie dabei über
+andere „er“ oder „sie“ denkt. Was gerade geschieht, steht im **Präsens**, ein Rückblick darf in der Vergangenheit
+stehen. Es gibt **keinen Redebegleitsatz** wie „denke ich“ oder „rief sie“, denn niemand erzählt. Und es stehen
+**Gedanken und Gefühle** da, nicht nur eine Liste von Handlungen wie in Entwurf A.
 
-**Typischer Fehler:** Leon stand oben. „Das ist hoch“, dachte er. Er wollte nicht umdrehen.
+**Oft**, aber nicht immer, springen die Gedanken: Die Figur fragt sich etwas, ruft innerlich oder bricht einen Satz
+mit „…“ ab, wie in Entwurf B. Ein ruhiger Gedanke kann ebenso zum Monolog gehören.
 
-Hier erzählt jemand mit „er“, die Verben stehen in der Vergangenheit, „dachte er“ begleitet die Worte, und nichts springt.
+**Merke: Ich, jetzt, ohne Begleitsatz, mit dem, was im Kopf vorgeht.**
 
-### Übung
+### Jetzt prüfst du
 
 - Aufgabe `rueckblick-praeteritum` (unten)
 
@@ -81,6 +81,18 @@ Hier denkt jemand vor dem Schulfest. Wähle eine Stelle im Text aus (mit der Mau
 Schwerer: In jedem Entwurf fehlt oder stört genau ein Merkmal. Welches?
 
 - Aufgabe `merkmal-benennen` (unten)
+
+### Aufgabe zwei-entwuerfe
+
+- Aufgabe: Bei welchem merkst du, wie es Nele gerade geht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Bei A, denn dort steht alles der Reihe nach. – Du erfährst, was sie tut, aber nicht, was sie dabei denkt und fühlt.
+  - ✓ Bei B, denn dort fragt und hofft Nele. – Die Frage, der Ausruf und der abgebrochene Satz zeigen, dass sie aufgeregt ist.
+  - ✗ Bei beiden gleich, denn beide stehen in der Ich-Form. – Die Ich-Form haben beide, aber nur einer zeigt, was in ihr vorgeht.
+- Lösung: Bei B, denn dort fragt und hofft Nele.
+- Erklärung: Ich-Form allein macht noch keinen Monolog. Es braucht Gedanken und Gefühle.
+- Link: [../?via=tutor#zwei-entwuerfe](../?via=tutor#zwei-entwuerfe)
 
 ### Aufgabe rueckblick-praeteritum
 
@@ -121,7 +133,7 @@ Schwerer: In jedem Entwurf fehlt oder stört genau ein Merkmal. Welches?
 
 - Aufgabe: „{e.lage} So steht es im Entwurf: {e.text} Welche Regel verletzt der Entwurf?“
 - Antwortformat: eine Antwort wählen
-- Tipp der App: „Prüfe der Reihe nach: Wer spricht über wen? In welcher Zeit? Gibt es „sage ich“? Springen die Gedanken?“
+- Tipp der App: „Prüfe der Reihe nach: Wer spricht über wen? In welcher Zeit? Gibt es „sage ich“? Steht da, was die Figur denkt und fühlt?“
 - Typische Fehler und was die App sagt:
   - F1: „{e.hinweis}“
   - F2: „{e.hinweis}“
@@ -131,16 +143,16 @@ Schwerer: In jedem Entwurf fehlt oder stört genau ein Merkmal. Welches?
 
 ```
 Nr. | e.lage | e.text | e.hinweis | Zur Wahl | Lösung | F1 | F2 | F3
-1 | Juri entdeckt, dass sein Toaster Briefe schreibt. | „Was will der Toaster von mir?“, murmele ich. Lieber lese ich nicht weiter … oder doch? | Lies Wort für Wort: Welche Wörter denkt man wirklich, wenn man still denkt? Prüfe auch „murmele ich“. | Ich-Form; Präsens; kein Redebegleitsatz; sprunghafte Gedanken | kein Redebegleitsatz | Ich-Form | Präsens | sprunghafte Gedanken
-2 | Mira steht vor ihrem Auftritt und denkt an ihren Text. | Mira hat den ersten Satz vergessen! Was soll Mira jetzt nur tun? | Hier steht „Mira“, obwohl Mira selbst denkt. Wie nennt man sich selbst in Gedanken? | Ich-Form; Präsens; kein Redebegleitsatz; sprunghafte Gedanken | Ich-Form | Präsens | kein Redebegleitsatz | sprunghafte Gedanken
-3 | Sami sieht, dass sein Drachen davonfliegt. | Ich sehe den Drachen. Er fliegt über das Feld. Ich laufe hinterher. Der Wind ist stark. | Das klingt wie eine Aufzählung. Wo merkt man, was Sami durch den Kopf schießt? | Ich-Form; Präsens; kein Redebegleitsatz; sprunghafte Gedanken | sprunghafte Gedanken | Ich-Form | Präsens | kein Redebegleitsatz
-4 | Lia wartet darauf, dass sie im Chor allein singen muss. | „Gleich bin ich dran“, sage ich leise. Hoffentlich treffe ich den Ton! | Lies Wort für Wort: Welche Wörter denkt man wirklich, wenn man still denkt? Prüfe auch „sage ich“. | Ich-Form; Präsens; kein Redebegleitsatz; sprunghafte Gedanken | kein Redebegleitsatz | Ich-Form | Präsens | sprunghafte Gedanken
-5 | Ida steht jetzt gerade am Beckenrand. | War das Wasser kalt? Ich traute mich nicht! Alle schauten her. | Lies die Verben des Entwurfs. Wann passiert das, was Ida erlebt? | Ich-Form; Präsens; kein Redebegleitsatz; sprunghafte Gedanken | Präsens | Ich-Form | kein Redebegleitsatz | sprunghafte Gedanken
-6 | Ben merkt, dass er zu spät zum Training kommt. | Schon so spät? „Das schaffe ich nie“, rufe ich. Los, die Schuhe! | Lies Wort für Wort: Welche Wörter denkt man wirklich, wenn man still denkt? Prüfe auch „rufe ich“. | Ich-Form; Präsens; kein Redebegleitsatz; sprunghafte Gedanken | kein Redebegleitsatz | Ich-Form | Präsens | sprunghafte Gedanken
-7 | Nora merkt kurz vor der Abfahrt, dass ihre Fahrkarte weg ist. | Ich stehe am Gleis. Ich suche in meiner Tasche. Ich finde dort keine Fahrkarte. Ich gehe zum Schalter. | Die Sätze zählen der Reihe nach auf, was passiert. Wo fragt, stockt oder erschrickt Nora? | Ich-Form; Präsens; kein Redebegleitsatz; sprunghafte Gedanken | sprunghafte Gedanken | Ich-Form | Präsens | kein Redebegleitsatz
-8 | Ali sucht in diesem Augenblick seinen Schlüssel. | Wo war bloß mein Schlüssel? In der Jacke war er nicht! Ich wurde langsam nervös. | Lies die Verben des Entwurfs. Wann passiert das, was Ali erlebt? | Ich-Form; Präsens; kein Redebegleitsatz; sprunghafte Gedanken | Präsens | Ich-Form | kein Redebegleitsatz | sprunghafte Gedanken
-9 | Theo sieht in diesem Augenblick den Bus kommen. | Da kam er! Hatte ich genug Geld dabei? Oh nein, mir fehlte ein Euro! | Lies die Verben des Entwurfs. Wann passiert das, was Theo erlebt? | Ich-Form; Präsens; kein Redebegleitsatz; sprunghafte Gedanken | Präsens | Ich-Form | kein Redebegleitsatz | sprunghafte Gedanken
-10 | Deniz wartet an der Tür auf den Paketboten. | Er starrt auf die Straße. Wo bleibt das Paket nur? Er hält das nicht mehr aus! | Hier redet jemand mit „er“ über Deniz. Im inneren Monolog denkt Deniz selbst. | Ich-Form; Präsens; kein Redebegleitsatz; sprunghafte Gedanken | Ich-Form | Präsens | kein Redebegleitsatz | sprunghafte Gedanken
-11 | Frieda sitzt im Wartezimmer einer Ärztin für Seepferdchen. | Warum schaut das Seepferdchen Frieda so an? Hat sie etwa Tang im Haar? | Hier steht „Frieda“ und „sie“, obwohl Frieda selbst denkt. Wie nennt sie sich in Gedanken? | Ich-Form; Präsens; kein Redebegleitsatz; sprunghafte Gedanken | Ich-Form | Präsens | kein Redebegleitsatz | sprunghafte Gedanken
-12 | Ella findet auf ihrem Pausenbrot einen Zettel von ihrem Vater. | Ich öffne die Dose. Auf dem Brot liegt ein Zettel. Ich lese den Zettel. Er ist von Papa. | Die Sätze sagen nur, was Ella tut und sieht. Wo fragt sie sich etwas oder ruft innerlich? | Ich-Form; Präsens; kein Redebegleitsatz; sprunghafte Gedanken | sprunghafte Gedanken | Ich-Form | Präsens | kein Redebegleitsatz
+1 | Juri entdeckt, dass sein Toaster Briefe schreibt. | „Was will der Toaster von mir?“, murmele ich. Lieber lese ich nicht weiter … oder doch? | Lies Wort für Wort: Welche Wörter denkt man wirklich, wenn man still denkt? | Ich-Form; Präsens; kein Redebegleitsatz; Gedanken und Gefühle | kein Redebegleitsatz | Ich-Form | Präsens | Gedanken und Gefühle
+2 | Mira steht vor ihrem Auftritt und denkt an ihren Text. | Mira hat den ersten Satz vergessen! Was soll Mira jetzt nur tun? | Wer spricht hier über wen? | Ich-Form; Präsens; kein Redebegleitsatz; Gedanken und Gefühle | Ich-Form | Präsens | kein Redebegleitsatz | Gedanken und Gefühle
+3 | Sami sieht, dass sein Drachen davonfliegt. | Ich sehe den Drachen. Er fliegt über das Feld. Ich laufe hinterher. Der Wind ist stark. | Das klingt wie eine Aufzählung. Wo merkt man, was Sami durch den Kopf schießt? | Ich-Form; Präsens; kein Redebegleitsatz; Gedanken und Gefühle | Gedanken und Gefühle | Ich-Form | Präsens | kein Redebegleitsatz
+4 | Lia wartet darauf, dass sie im Chor allein singen muss. | „Gleich bin ich dran“, sage ich leise. Hoffentlich treffe ich den Ton! | Lies Wort für Wort: Welche Wörter denkt man wirklich, wenn man still denkt? | Ich-Form; Präsens; kein Redebegleitsatz; Gedanken und Gefühle | kein Redebegleitsatz | Ich-Form | Präsens | Gedanken und Gefühle
+5 | Ida steht jetzt gerade am Beckenrand. | War das Wasser kalt? Ich traute mich nicht! Alle schauten her. | Lies die Verben des Entwurfs. Wann passiert das, was Ida erlebt? | Ich-Form; Präsens; kein Redebegleitsatz; Gedanken und Gefühle | Präsens | Ich-Form | kein Redebegleitsatz | Gedanken und Gefühle
+6 | Ben merkt, dass er zu spät zum Training kommt. | Schon so spät? „Das schaffe ich nie“, rufe ich. Los, die Schuhe! | Lies Wort für Wort: Welche Wörter denkt man wirklich, wenn man still denkt? | Ich-Form; Präsens; kein Redebegleitsatz; Gedanken und Gefühle | kein Redebegleitsatz | Ich-Form | Präsens | Gedanken und Gefühle
+7 | Nora merkt am Ende der Sportstunde, dass ihr Armband weg ist. | Ich gehe in die Umkleide. Ich schaue unter die Bank. Ich hebe meine Schuhe hoch. Ich frage am Ausgang. | Die Sätze zählen der Reihe nach auf, was Nora tut. Was geht ihr dabei durch den Kopf? | Ich-Form; Präsens; kein Redebegleitsatz; Gedanken und Gefühle | Gedanken und Gefühle | Ich-Form | Präsens | kein Redebegleitsatz
+8 | Ali sucht in diesem Augenblick seinen Schlüssel. | Wo war bloß mein Schlüssel? In der Jacke war er nicht! Ich wurde langsam nervös. | Lies die Verben des Entwurfs. Wann passiert das, was Ali erlebt? | Ich-Form; Präsens; kein Redebegleitsatz; Gedanken und Gefühle | Präsens | Ich-Form | kein Redebegleitsatz | Gedanken und Gefühle
+9 | Theo sieht in diesem Augenblick den Bus kommen. | Da kam er! Hatte ich genug Geld dabei? Oh nein, mir fehlte ein Euro! | Lies die Verben des Entwurfs. Wann passiert das, was Theo erlebt? | Ich-Form; Präsens; kein Redebegleitsatz; Gedanken und Gefühle | Präsens | Ich-Form | kein Redebegleitsatz | Gedanken und Gefühle
+10 | Deniz wartet an der Tür auf den Paketboten. | Er starrt auf die Straße. Wo bleibt das Paket nur? Er hält das nicht mehr aus! | Wer spricht hier über wen? | Ich-Form; Präsens; kein Redebegleitsatz; Gedanken und Gefühle | Ich-Form | Präsens | kein Redebegleitsatz | Gedanken und Gefühle
+11 | Frieda sitzt im Wartezimmer einer Ärztin für Seepferdchen. | Warum schaut das Seepferdchen Frieda so an? Hat sie etwa Tang im Haar? | Wer spricht hier über wen? | Ich-Form; Präsens; kein Redebegleitsatz; Gedanken und Gefühle | Ich-Form | Präsens | kein Redebegleitsatz | Gedanken und Gefühle
+12 | Ella findet auf ihrem Pausenbrot einen Zettel von ihrem Vater. | Ich öffne die Dose. Auf dem Brot liegt ein Zettel. Ich lese den Zettel. Er ist von Papa. | Die Sätze sagen nur, was Ella tut und sieht. Wo fragt sie sich etwas oder ruft innerlich? | Ich-Form; Präsens; kein Redebegleitsatz; Gedanken und Gefühle | Gedanken und Gefühle | Ich-Form | Präsens | kein Redebegleitsatz
 ```

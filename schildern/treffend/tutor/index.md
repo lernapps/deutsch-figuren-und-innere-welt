@@ -43,41 +43,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Blasse Wörter durch treffende ersetzen und mit einem Vergleich ein Bild malen.
 
-### Blass oder treffend?
+Deine Sätze sprechen jetzt die Sinne an. Aber „macht Geräusche“ und „zwitschert“ sprechen beide das Ohr an, und nur
+eines der beiden zeigt dir einen Vogel. Wer deine Schilderung liest, soll genau dieses Bild sehen.
 
-Ich kann blasse Wörter durch treffende ersetzen und einen Vergleich einbauen.
+### Welcher Hund ist das?
 
-Wörter wie **gehen**, **machen**, **schön** oder **gut** passen fast überall. Darum zeigen sie wenig. Ein **treffendes** Wort zeigt genau, wie etwas ist.
+- Aufgabe `hund-fund` (unten)
 
-Was zeigt mehr?:
-- Blass | Treffend
-- Der Vogel **macht** Geräusche. | Der Vogel **zwitschert**.
-- Der Stoff ist **nicht schön**. | Der Stoff ist **fleckig**.
+### Blass oder treffend
 
-**Merke: Die Ersatzprobe**
+Wörter wie **gehen**, **machen**, **schön** oder **gut** passen fast überall, darum zeigen sie wenig. Ob ein neues Wort
+wirklich besser ist, prüfst du mit der **Ersatzprobe**: Setz es in den Satz ein und frag erstens, ob es zu dem
+**passt**, was passiert, und zweitens, ob du jetzt **mehr** siehst, hörst oder spürst. „Der erschöpfte Hund tänzelt
+herein“ klingt schick, fällt aber schon bei der ersten Frage durch.
 
-Setz das neue Wort in den Satz ein und stell zwei Fragen:
+**Merke: Treffend ist ein Wort, wenn es passt und mehr zeigt.**
 
-1. **Passt** es zu dem, was passiert?
-2. Siehst, hörst oder spürst du jetzt **mehr** als vorher?
-
-Nur wenn du zweimal Ja sagst, ist das Wort treffend.
-
-### Der Hund nach dem Regen
-
-**Beispiel: Vorher und nachher**
-
-**Blass:** Der Hund kommt rein. Er ist nass und macht etwas mit dem Fell.
-
-**Treffend:** Der Hund **tappt** herein. Er **schüttelt** sein **triefendes** Fell, und Tropfen **prasseln** wie ein kleiner Schauer an die Wand.
-
-**Beispiel: Typische Fehler**
-
-„Der Hund **tänzelt** erschöpft herein.“ Ein schickes Wort, aber wer erschöpft ist, tänzelt nicht: Frage 1 sagt Nein.
-
-„Der Hund ist nass **wie etwas sehr Nasses**.“ Der Vergleich zeigt nichts Neues.
-
-### Übung
+### Jetzt probierst du
 
 - Aufgabe `verb-waehlen` (unten)
 
@@ -89,13 +71,26 @@ Jetzt die Ersatzprobe an vielen Wörtern.
 
 - **Vergleich**: Ein Bild mit „wie“, zum Beispiel „Der Schnee liegt wie eine dicke Decke auf dem Dach.“ Er zeigt etwas Unbekanntes mit etwas, das man kennt.
 
-**Merke: Die Vergleichsprobe**
-
-Ein guter Vergleich besteht drei Fragen: Kennt man das Bild? Hat es genau die Eigenschaft, um die es geht? Passt es zur Stimmung?
+Manchmal reicht ein Wort nicht. Dann hilft ein Bild, etwa: „Die Pfütze glänzt wie ein Spiegel.“ Ein guter
+Vergleich besteht drei Fragen: Kennt man das Bild? Hat es genau die Eigenschaft, um die es geht? Passt es zur
+Stimmung? „Nass wie etwas sehr Nasses“ zeigt nichts Neues.
 
 - Aufgabe `vergleich-probe` (unten)
 
 - Aufgabe `vergleich-schreiben` (unten)
+
+### Aufgabe hund-fund
+
+- Aufgabe: Ein nasser Hund kommt ins Haus. Welcher Satz zeigt dir am meisten, wie er das tut?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Der Hund kommt rein und macht etwas mit seinem Fell. – „Kommt rein“ und „macht etwas“ passen fast immer. Du siehst nicht, wie.
+  - ✓ Der Hund tappt herein und schüttelt sein triefendes Fell. – „Tappt“, „schüttelt“ und „triefend“ zeigen Schritte, Bewegung und Nässe.
+  - ✗ Der nasse Hund läuft ins Haus und ist sehr nass. – „Sehr“ macht lauter, aber du siehst nicht mehr.
+  - ✗ Der schöne Hund kommt langsam durch die Tür ins Haus. – „Schön“ ist ein Urteil und zeigt nichts.
+- Lösung: Der Hund tappt herein und schüttelt sein triefendes Fell.
+- Erklärung: Genaue Wörter zeigen, wie etwas ist, nicht nur, dass es so ist.
+- Link: [../?via=tutor#hund-fund](../?via=tutor#hund-fund)
 
 ### Aufgabe verb-waehlen
 
@@ -162,8 +157,7 @@ Ein guter Vergleich besteht drei Fragen: Kennt man das Bild? Hat es genau die Ei
   - Nr. 41: Mach mit jedem neuen Wort die Ersatzprobe. treffend · passt nicht zur Situation · bleibt blass - Lina rennt, weil der Bus gleich fährt. Neu: Lina hetzt zur Haltestelle. - Die alte Tür öffnet sich schwer und laut. Neu: Die Tür gleitet lautlos auf. - Die alte Tür öffnet sich schwer und laut. Neu: Die Tür ächzt auf. - Lina rennt, weil der Bus gleich fährt. Neu: Lina bummelt zur Haltestelle. - Draußen sind zehn Grad unter null. Neu: Die Luft ist nicht so toll. - Die Kerze ist fast heruntergebrannt. Neu: Die Kerze macht Licht. → Lösung: - Lina rennt, weil der Bus gleich fährt. Neu: Lina hetzt zur Haltestelle. → treffend - Die alte Tür öffnet sich schwer und laut. Neu: Die Tür gleitet lautlos auf. → passt nicht zur Situation - Die alte Tür öffnet sich schwer und laut. Neu: Die Tür ächzt auf. → treffend - Lina rennt, weil der Bus gleich fährt. Neu: Lina bummelt zur Haltestelle. → passt nicht zur Situation - Draußen sind zehn Grad unter null. Neu: Die Luft ist nicht so toll. → bleibt blass - Die Kerze ist fast heruntergebrannt. Neu: Die Kerze macht Licht. → bleibt blass
   - Nr. 42: Mach mit jedem neuen Wort die Ersatzprobe. treffend · passt nicht zur Situation · bleibt blass - Der Regen fällt in dicken Tropfen. Neu: Der Regen staubt gegen die Scheibe. - Jonas hat Angst und zittert. Neu: Jonas ist nicht so gut drauf. - Das Baby schläft, und Mara spricht ganz leise. Neu: Mara brüllt. - Ein Frosch trägt stolz seinen neuen Hut. Neu: Der Frosch macht etwas auf dem Markt. - Das Baby schläft, und Mara spricht ganz leise. Neu: Mara flüstert. - Ein Frosch trägt stolz seinen neuen Hut. Neu: Der Frosch stolziert über den Markt. → Lösung: - Der Regen fällt in dicken Tropfen. Neu: Der Regen staubt gegen die Scheibe. → passt nicht zur Situation - Jonas hat Angst und zittert. Neu: Jonas ist nicht so gut drauf. → bleibt blass - Das Baby schläft, und Mara spricht ganz leise. Neu: Mara brüllt. → passt nicht zur Situation - Ein Frosch trägt stolz seinen neuen Hut. Neu: Der Frosch macht etwas auf dem Markt. → bleibt blass - Das Baby schläft, und Mara spricht ganz leise. Neu: Mara flüstert. → treffend - Ein Frosch trägt stolz seinen neuen Hut. Neu: Der Frosch stolziert über den Markt. → treffend
   - Nr. 43: Mach mit jedem neuen Wort die Ersatzprobe. treffend · passt nicht zur Situation · bleibt blass - Die alte Tür öffnet sich schwer und laut. Neu: Die Tür ächzt auf. - Die Kerze ist fast heruntergebrannt. Neu: Die Kerze macht Licht. - Die alte Tür öffnet sich schwer und laut. Neu: Die Tür gleitet lautlos auf. - Die Kerze ist fast heruntergebrannt. Neu: Die Kerze flackert schwach. - Draußen sind zehn Grad unter null. Neu: Die Luft ist nicht so toll. - Draußen sind zehn Grad unter null. Neu: Die Luft beißt in die Wangen. → Lösung: - Die alte Tür öffnet sich schwer und laut. Neu: Die Tür ächzt auf. → treffend - Die Kerze ist fast heruntergebrannt. Neu: Die Kerze macht Licht. → bleibt blass - Die alte Tür öffnet sich schwer und laut. Neu: Die Tür gleitet lautlos auf. → passt nicht zur Situation - Die Kerze ist fast heruntergebrannt. Neu: Die Kerze flackert schwach. → treffend - Draußen sind zehn Grad unter null. Neu: Die Luft ist nicht so toll. → bleibt blass - Draußen sind zehn Grad unter null. Neu: Die Luft beißt in die Wangen. → treffend
-  - Nr. 44: Mach mit jedem neuen Wort die Ersatzprobe. treffend · passt nicht zur Situation · bleibt blass - Die Kerze ist fast heruntergebrannt. Neu: Die Kerze flackert schwach. - Lina rennt, weil der Bus gleich fährt. Neu: Lina bummelt zur Haltestelle. - Die Kerze ist fast heruntergebrannt. Neu: Die Kerze macht Licht. - Draußen sind zehn Grad unter null. Neu: Die Luft ist nicht so toll. - Die alte Tür öffnet sich schwer und laut. Neu: Die Tür gleitet lautlos auf. - Lina rennt, weil der Bus gleich fährt. Neu: Lina hetzt zur Haltestelle. → Lösung: - Die Kerze ist fast heruntergebrannt. Neu: Die Kerze flackert schwach. → treffend - Lina rennt, weil der Bus gleich fährt. Neu: Lina bummelt zur Haltestelle. → passt nicht zur Situation - Die Kerze ist fast heruntergebrannt. Neu: Die Kerze macht Licht. → bleibt blass - Draußen sind zehn Grad unter null. Neu: Die Luft ist nicht so toll. → bleibt blass - Die alte Tür öffnet sich schwer und laut. Neu: Die Tür gleitet lautlos auf. → passt nicht zur Situation - Lina rennt, weil der Bus gleich fährt. Neu: Lina hetzt zur Haltestelle. → treffend
-- Hier stehen die Nummern 1 bis 44 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 43 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe vergleich-probe
 
@@ -172,7 +166,7 @@ Ein guter Vergleich besteht drei Fragen: Kennt man das Bild? Hat es genau die Ei
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der See liegt glatt wie ein Spiegel. – Einen Spiegel kennt jeder, er ist glatt, und er ist still.
   - ✗ Der See liegt glatt wie ein Trampolin. – Ein Trampolin steht für Springen und Wippen. Das passt nicht zur stillen Stimmung.
-  - ✗ Die Luft ist kalt wie ein Eis am Stiel. – Ein Eis ist kalt, aber es klingt nach Sommer und Naschen. Das passt nicht zur stillen Stimmung am Morgen.
+  - ✗ Die Luft ist kalt wie flüssiger Stickstoff im Labor. – Flüssigen Stickstoff hat kaum jemand schon gespürt. Ein Vergleich braucht ein Bild, das man kennt.
   - ✗ Die Luft ist kalt wie ein Sommernachmittag. – Ein Sommernachmittag ist nicht kalt. Die Eigenschaft fehlt.
 - Lösung: Der See liegt glatt wie ein Spiegel.
 - Erklärung: Ein Vergleich braucht ein bekanntes Bild mit der passenden Eigenschaft und Stimmung.
@@ -180,12 +174,13 @@ Ein guter Vergleich besteht drei Fragen: Kennt man das Bild? Hat es genau die Ei
 
 ### Aufgabe vergleich-schreiben
 
-- Aufgabe: Mach aus dem blassen Satz „Der Baum im Wind war schön.“ einen bis zwei treffende Sätze mit einem Vergleich. Bleib im Präteritum.
+- Aufgabe: Für das Klassenheft steht unter einem Foto: „Der Baum im Wind war schön.“ Aus der Redaktion kommt die Nachricht: „Da sieht man gar nichts.“ Zum Foto hast du notiert: *alte Weide am Teich · Abend · leichter Wind · Blätter unten silbrig · Zweige streifen das Wasser*. Schreib eine neue Bildunterschrift aus ein bis zwei Sätzen im Präteritum, mit einem Vergleich.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich habe blasse Wörter durch treffende ersetzt Quelle: [/schildern/treffend/#einstieg](../../../schildern/treffend/#einstieg)
-  - P2 (Inhalt) Mein Vergleich mit „wie“ besteht die Vergleichsprobe Quelle: [/schildern/treffend/#vergleich](../../../schildern/treffend/#vergleich)
-  - P3 (Form) Alle Verben stehen im Präteritum
-- Musterantwort: Der Baum bog sich im Wind, und seine Blätter rauschten wie eine ferne Brandung. „Bog sich“ und „rauschten“ zeigen mehr als „war schön“. Die Brandung kennt man, sie rauscht, und sie passt zum Wind.
+  - P1 (Inhalt) Aus den Notizen zeige ich, was der Wind tut, etwa dass sich die silbrigen Blätter drehen oder die Zweige das Wasser streifen. Quelle: [/schildern/treffend/#einstieg](../../../schildern/treffend/#einstieg)
+  - P2 (Inhalt) Statt „war schön“ verwende ich Verben und Adjektive, die die Ersatzprobe bestehen. Quelle: [/schildern/treffend/#einstieg](../../../schildern/treffend/#einstieg)
+  - P3 (Inhalt) Mein Vergleich mit „wie“ passt zum ruhigen Abend: Das Bild kennt man, und es ist leise. Quelle: [/schildern/treffend/#vergleich](../../../schildern/treffend/#vergleich)
+  - P4 (Form) Alle Verben stehen im Präteritum.
+- Musterantwort: Am Abend strichen die Zweige der alten Weide leise über den Teich. Im Wind drehten sich die Blätter und blinkten silbrig wie kleine Fische.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#vergleich-schreiben](../?via=tutor#vergleich-schreiben)

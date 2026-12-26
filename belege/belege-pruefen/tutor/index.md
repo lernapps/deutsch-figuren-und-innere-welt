@@ -43,27 +43,48 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Einen Beleg daraufhin prüfen, ob die Zeile stimmt und ob die Stelle die Aussage trägt.
 
+Auf der letzten Seite hast du selbst Stellen gesucht. In einer Gruppenarbeit oder beim Referat bekommst du aber auch
+Belege von anderen. Bevor du sie übernimmst, willst du wissen, ob sie halten.
+
+### Alles richtig abgeschrieben, und trotzdem falsch
+
+Im Text stehen diese zwei Zeilen (ausgedacht):
+
+*Oskar packte seine Tasche.*
+
+*Dabei pfiff er ein Lied.*
+
+- Aufgabe `pruefen-fund` (unten)
+
 ### Zwei Fragen an jeden Beleg
 
-Ich kann prüfen, ob ein Beleg zu seiner Aussage passt.
+Der Satz über Oskar sieht ordentlich aus, weil Anführungszeichen und Zeile da sind. Trotzdem hält er nicht. Ein
+Beleg muss deshalb zwei Prüfungen bestehen. **Erstens:** Steht das Zitat wirklich in dieser Zeile? Manchmal hat
+sich jemand verzählt, und wer nachschlägt, findet die Wörter nicht. **Zweitens:** Zeigt die Stelle das, was die
+Aussage behauptet? Eine Stelle, die nur zum selben Thema gehört oder irgendwie „passt“, genügt nicht.
 
-Frag zuerst: **Steht das Zitat wirklich in dieser Zeile?** Frag dann: **Zeigt die Stelle das, was die Aussage behauptet?** Erst wenn beides stimmt, trägt der Beleg.
+**Merke: Ein richtiges Zitat ist noch kein Beleg.**
 
-### Zwei Fehler
-
-**Beispiel: So kann ein Beleg scheitern**
-
-**Falsche Zeile:** Tim will sich beruhigen, denn er „atmete dreimal tief ein“ (Z. 15). Die Stelle steht in Zeile 18.
-
-**Andere Sache:** Nele ist fröhlich, denn sie sagt: „Gleich sind wir dran“ (Z. 4). Von Freude steht in dieser Zeile nichts.
-
-### Übung
+### Jetzt prüfst du
 
 Prüf jeden Beleg am Text und wähle dein Urteil.
 
 - Aufgabe `belege-urteilen` (unten)
 
 - Aufgabe `beleg-fehler` (unten)
+
+### Aufgabe pruefen-fund
+
+- Aufgabe: Jemand schreibt: Oskar ist traurig, denn er „packte seine Tasche“ (Z. 1). Zitat und Zeile stimmen. Was stimmt trotzdem nicht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Nichts, denn das Zitat steht wirklich in Zeile 1. – Abgeschrieben ist es richtig. Es geht aber darum, ob die Stelle von Traurigkeit erzählt.
+  - ✓ Die Stelle zeigt nicht, wie Oskar sich fühlt. – Wer eine Tasche packt, kann froh, traurig oder gelangweilt sein. Die nächste Zeile spricht sogar dagegen.
+  - ✗ Die Zeile ist falsch angegeben. – Sieh nach. Die Wörter stehen in der ersten Zeile.
+  - ✗ Man darf nur ganze Sätze abschreiben. – Auch ein Teil eines Satzes kann ein Beleg sein, wenn er die Aussage trägt.
+- Lösung: Die Stelle zeigt nicht, wie Oskar sich fühlt.
+- Erklärung: Ein Zitat kann stimmen und die Aussage trotzdem nicht stützen.
+- Link: [../?via=tutor#pruefen-fund](../?via=tutor#pruefen-fund)
 
 ### Aufgabe belege-urteilen
 

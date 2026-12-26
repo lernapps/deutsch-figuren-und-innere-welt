@@ -43,25 +43,30 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Eine Schilderung planen, schreiben und mit der Checkliste überarbeiten.
 
-### Vom Augenblick zum Text
-
-Ich kann eine Situation so schildern, dass andere sie miterleben.
-
-Du schreibst wie bei einer Fahrt mit vier Stationen. Die Handlung tritt zurück: Ein Augenblick genügt.
-
-Interaktiv: Schreibauftrag: Die Schülerzeitung sucht Schilderungen von Augenblicken, die man nicht vergisst. Du schreibst für die Leserinnen und Leser. 1. Ziel und Adressat: Für wen schreibe ich, und wozu? 2. Plan: Welche Ideen brauche ich, und in welcher Reihenfolge? 3. Schreiben: Wie sage ich meinen Plan in Sätzen? 4. Überarbeiten: Erfüllt mein Text jede Frage der Checkliste? Kommen mindestens drei Sinne vor? Verwendest du treffende Adjektive und Verben? Gibt es ein Bild oder einen Vergleich? Bleibt die Zeitform gleich?
+Du kannst Sinne ansprechen, Bericht und Schilderung unterscheiden und treffende Wörter wählen. Jetzt setzt du alles
+zusammen, für jemanden, der nicht dabei war.
 
 ### Auf dem Sprungturm
 
-**Beispiel: Geschildert und nur erzählt**
+Zwei Texte über einen Sprung (ausgedacht):
 
-**Geschildert:** Der raue Beton kratzt an meinen Zehen. Unten glitzert das Wasser so blau wie ein Bonbon, und die Rufe der anderen klingen weit weg. Es riecht nach Chlor. Mein Herz hämmert.
+A: *Ich stieg auf den Turm. Dann schaute ich runter. Dann bin ich gesprungen und das war schön.*
 
-**Typischer Fehler:** Ich stieg auf den Turm. Dann schaue ich runter. Dann bin ich gesprungen und das war schön. Hier wird nur erzählt, was geschah, und die Zeitform springt zwischen „stieg“, „schaue“ und „bin gesprungen“.
+B: *Der raue Beton kratzt an meinen Zehen. Unten glitzert das Wasser. Es riecht nach Chlor. Mein Herz hämmert.*
 
-Schreib **alles in derselben Zeitform**. Im Beispiel steht alles im Präsens. Das Präteritum geht auch, nur gemischt nicht.
+- Aufgabe `turm-zweimal` (unten)
 
-### Übung
+### Vom Augenblick zum Text
+
+B bleibt in **einem Augenblick**, die Handlung tritt zurück. So planst du: Zuerst überlegst du, wer es liest und welche
+Stimmung er spüren soll. Dann sammelst du Eindrücke mit den Sinnen und ordnest sie, etwa von außen nach innen. Erst
+dann schreibst du ganze Sätze, alle in **derselben Zeitform**, im Präsens oder im Präteritum, nur nicht gemischt. Zum
+Schluss liest du laut und prüfst mit der **Checkliste**: Kommen mindestens drei Sinne vor? Sind Verben und
+Adjektive treffend? Gibt es ein Bild oder einen Vergleich? Bleibt die Zeitform gleich?
+
+**Merke: Ein Augenblick genügt, wenn man ihn miterlebt.**
+
+### Erst üben
 
 - Aufgabe `fahrplan` (unten)
 
@@ -69,9 +74,22 @@ Schreib **alles in derselben Zeitform**. Im Beispiel steht alles im Präsens. Da
 
 - Aufgabe `checkliste-pruefen` (unten)
 
-### Jetzt schilderst du
+### Schreib an Milo
 
 - Aufgabe `schildern-selbst` (unten)
+
+### Aufgabe turm-zweimal
+
+- Aufgabe: Was macht B zu einer Schilderung?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ B erzählt, was der Reihe nach passiert. – Das tut eher A.
+  - ✓ B bleibt in einem Augenblick und lässt ihn spüren. – Zehen, Wasser, Chlor und Herz gehören alle zu den Sekunden vor dem Sprung.
+  - ✗ B steht in der Vergangenheit. – B steht im Präsens, A in der Vergangenheit.
+  - ✗ B sagt am Ende, dass es schön war. – Das sagt A. B zeigt, statt zu urteilen.
+- Lösung: B bleibt in einem Augenblick und lässt ihn spüren.
+- Erklärung: Eine Schilderung hält einen Augenblick fest und lässt ihn miterleben.
+- Link: [../?via=tutor#turm-zweimal](../?via=tutor#turm-zweimal)
 
 ### Aufgabe fahrplan
 
@@ -126,8 +144,7 @@ Schreib **alles in derselben Zeitform**. Im Beispiel steht alles im Präsens. Da
   - Nr. 41: An welche Station gehört jeder Schritt? Tippe eine Karte an und dann die Station. Anlass: Eine Freundin, die weit weg wohnt, soll spüren, wie es bei deinem Fest war. Adressat: deine Freundin Schreibform: Schilderung - „Ich überlege, welche Stimmung meine Leserinnen und Leser spüren sollen.“ - „Ich ersetze ‚schön‘ durch ein treffenderes Wort.“ - „Ich beschreibe den Augenblick in ganzen Sätzen, ohne eine lange Handlung zu erzählen.“ - „Ich sammle zu jedem Sinn Eindrücke im Sinnesrad.“ - „Ich entscheide, in welcher Reihenfolge die Eindrücke kommen.“ → Lösung: - „Ich überlege, welche Stimmung meine Leserinnen und Leser spüren sollen.“ → 1 Ziel und Adressat - „Ich ersetze ‚schön‘ durch ein treffenderes Wort.“ → 4 Überarbeiten - „Ich beschreibe den Augenblick in ganzen Sätzen, ohne eine lange Handlung zu erzählen.“ → 3 Schreiben - „Ich sammle zu jedem Sinn Eindrücke im Sinnesrad.“ → 2 Plan - „Ich entscheide, in welcher Reihenfolge die Eindrücke kommen.“ → 2 Plan
   - Nr. 42: An welche Station gehört jeder Schritt? Tippe eine Karte an und dann die Station. Anlass: Die Schülerzeitung sucht Schilderungen von Augenblicken, die man nicht vergisst. Adressat: die Leserinnen und Leser der Schülerzeitung Schreibform: Schilderung - „Ich überlege, welche Stimmung meine Leserinnen und Leser spüren sollen.“ - „Ich prüfe, ob ich überall in derselben Zeitform schreibe.“ - „Ich beschreibe den Augenblick in ganzen Sätzen, ohne eine lange Handlung zu erzählen.“ - „Ich sammle zu jedem Sinn Eindrücke im Sinnesrad.“ - „Ich entscheide, in welcher Reihenfolge die Eindrücke kommen.“ → Lösung: - „Ich überlege, welche Stimmung meine Leserinnen und Leser spüren sollen.“ → 1 Ziel und Adressat - „Ich prüfe, ob ich überall in derselben Zeitform schreibe.“ → 4 Überarbeiten - „Ich beschreibe den Augenblick in ganzen Sätzen, ohne eine lange Handlung zu erzählen.“ → 3 Schreiben - „Ich sammle zu jedem Sinn Eindrücke im Sinnesrad.“ → 2 Plan - „Ich entscheide, in welcher Reihenfolge die Eindrücke kommen.“ → 2 Plan
   - Nr. 43: An welche Station gehört jeder Schritt? Tippe eine Karte an und dann die Station. Anlass: Die Schülerzeitung sucht Schilderungen von Augenblicken, die man nicht vergisst. Adressat: die Leserinnen und Leser der Schülerzeitung Schreibform: Schilderung - „Ich beschreibe den Augenblick in ganzen Sätzen, ohne eine lange Handlung zu erzählen.“ - „Ich überlege, welche Stimmung meine Leserinnen und Leser spüren sollen.“ - „Ich sammle zu jedem Sinn Eindrücke im Sinnesrad.“ - „Ich prüfe, ob ich überall in derselben Zeitform schreibe.“ - „Ich vergleiche das Rascheln der Blätter mit etwas, das man kennt.“ → Lösung: - „Ich beschreibe den Augenblick in ganzen Sätzen, ohne eine lange Handlung zu erzählen.“ → 3 Schreiben - „Ich überlege, welche Stimmung meine Leserinnen und Leser spüren sollen.“ → 1 Ziel und Adressat - „Ich sammle zu jedem Sinn Eindrücke im Sinnesrad.“ → 2 Plan - „Ich prüfe, ob ich überall in derselben Zeitform schreibe.“ → 4 Überarbeiten - „Ich vergleiche das Rascheln der Blätter mit etwas, das man kennt.“ → 3 Schreiben oder 4 Überarbeiten
-  - Nr. 44: An welche Station gehört jeder Schritt? Tippe eine Karte an und dann die Station. Anlass: Eine Freundin, die weit weg wohnt, soll spüren, wie es bei deinem Fest war. Adressat: deine Freundin Schreibform: Schilderung - „Ich prüfe, ob ich überall in derselben Zeitform schreibe.“ - „Ich beschreibe den Augenblick in ganzen Sätzen, ohne eine lange Handlung zu erzählen.“ - „Ich überlege, welche Stimmung meine Leserinnen und Leser spüren sollen.“ - „Ich sammle zu jedem Sinn Eindrücke im Sinnesrad.“ - „Ich vergleiche das Rascheln der Blätter mit etwas, das man kennt.“ → Lösung: - „Ich prüfe, ob ich überall in derselben Zeitform schreibe.“ → 4 Überarbeiten - „Ich beschreibe den Augenblick in ganzen Sätzen, ohne eine lange Handlung zu erzählen.“ → 3 Schreiben - „Ich überlege, welche Stimmung meine Leserinnen und Leser spüren sollen.“ → 1 Ziel und Adressat - „Ich sammle zu jedem Sinn Eindrücke im Sinnesrad.“ → 2 Plan - „Ich vergleiche das Rascheln der Blätter mit etwas, das man kennt.“ → 3 Schreiben oder 4 Überarbeiten
-- Hier stehen die Nummern 1 bis 44 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 43 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe zeitform
 
@@ -157,14 +174,14 @@ Schreib **alles in derselben Zeitform**. Im Beispiel steht alles im Präsens. Da
 
 ### Aufgabe schildern-selbst
 
-- Aufgabe: Schildere den Augenblick vor einem Auftritt (oder vor einem Wettkampf oder Start) in sechs bis zehn Sätzen. Plane erst: Wer soll das lesen, und welche Stimmung soll er spüren? Sammle dann zu den fünf Sinnen Eindrücke und ordne sie.
+- Aufgabe: Milo lag beim Sportfest mit Fieber im Bett und schreibt (ausgedacht): „Wie war es kurz vor dem Staffellauf?“ Deine Notizen: *Bus um acht · Bahn riecht warm nach Gummi · Lautsprecher knackt und ruft unsere Klasse · Staffelholz glatt, klebt in der Hand · Anmeldung am Zelt · Knie weich · Zuschauer klatschen im Takt · mittags Käsebrötchen* Schildere Milo diesen Augenblick in sechs bis zehn Sätzen, alle in derselben Zeitform.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Mindestens drei Sinne kommen vor Quelle: [/schildern/sinne/#einstieg](../../../schildern/sinne/#einstieg)
-  - P2 (Inhalt) Ich verwende treffende Adjektive und Verben Quelle: [/schildern/treffend/#einstieg](../../../schildern/treffend/#einstieg)
-  - P3 (Inhalt) Es gibt ein Bild oder einen Vergleich Quelle: [/schildern/treffend/#vergleich](../../../schildern/treffend/#vergleich)
-  - P4 (Form) Die Zeitform bleibt gleich
-- Musterantwort: Hinter dem Vorhang ist es dunkel und warm. Ich rieche Staub und das alte Holz der Bretter. Durch einen Spalt fällt ein schmaler Streifen Licht, er liegt wie ein gelbes Band auf meinen Schuhen. Im Saal raunt und hustet es, ein Stuhl schabt über den Boden. Mein Mund ist trocken und schmeckt nach Pfefferminz. Meine Finger kneten den Saum der Weste, bis er feucht ist. Gleich wird es still. Hier sind mehrere Sinne dabei (sehen, hören, riechen, schmecken, fühlen), „raunt“ und „schabt“ sind treffend, der Vergleich ist das gelbe Band, und alles steht im Präsens. Dein Text darf ganz anders sein.
-- Tipp der App: Frag bei jedem Sinn: Was nehme ich in diesem Augenblick wahr? Schreib erst danach ganze Sätze.
+  - P1 (Inhalt) Ich bleibe kurz vor dem Start. Bus, Anmeldung und Käsebrötchen lasse ich weg. Quelle: [/schildern/schreiben/#einstieg](../../../schildern/schreiben/#einstieg)
+  - P2 (Inhalt) Ich spreche mindestens drei Sinne an, etwa mit dem Geruch der Bahn, dem knackenden Lautsprecher und dem klebrigen Staffelholz. Quelle: [/schildern/sinne/#einstieg](../../../schildern/sinne/#einstieg)
+  - P3 (Inhalt) Die Aufregung sieht oder spürt man, etwa an den weichen Knien. Ich schreibe nicht nur „Ich war aufgeregt“. Quelle: [/schildern/bericht-oder-schilderung/#einstieg](../../../schildern/bericht-oder-schilderung/#einstieg)
+  - P4 (Inhalt) Ein Vergleich mit „wie“ passt zur Anspannung. Quelle: [/schildern/treffend/#vergleich](../../../schildern/treffend/#vergleich)
+- Musterantwort: Die Bahn riecht warm nach Gummi. Der Lautsprecher knackt, dann dröhnt der Name unserer Klasse über den Platz. Hinter mir klatschen die Zuschauer im Takt, immer schneller. Meine Finger kleben am glatten Staffelholz. Die Knie sind weich wie Pudding. Ich starre auf die weiße Linie und höre nur noch mein eigenes Atmen.
+- Tipp der App: Frag zuerst: Welche Notizen gehören in die Sekunden vor dem Start? Mit welchem Sinn nimmst du sie wahr?
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#schildern-selbst](../?via=tutor#schildern-selbst)

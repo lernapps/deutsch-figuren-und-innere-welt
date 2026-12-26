@@ -41,6 +41,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon können sollte, und hat höchstens zwei Aufgaben zur Kontrolle. Erklär mit dem Inhalt der Seite und frag nach, ob das Kind ihn verstanden hat. Üben kann es das in anderen Apps; welche das sind, steht hier: https://lernapps.net/apps/map/deutsch/c/spannend-erzaehlen/
 
+In diesem Kapitel lässt du andere einen Augenblick miterleben, an dem sie nicht waren. Dafür brauchst du etwas, das du
+vom Erzählen kennst.
+
 Kannst du das schon? Ich kann eine Geschichte mit Spannungsbogen, wörtlicher Rede und treffenden Wörtern lebendig erzählen.
 
 Für dieses Kapitel brauchst du vor allem die **treffenden Wörter**. „Er ging zur Tür“ sagt wenig. „Er tappte zur Tür“ zeigt, wie er geht.
@@ -49,4 +52,4 @@ Kurztest: In welchem Satz steht das treffendste Verb für jemanden, der Angst ha
 - Ida geht über den Flur.: „Geht“ sagt nicht, wie Ida sich bewegt.
 - Ida huscht über den Flur. ✓: „Huscht“ heißt schnell und leise.
 - Ida trampelt über den Flur.: „Trampeln“ ist laut. Das passt nicht zu jemandem, der nicht gehört werden will.
-- Ida macht sich über den Flur.: „Sich machen“ zeigt keine Bewegung, die man sehen oder hören kann.
+- Ida läuft über den Flur.: „Läuft“ sagt nicht, ob Ida leise ist.
