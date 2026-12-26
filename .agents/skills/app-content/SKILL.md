@@ -25,13 +25,25 @@ Gebaut (Wiederholungsseiten `das-brauchst-du`, Seiten in der Reihenfolge von `ch
 |---|---|---|---|
 | `belege` | das-brauchst-du, zeile-waehlen, belege-pruefen, selbst-belegen | Belegsuche (zeile, aussage, pruefen), offene Aufgabe | vor-dem-auftritt |
 | `konstellation` | das-brauchst-du, haupt-und-neben, schaubild, wandel | Figurenkarte, Sortieren, Figurenkonstellation (auch vorher/nachher), offene Aufgabe | konstellation-seifenkiste, konstellation-grossvater (KHM 78) |
-| `charakterisierung` | direkt-indirekt, treppe, aufbau, schreiben | Sortieren, Deutungstreppe, Figurenkarte, Markieren, Schreibfahrplan, offene Aufgabe | charakterisierung-bohnen |
+| `charakterisierung` | direkt-indirekt, treppe, aufbau, schreiben | Sortieren, Deutungstreppe, Figurenkarte, Markieren, Schreibfahrplan, offene Aufgabe | charakterisierung-bohnen, charakterisierung-fahrradkette |
 | `monolog` | das-brauchst-du, erkennen, merkmale, rueckseite, schreiben | Sortieren, Markieren, generierte Frage, Figurenkarte Rückseite, Schreibfahrplan, offene Aufgabe | monolog-kuchen, monolog-skizzenheft |
 | `schildern` | das-brauchst-du, sinne, bericht-oder-schilderung, treffend, schreiben | Sinnesrad, Sortieren (Satzpaare), Schreibfahrplan, offene Aufgabe | eigene Beispielsätze in den Seiten und Daten |
 
 ## Content structure
 
-Seite: `einstieg` (Ich-Satz, Modell als Treppe), `beispiel` (richtig und falsch belegt, typischer Fehler), `uebung` (von wörtlich über indirekt zu „kein Beleg“, dann umgekehrt, dann eine Frage). Das Kapitel endet mit einer offenen Aufgabe (`open-task`) mit Checkliste und Musterlösung. Jedes Kapitel beginnt mit einer Wiederholung (`recap`), wo eine Voraussetzung von außen kommt. Beispiele nutzen Aussagen, die in keiner Übung vorkommen.
+Jede Seite außer den Wiederholungen (Nachtrag 7 der Epic-Regeln, `regeln.md`):
+
+1. Text ohne Überschrift: Anschluss an die vorige Seite und wozu, an einer Lage des Kindes. Kein „Ich kann …“.
+2. `fund`: ein Textblock mit ausgedachtem Material und eine Frage, an der das Kind den Kern selbst bemerkt. Fragetexte stellen kein Markdown dar, darum steht Material im Textblock davor.
+3. Eine Erklärung als Fließtext, die den Fund erklärt, mit genau einem `**Merke: …**` am Ende. Definitionskarten nur für neue Fachwörter, Tabellen nur, wenn die Übungen darin nachschlagen. Keine zweite Box mit demselben Inhalt, keine Liste, die eine folgende Aufgabe beantwortet.
+4. Übungen von leicht zu schwer; keine Rückmeldung nennt die Lösung.
+5. Am Kapitelende `open-task` mit Lage, Adressat, gedrucktem Material, Checkliste mit dem Inhalt, den die Antwort an diesem Material braucht (drei bis vier Punkte, höchstens ein Formpunkt), und Musterlösung. Sie verlangt Transfer oder Urteil: nicht der Fall, den die Übungen davor schon zerlegt haben.
+
+Wiederholungsseiten beginnen mit einem Satz Wozu. Die Beispiele verraten keine Übung.
+
+Offene Aufgaben: `selbst-belegen` (Antwort an Mika), `wandel` (Antwort an Jonte), `treppe` (Antwort an Jaro), `charakterisierung/schreiben` (Lennart, Text `charakterisierung-fahrradkette`), `monolog/schreiben` (Kemals Monolog), `treffend` (Bildunterschrift), `schildern/schreiben` (an Milo).
+
+Fachliche Entscheidungen: Im Schaubild je Paar ein Pfeil, die Art, um die sich die Geschichte dreht (Arten dürfen sich überschneiden, das ist Übungsstoff). Zum inneren Monolog gehören Ich-Form, Präsens, kein Redebegleitsatz, Gedanken und Gefühle; Fragen, Ausrufe, Abbrüche sind nur typisch.
 
 ## Terminology
 

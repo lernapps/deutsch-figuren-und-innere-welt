@@ -133,10 +133,10 @@ page, which a link. -->
 - [x] Kapitel Innerer Monolog nach Nachtrag 7, Merkmale trennen (Pflicht, typisch), Kemals Monolog; ich selbst
 - [x] Kapitel Schildern nach Nachtrag 7, Anzeige entfernen, offene Aufgaben mit Notizen als Material; ich selbst
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
+- [x] (skipped: Kind- und Fachsicht prüft zuletzt der Fable-Prüfer (Überarbeitungsauftrag Schritt 6) auf allen geänderten Seiten) A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] (skipped: Fable-Prüfer nach der Vorschau (Überarbeitungsauftrag Schritt 6) deckt Kind- und Fachsicht ab) Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] (skipped: Fable-Prüfer nach der Vorschau (Überarbeitungsauftrag Schritt 6) deckt Kind- und Fachsicht ab) A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
