@@ -7,22 +7,48 @@ scope: |
   verwandt, verfeindet, verliebt, abhängig oder Rivalen. Nur „verliebt“ und „abhängig“ haben eine Richtung. Jeder Pfeil
   braucht eine Textstelle; ohne Stelle gibt es keinen Pfeil.
 blocks:
+  - type: text
+    text: |
+      Du weißt jetzt, wer in der Mitte steht. Willst du jemandem erklären, warum es in einer Geschichte Streit gibt, braucht
+      es mehr als eine Figur: Du musst zeigen, wer mit wem wie zu tun hat, und das geht mit einem Bild schneller als mit
+      vielen Sätzen.
+  - type: section
+    id: fund
+    title: Ein Pfeil für zwei Cousins
+    blocks:
+      - type: single-choice
+        id: welcher-pfeil
+        text: |
+          Lies (ausgedacht): *Tom und Arda sind Cousins. Beide wollen das Solo beim Schulkonzert, aber nur einer bekommt es.*
+          Die Geschichte erzählt, wie beide darum üben. Zwischen Tom und Arda soll **ein** Pfeil. Welche Beschriftung sagt am
+          meisten über diese Geschichte?
+        options:
+          - text: verwandt
+            correct: false
+            info: Das stimmt, erklärt aber nicht, warum die beiden in der Geschichte etwas miteinander zu tun haben.
+          - text: Rivalen
+            correct: true
+            info: Beide wollen dasselbe, und nur einer kann es bekommen. Darum geht es hier.
+          - text: verfeindet
+            correct: false
+            info: Von Streit oder Abneigung steht nichts da. Man kann um etwas wetteifern, ohne sich zu hassen.
+          - text: abhängig
+            correct: false
+            info: Keiner braucht den anderen, um weiterzukommen.
+        explanation: Zwei Wörter können gleichzeitig stimmen. Der Pfeil zeigt, was in der Geschichte zählt.
   - type: section
     id: einstieg
-    title: Figuren auf einer Fläche
+    title: Was die Pfeile sagen
     blocks:
-      - type: text
-        text: |
-          Ich kann die Beziehungen zwischen den Figuren eines Textes in einem Schaubild darstellen und erklären.
-
-          Stell dir vor, die Figurenkarten liegen auf einem Tisch. Aus dem Feld „Beziehungen“ werden nun **Pfeile** zwischen den Karten. Das Ergebnis heißt **Figurenkonstellation**: Sie zeigt, wer mit wem wie verbunden ist. Jeder Pfeil braucht eine **Textstelle**.
       - type: definition
         term: Figurenkonstellation
         explanation: Ein Schaubild, das die Figuren eines Textes und ihre Beziehungen zueinander zeigt.
-  - type: section
-    id: regel
-    title: Sechs Arten von Beziehungen
-    blocks:
+      - type: text
+        text: |
+          Jedes Paar bekommt höchstens einen Pfeil. Das geht nicht immer glatt auf: Cousins können Rivalen sein, Freundinnen
+          können voneinander abhängen. Dann nimmst du die Art, um die sich die Geschichte dreht. Das andere vergisst du
+          nicht, es steht auf der Figurenkarte unter Beziehungen. Damit das Bild nicht bloß dein Gefühl wiedergibt, braucht
+          jeder Pfeil eine **Textstelle**: etwas, das die beiden tun oder sagen. Findest du keine, gehört dort kein Pfeil hin.
       - type: table
         caption: Welche Art passt?
         header: [Art, Daran erkennst du sie]
@@ -35,25 +61,12 @@ blocks:
           - [Rivalen, "Beide wollen dasselbe, und nur eine Seite kann es bekommen."]
       - type: text
         text: |
-          Zwei Arten haben eine **Richtung**, weil sie nur von einer Seite ausgehen können: „A ist verliebt in B“ heißt nicht, dass B auch in A verliebt ist. Genauso bei „A ist abhängig von B“. Die Pfeilspitze zeigt auf die Figur, in die jemand verliebt ist oder von der jemand abhängt. Bei den anderen vier gilt der Pfeil für beide.
+          Zwei Arten haben eine **Richtung**, weil sie nur von einer Seite ausgehen können: „A ist verliebt in B“ heißt
+          nicht, dass B auch in A verliebt ist, und wer abhängig ist, braucht die andere Figur, nicht umgekehrt. Die
+          Pfeilspitze zeigt auf die Figur, in die jemand verliebt ist oder von der jemand abhängt. Bei den anderen Arten gilt
+          der Pfeil für beide.
 
-          **Merke:** Erst die Textstelle suchen, dann die Art wählen. Frag: Was tun oder sagen die beiden zueinander?
-  - type: section
-    id: beispiel
-    title: Beispiel und typischer Fehler
-    blocks:
-      - type: example
-        title: Ben, Ole und Frau Sommer
-        blocks:
-          - type: text
-            text: |
-              *„Ich zuerst!“, rief Ben. Er und Ole wollten beide der Torwart sein. Frau Sommer, die Trainerin, hatte die Handschuhe. Ohne sie konnte keiner ins Tor.*
-
-              **Richtig:** Ben und Ole: Rivalen („wollten beide der Torwart sein“). Ben ist abhängig von Frau Sommer („Ohne sie konnte keiner ins Tor“).
-
-              **Falsch:** „Ben und Ole sind verfeindet, denn sie reden laut.“ Beide wollen denselben Platz, mehr steht nicht da. Dass sie sich hassen, hat man sich nur dazugedacht.
-
-              **Falsch:** „Frau Sommer ist abhängig von Ben.“ Die Richtung ist vertauscht: Ben braucht die Handschuhe, nicht Frau Sommer.
+          **Merke: Frag bei jedem Paar, was die beiden in dieser Geschichte miteinander tun.**
   - type: section
     id: text
     title: Die Seifenkiste
@@ -74,7 +87,7 @@ blocks:
         nojs: { file: konstellation-seifenkiste, as: markdown }
   - type: section
     id: uebung
-    title: Übung
+    title: Jetzt zeichnest du
     blocks:
       - type: text
         text: Erst leicht. Welche Art zeigt jeder Satz?
@@ -96,6 +109,25 @@ blocks:
         text: Steht im Schaubild „A ist verliebt in B“, dann ist B auch in A verliebt.
         answer: false
         explanation: „Verliebt“ hat eine Richtung. Ob die andere Figur dasselbe fühlt, muss der Text eigens zeigen.
+      - type: single-choice
+        id: schwestern
+        text: |
+          Lies (ausgedacht): *Seit dem Streit um das Zimmer redet Lea nicht mehr mit ihrer Schwester Mona. Lea vermisst die
+          Abende mit ihr.* Die Geschichte handelt davon. Welcher Pfeil gehört zwischen Lea und Mona?
+        options:
+          - text: verwandt
+            correct: false
+            info: Schwestern sind sie auch, aber daran ändert der Streit nichts. Worum dreht sich die Geschichte?
+          - text: befreundet
+            correct: false
+            info: Lea wünscht sich die gemeinsamen Abende zurück, doch gerade reden sie nicht miteinander.
+          - text: verfeindet
+            correct: true
+            info: Der Streit und das Schweigen bestimmen, was zwischen den beiden gerade ist.
+          - text: Rivalen
+            correct: false
+            info: Um das Zimmer wurde gestritten, aber jetzt wetteifern sie um nichts.
+        explanation: Verwandt und verfeindet können beide stimmen. Die Geschichte erzählt vom Streit.
       - type: text
         text: |
           Jetzt das Schaubild. Wähle **Figur A**, **Figur B** und die **Art**, bei „verliebt“ und „abhängig“ auch die **Richtung**, und drück „Pfeil setzen“. Ein neuer Pfeil für dasselbe Paar ersetzt den alten. Fang mit drei Figuren an.

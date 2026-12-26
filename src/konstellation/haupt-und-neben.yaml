@@ -1,44 +1,52 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Haupt- und Nebenfiguren
-description: Erkennen, um welche Figur sich eine Geschichte dreht, bevor du ein Schaubild zeichnest.
+description: "Erkennen, um welche Figur sich eine Geschichte dreht."
 competencies: [figurenkonstellation]
 scope: |
   Eine Hauptfigur ist die Figur, um deren Ziel oder Problem sich die Geschichte dreht; über sie erfährt man am meisten.
   Nebenfiguren helfen, stören oder begleiten. Wer zuerst genannt wird oder gewinnt, ist nicht deshalb die Hauptfigur.
 blocks:
+  - type: text
+    text: |
+      Eine Aussage über eine Figur kannst du jetzt belegen. Geschichten haben aber meist mehrere Figuren. Wenn du zu Hause
+      erzählst, was du gelesen hast, fängst du nicht beim Postboten an, sondern bei der Figur, um die es geht.
+  - type: section
+    id: fund
+    title: Um wen geht es?
+    blocks:
+      - type: single-choice
+        id: um-wen
+        text: |
+          Lies (ausgedacht): *Der Postbote klingelte und gab Ida ein Päckchen. Ida sah es nicht einmal an. Seit dem Morgen
+          suchte sie ihren Schlüssel und hatte Angst, zu spät zu kommen. Ihr Vater half ihr beim Suchen.*
+
+          Um wen dreht sich diese Geschichte?
+        options:
+          - text: Um den Postboten, denn er kommt als Erster vor.
+            correct: false
+            info: Er steht zwar am Anfang, hat aber kein Problem und kein Ziel. Er bringt nur etwas.
+          - text: Um Ida, denn sie hat ein Problem und Angst.
+            correct: true
+            info: Ihr Schlüssel treibt alles an, und du erfährst, was sie fühlt.
+          - text: Um den Vater, denn er hilft beim Suchen.
+            correct: false
+            info: Er ist nur da, weil Ida ihren Schlüssel sucht.
+        explanation: Die Geschichte dreht sich um die Figur, deren Problem erzählt wird.
   - type: section
     id: einstieg
-    title: Um wen geht es?
+    title: Die Mitte finden
     blocks:
       - type: text
         text: |
-          Ich kann in einem Text bestimmen, welche Figur die Hauptfigur ist und welche Figuren Nebenfiguren sind.
+          Ida steht in der Mitte, weil sich alles um ihr Problem dreht und du erfährst, was sie fühlt. So eine Figur heißt
+          **Hauptfigur**. Die anderen helfen ihr, stehen ihr im Weg oder begleiten sie, so wie der Vater. Sie heißen
+          **Nebenfiguren**. Dass jemand zuerst genannt wird oder am Ende gewinnt, sagt darüber nichts. Entscheidend ist,
+          um wessen Ziel oder Problem es geht.
 
-          Bevor du zeigst, wie die Figuren zueinander stehen, brauchst du die Mitte. Die **Hauptfigur** ist die Figur, um deren Ziel oder Problem sich die Geschichte dreht. Deshalb erfährst du über sie am meisten: was sie tut, denkt und fühlt. **Nebenfiguren** helfen ihr, stehen ihr im Weg oder begleiten sie.
-      - type: table
-        caption: Drei Fragen zum Entscheiden
-        header: [Frage, "Ja, dann eher …"]
-        rows:
-          - ["Dreht sich die Geschichte um das Ziel dieser Figur?", Hauptfigur]
-          - ["Erfährst du, was sie fühlt oder fürchtet?", Hauptfigur]
-          - ["Ist sie nur da, wenn sie einer anderen Figur hilft oder sie stört?", Nebenfigur]
-  - type: section
-    id: beispiel
-    title: Beispiel und typischer Fehler
-    blocks:
-      - type: example
-        title: Ida und der Schlüssel
-        blocks:
-          - type: text
-            text: |
-              *Der Postbote klingelte und gab Ida ein Päckchen. Ida sah es nicht einmal an. Seit dem Morgen suchte sie ihren Schlüssel und hatte Angst, zu spät zu kommen. Ihr Vater half ihr beim Suchen.*
-
-              **Richtig:** Ida ist die Hauptfigur. Ihr Problem ist der Schlüssel, und du erfährst, dass sie Angst hat. Der Vater und der Postbote sind Nebenfiguren.
-
-              **Falsch:** „Der Postbote ist die Hauptfigur, denn er kommt zuerst vor.“ Wer zuerst genannt wird, ist nicht deshalb wichtig. Frag, um wessen Problem es geht.
+          **Merke: Frag, wessen Problem erzählt wird.**
   - type: section
     id: uebung
-    title: Geschichte und Übung
+    title: Die Seifenkiste
     blocks:
       - type: text
         text: Lies die Geschichte. Du brauchst sie auf dieser und der nächsten Seite. Am Rand steht jede fünfte Zeilennummer.

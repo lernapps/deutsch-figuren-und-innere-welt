@@ -128,7 +128,7 @@ page, which a link. -->
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Kapitel Textbelege nach Nachtrag 7 (Musterseite zeile-waehlen, dann belege-pruefen, selbst-belegen, Wiederholung); ich selbst
-- [ ] Kapitel Figurenkonstellation nach Nachtrag 7, Überlappung der Beziehungsarten als Übung, neue offene Aufgabe; ich selbst
+- [x] Kapitel Figurenkonstellation nach Nachtrag 7, Überlappung der Beziehungsarten als Übung, neue offene Aufgabe; ich selbst
 - [ ] Kapitel Charakterisierung nach Nachtrag 7, erfundene Titel ersetzen, Text Die Fahrradkette, neue offene Aufgaben; ich selbst
 - [ ] Kapitel Innerer Monolog nach Nachtrag 7, Merkmale trennen (Pflicht, typisch), Kemals Monolog; ich selbst
 - [ ] Kapitel Schildern nach Nachtrag 7, Anzeige entfernen, offene Aufgaben mit Notizen als Material; ich selbst
