@@ -109,7 +109,7 @@ Jetzt zwei Schaubilder: **vorher** und **nachher**. Verwandt sind die drei die g
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Das irdene Schüsselchen fällt zur Erde und zerbricht. – Danach wird der Großvater noch schlechter behandelt.
-  - ✗ Die junge Frau schalt, und der Großvater seufzte nur. – Das zeigt den Stand vorher, nichts ändert sich dadurch.
+  - ✗ Die junge Frau schimpft, und der Großvater seufzt nur. – Das zeigt den Stand vorher, nichts ändert sich dadurch.
   - ✗ Der Vater fragt den Enkel, warum er nicht mit am Tisch isst. – Der Vater fragt nur, was der Junge da macht. Ändert sich schon durch die Frage etwas?
   - ✓ Der Enkel sagt, für wen er das Tröglein baut. – Die Eltern sehen, dass ihnen dasselbe geschehen könnte.
 - Lösung: Der Enkel sagt, für wen er das Tröglein baut.
@@ -136,24 +136,23 @@ Jetzt zwei Schaubilder: **vorher** und **nachher**. Verwandt sind die drei die g
 - Aufgabe: Welche Stellen zeigen, wie die Erwachsenen den Großvater jetzt anders behandeln? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „holten alsofort den alten Großvater an den Tisch“ – Sie holen ihn zurück in ihre Runde.
-  - ✗ „und noch dazu nicht einmal satt“ – Das gehört in die Zeit davor, als er in der Ecke essen musste.
-  - ✓ „sagten auch nichts, wenn er ein wenig verschüttete“ – Was früher Ekel auslöste, nehmen sie nun hin.
-  - ✗ „er sagte aber nichts und seufzte nur“ – Hier geht es um den Großvater, und zwar vor der Änderung.
-- Lösung: „holten alsofort den alten Großvater an den Tisch“; „sagten auch nichts, wenn er ein wenig verschüttete“
+  - ✓ „holten alsofort den alten Großvater an den Tisch“ (Z. 30) – Sie holen ihn zurück in ihre Runde.
+  - ✗ „und noch dazu nicht einmal satt“ (Z. 12) – Das gehört in die Zeit davor, als er in der Ecke essen musste.
+  - ✓ „sagten auch nichts, wenn er ein wenig verschüttete“ (Z. 32) – Was früher Ekel auslöste, nehmen sie nun hin.
+  - ✗ „er sagte aber nichts und seufzte nur“ (Z. 19) – Hier geht es um den Großvater, und zwar vor der Änderung.
+- Lösung: „holten alsofort den alten Großvater an den Tisch“ (Z. 30); „sagten auch nichts, wenn er ein wenig verschüttete“ (Z. 32)
 - Erklärung: Die Änderung sieht man am Tun von Sohn und Frau nach dem Wendepunkt.
 - Link: [../?via=tutor#nachher-belege](../?via=tutor#nachher-belege)
 
 ### Aufgabe schaubild-erklaeren
 
-- Aufgabe: In den Klassenchat schreibt Jonte (ausgedacht): „Der Sohn und seine Frau haben den Großvater von Anfang an lieb gehabt. Sie haben ihm sogar extra ein eigenes Schüsselchen gekauft. Nur der kleine Enkel hat sie mit seinem Gerede geärgert.“ Antworte Jonte in vier bis sechs Sätzen. Stell richtig, was nicht stimmt: Wie stehen die drei vorher zueinander, was ist der Wendepunkt, wie stehen sie nachher?
+- Aufgabe: In den Klassenchat schreibt Jonte (ausgedacht): „Der Sohn und seine Frau haben den Großvater von Anfang an lieb gehabt. Sie haben ihm sogar extra ein eigenes Schüsselchen gekauft. Nur der kleine Enkel hat sie mit seinem Gerede geärgert.“ Antworte Jonte in vier bis sechs Sätzen. Nenne mindestens zwei Zeilen und stell richtig, was nicht stimmt: Wie stehen die drei vorher zueinander, was ist der Wendepunkt, wie stehen sie nachher?
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Vorher behandeln Sohn und Frau den Großvater schlecht: Er muss hinter den Ofen und wird nicht satt. Er ist von ihnen abhängig. Quelle: [/konstellation/wandel/#einstieg](../../../konstellation/wandel/#einstieg)
+  - P1 (Inhalt) Vorher behandeln Sohn und Frau den Großvater schlecht: Er muss hinter den Ofen und wird nicht satt. Er ist von ihnen abhängig (mit Zeile). Quelle: [/konstellation/wandel/#einstieg](../../../konstellation/wandel/#einstieg)
   - P2 (Inhalt) Das hölzerne Schüsselchen ist kein Geschenk aus Liebe: Die Frau kauft es, nachdem das alte zerbrochen ist und sie geschimpft hat. Quelle: [/konstellation/wandel/#einstieg](../../../konstellation/wandel/#einstieg)
   - P3 (Inhalt) Der Enkel ärgert niemanden: Er will, dass Vater und Mutter später aus einem Tröglein essen, und das bringt die Eltern zum Umdenken. Quelle: [/konstellation/wandel/#einstieg](../../../konstellation/wandel/#einstieg)
   - P4 (Inhalt) Nachher holen sie ihn an den Tisch und schimpfen nicht mehr, wenn er etwas verschüttet. Quelle: [/konstellation/wandel/#einstieg](../../../konstellation/wandel/#einstieg)
-  - P5 (Form) Ich nenne mindestens zwei Zeilen in Klammern.
-- Musterantwort: So war es nicht, Jonte. Am Anfang stehen Sohn und Frau gegen den Großvater, der auf sie angewiesen ist: Er muss „hinter den Ofen in die Ecke“ (Z. 10) und wird nicht satt. Das Holzschüsselchen kaufen sie, nachdem das alte zerbrochen ist und die Frau geschimpft hat (Z. 18–21). Der Wendepunkt ist der Enkel: Er baut ein Tröglein, aus dem Vater und Mutter einmal essen sollen (Z. 25–27). Da weinen die Eltern, holen den Großvater „an den Tisch“ (Z. 30) und sagen nichts mehr, wenn er verschüttet (Z. 32).
+- Musterantwort: So war es nicht, Jonte. Am Anfang stehen Sohn und Frau gegen den Großvater, der auf sie angewiesen ist: Er muss „hinter den Ofen in die Ecke“ (Z. 10) und wird nicht satt. Das Holzschüsselchen kauft die Frau erst, nachdem das alte zerbrochen ist und sie geschimpft hat (Z. 18–21). Der Wendepunkt ist der Enkel: Er baut ein Tröglein, aus dem Vater und Mutter einmal essen sollen (Z. 25–27). Da weinen die Eltern, holen den Großvater „an den Tisch“ (Z. 30) und sagen nichts mehr, wenn er verschüttet (Z. 32).
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#schaubild-erklaeren](../?via=tutor#schaubild-erklaeren)

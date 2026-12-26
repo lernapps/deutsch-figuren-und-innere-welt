@@ -52,4 +52,4 @@ Kurztest: In welchem Satz steht das treffendste Verb für jemanden, der Angst ha
 - Ida geht über den Flur.: „Geht“ sagt nicht, wie Ida sich bewegt.
 - Ida huscht über den Flur. ✓: „Huscht“ heißt schnell und leise.
 - Ida trampelt über den Flur.: „Trampeln“ ist laut. Das passt nicht zu jemandem, der nicht gehört werden will.
-- Ida macht sich über den Flur.: „Sich machen“ zeigt keine Bewegung, die man sehen oder hören kann.
+- Ida läuft über den Flur.: „Läuft“ sagt nicht, ob Ida leise ist.

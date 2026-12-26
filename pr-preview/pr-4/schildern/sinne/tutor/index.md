@@ -201,7 +201,7 @@ Jetzt du. Tippe eine Wendung an und dann den Sinn. Bei zwei Sinnen reicht einer 
 
 - Aufgabe: Auf dem Pausenhof. Welcher Sinn gehört zu welchem Satz?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Die Luft flimmert über dem Asphalt. – sehen; Ein Ball knallt gegen die Wand. – hören; Aus der Mensa weht Zwiebeldunst herüber. – riechen; Mein Apfel ist herrlich säuerlich. – schmecken; Die Bank brennt an meinen Beinen. – fühlen
+- Lösung: Die Luft flimmert über dem Asphalt. – sehen; Ein Ball knallt gegen die Wand. – hören; Aus der Mensa weht Zwiebeldunst herüber. – riechen; Mein Apfel ist herrlich säuerlich. – schmecken; Die Bank brennt an meinen Beinen. – fühlen; Die Pause dauert zwanzig Minuten. – kein Sinneseindruck
 - Erklärung: „Flimmert“ sieht man, „knallt“ hört man, „Dunst“ riecht man, „säuerlich“ schmeckt man, „brennt an den Beinen“ fühlt man.
 - Link: [../?via=tutor#pausenhof](../?via=tutor#pausenhof)
 

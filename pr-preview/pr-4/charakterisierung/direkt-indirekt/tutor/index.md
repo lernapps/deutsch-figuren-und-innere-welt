@@ -175,7 +175,7 @@ Jetzt umgekehrt. Die Sätze zeigen nur. Welche Eigenschaft schließt du daraus?
 
 - Aufgabe: Ordne jedem Verhalten die passende Eigenschaft zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Sie schraubt das alte Radio auf, um zu sehen, wie es klingt. – neugierig; Er bindet seinem Bruder zum fünften Mal den Schuh und lächelt. – geduldig; Sie verschenkt die letzte Eintrittskarte an das Kind hinter ihr. – großzügig; Er sucht seine Brille, die auf seiner Stirn sitzt. – zerstreut
+- Lösung: Sie schraubt das alte Radio auf, um zu sehen, wie es innen aussieht. – neugierig; Er bindet seinem Bruder zum fünften Mal den Schuh und lächelt. – geduldig; Sie verschenkt die letzte Eintrittskarte an das Kind hinter ihr. – großzügig; Er sucht seine Brille, die auf seiner Stirn sitzt. – zerstreut
 - Erklärung: Die Eigenschaft steht in keinem Satz. Du erschließt sie aus dem, was die Figur tut.
 - Link: [../?via=tutor#tun-eigenschaft](../?via=tutor#tun-eigenschaft)
 

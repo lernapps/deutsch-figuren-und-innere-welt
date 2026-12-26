@@ -60,8 +60,8 @@ B: *Leer? Das kann nicht sein! Natürlich, die Treppe … Mir wird ganz heiß. I
 ### In vier Stationen
 
 Wie im Schreibfahrplan klärst du erst, für wen und für welchen Augenblick du schreibst. Dann planst du mit der
-Rückseite, dann schreibst du, und beim Überarbeiten prüfst du jeden Satz: Ich-Form, Präsens, kein Begleitsatz, und
-nur, was die Figur jetzt wissen kann.
+Rückseite, dann schreibst du, und beim Überarbeiten prüfst du jeden Satz mit der **Checkliste**: Steht er in der
+Ich-Form? Im Präsens? Kann die Figur das jetzt wissen oder vermuten? Kommt kein Redebegleitsatz vor?
 
 **Merke: Lass einen Gedanken den nächsten auslösen.**
 
@@ -69,7 +69,7 @@ nur, was die Figur jetzt wissen kann.
 
 - Aufgabe `monolog-fahrplan` (unten)
 
-Lies noch einmal „Das Skizzenheft“. Gleich schreibst du, was Jule denkt, während die Schritte näher kommen.
+Lies noch einmal „Das Skizzenheft“. Erst prüfst du Sätze für Jules Monolog, danach schreibst du selbst, und zwar für Kemal.
 
 Interaktiv: Nach dem Training war die Umkleide fast leer. Nur Jule band noch ihre Schuhe. Auf der Bank neben ihr lag Kemals Tasche. Ein blaues Heft war herausgerutscht. Jule hob es auf, und es klappte von allein auf. Auf der Seite sprang ein Mädchen nach einem Ball. Es hatte Jules Zopf und Jules Stirnband. Darunter stand: „So will ich auch einmal springen.“ Jule wurde heiß im Gesicht. Kemal zeigte niemandem, was er zeichnete. Das wusste die ganze Mannschaft. Gestern erst hatte er das Heft schnell weggezogen, als der Trainer einen Blick darauf werfen wollte. Da quietschte die Tür zur Turnhalle. „Jule, bist du noch da?“, rief Kemal. Seine Schritte kamen näher. Jule stand mit dem offenen Heft in der Hand da.
 
@@ -78,6 +78,8 @@ Interaktiv: Nach dem Training war die Umkleide fast leer. Nur Jule band noch ihr
 - Aufgabe `ueberarbeiten` (unten)
 
 ### Und was denkt Kemal?
+
+Interaktiv: Nach dem Training war die Umkleide fast leer. Nur Jule band noch ihre Schuhe. Auf der Bank neben ihr lag Kemals Tasche. Ein blaues Heft war herausgerutscht. Jule hob es auf, und es klappte von allein auf. Auf der Seite sprang ein Mädchen nach einem Ball. Es hatte Jules Zopf und Jules Stirnband. Darunter stand: „So will ich auch einmal springen.“ Jule wurde heiß im Gesicht. Kemal zeigte niemandem, was er zeichnete. Das wusste die ganze Mannschaft. Gestern erst hatte er das Heft schnell weggezogen, als der Trainer einen Blick darauf werfen wollte. Da quietschte die Tür zur Turnhalle. „Jule, bist du noch da?“, rief Kemal. Seine Schritte kamen näher. Jule stand mit dem offenen Heft in der Hand da.
 
 - Aufgabe `kemal-monolog` (unten)
 
@@ -145,8 +147,7 @@ Interaktiv: Nach dem Training war die Umkleide fast leer. Nur Jule band noch ihr
   - Nr. 40: An welche Station gehört jeder Schritt? Tippe eine Karte an und dann eine Station. Anlass: Bei der Lesung spielst du die Figur und sprichst aus, was sie sonst für sich behält. Für wen: deine Zuhörerinnen und Zuhörer Schreibform: Innerer Monolog - „Ich streiche ‚dachte ich‘ aus meinem Text.“ - „Ich lasse die Figur in der Ich-Form mit sich selbst sprechen.“ - „Ich lege fest, in welchem Augenblick der Geschichte die Figur denkt.“ - „Ich überlege, was die Figur in diesem Augenblick noch nicht wissen kann.“ - „Ich lese meinen Monolog laut vor und höre, ob er nach der Figur klingt.“ → Lösung: - „Ich streiche ‚dachte ich‘ aus meinem Text.“ → 4 Überarbeiten - „Ich lasse die Figur in der Ich-Form mit sich selbst sprechen.“ → 3 Schreiben - „Ich lege fest, in welchem Augenblick der Geschichte die Figur denkt.“ → 1 Ziel und Adressat oder 2 Plan - „Ich überlege, was die Figur in diesem Augenblick noch nicht wissen kann.“ → 2 Plan - „Ich lese meinen Monolog laut vor und höre, ob er nach der Figur klingt.“ → 4 Überarbeiten
   - Nr. 41: An welche Station gehört jeder Schritt? Tippe eine Karte an und dann eine Station. Anlass: Bei der Lesung spielst du die Figur und sprichst aus, was sie sonst für sich behält. Für wen: deine Zuhörerinnen und Zuhörer Schreibform: Innerer Monolog - „Ich lege fest, in welchem Augenblick der Geschichte die Figur denkt.“ - „Ich streiche ‚dachte ich‘ aus meinem Text.“ - „Ich lasse die Figur in der Ich-Form mit sich selbst sprechen.“ - „Ich notiere Gedanken, Gefühle und Ziele auf der Rückseite der Karte.“ - „Ich überlege, was die Figur in diesem Augenblick noch nicht wissen kann.“ → Lösung: - „Ich lege fest, in welchem Augenblick der Geschichte die Figur denkt.“ → 1 Ziel und Adressat oder 2 Plan - „Ich streiche ‚dachte ich‘ aus meinem Text.“ → 4 Überarbeiten - „Ich lasse die Figur in der Ich-Form mit sich selbst sprechen.“ → 3 Schreiben - „Ich notiere Gedanken, Gefühle und Ziele auf der Rückseite der Karte.“ → 2 Plan - „Ich überlege, was die Figur in diesem Augenblick noch nicht wissen kann.“ → 2 Plan
   - Nr. 42: An welche Station gehört jeder Schritt? Tippe eine Karte an und dann eine Station. Anlass: Die Geschichte sagt nicht, was die Figur in diesem Augenblick denkt. Du füllst die Lücke. Für wen: deine Mitschülerinnen und Mitschüler Schreibform: Innerer Monolog - „Ich lege fest, in welchem Augenblick der Geschichte die Figur denkt.“ - „Ich lese meinen Monolog laut vor und höre, ob er nach der Figur klingt.“ - „Ich lasse die Figur in der Ich-Form mit sich selbst sprechen.“ - „Ich notiere Gedanken, Gefühle und Ziele auf der Rückseite der Karte.“ - „Ich überlege, was die Figur in diesem Augenblick noch nicht wissen kann.“ → Lösung: - „Ich lege fest, in welchem Augenblick der Geschichte die Figur denkt.“ → 1 Ziel und Adressat oder 2 Plan - „Ich lese meinen Monolog laut vor und höre, ob er nach der Figur klingt.“ → 4 Überarbeiten - „Ich lasse die Figur in der Ich-Form mit sich selbst sprechen.“ → 3 Schreiben - „Ich notiere Gedanken, Gefühle und Ziele auf der Rückseite der Karte.“ → 2 Plan - „Ich überlege, was die Figur in diesem Augenblick noch nicht wissen kann.“ → 2 Plan
-  - Nr. 43: An welche Station gehört jeder Schritt? Tippe eine Karte an und dann eine Station. Anlass: Die Geschichte sagt nicht, was die Figur in diesem Augenblick denkt. Du füllst die Lücke. Für wen: deine Mitschülerinnen und Mitschüler Schreibform: Innerer Monolog - „Ich breche einen Satz ab, wenn die Figur erschrickt.“ - „Ich lege fest, in welchem Augenblick der Geschichte die Figur denkt.“ - „Ich notiere Gedanken, Gefühle und Ziele auf der Rückseite der Karte.“ - „Ich lese meinen Monolog laut vor und höre, ob er nach der Figur klingt.“ - „Ich überlege, was die Figur in diesem Augenblick noch nicht wissen kann.“ → Lösung: - „Ich breche einen Satz ab, wenn die Figur erschrickt.“ → 3 Schreiben - „Ich lege fest, in welchem Augenblick der Geschichte die Figur denkt.“ → 1 Ziel und Adressat oder 2 Plan - „Ich notiere Gedanken, Gefühle und Ziele auf der Rückseite der Karte.“ → 2 Plan - „Ich lese meinen Monolog laut vor und höre, ob er nach der Figur klingt.“ → 4 Überarbeiten - „Ich überlege, was die Figur in diesem Augenblick noch nicht wissen kann.“ → 2 Plan
-- Hier stehen die Nummern 1 bis 43 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 42 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe erster-satz
 
@@ -176,13 +177,13 @@ Interaktiv: Nach dem Training war die Umkleide fast leer. Nur Jule band noch ihr
 
 ### Aufgabe kemal-monolog
 
-- Aufgabe: Ihr plant eine Lesung zu „Das Skizzenheft“. Jemand soll Kemal spielen: den Augenblick, in dem er in der Tür steht und Jule mit dem offenen Heft sieht. Schreib seinen inneren Monolog in sechs bis zehn Sätzen. Die Zuhörer sollen merken, was er weiß und was er nicht weiß. Die Geschichte steht oben auf dieser Seite.
+- Aufgabe: Ihr plant eine Lesung zu „Das Skizzenheft“. Jemand soll Kemal spielen: den Augenblick, in dem er in der Tür steht und Jule mit dem offenen Heft sieht. Schreib seinen inneren Monolog in sechs bis zehn Sätzen. Die Zuhörer sollen merken, was er weiß und was er nicht weiß. Die Geschichte steht darüber.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Kemal sieht, dass Jule sein offenes Heft in der Hand hält, und fragt sich, ob sie die Zeichnung gesehen hat. Quelle: [/monolog/rueckseite/#einstieg](../../../monolog/rueckseite/#einstieg)
   - P2 (Inhalt) Er denkt an das Bild mit Zopf und Stirnband und an den Satz darunter, denn beides hat er selbst gemacht. Quelle: [/monolog/rueckseite/#einstieg](../../../monolog/rueckseite/#einstieg)
   - P3 (Inhalt) Was Jule davon hält, weiß er nicht. Er vermutet oder fragt es nur. Quelle: [/monolog/rueckseite/#einstieg](../../../monolog/rueckseite/#einstieg)
   - P4 (Form) Ich schreibe in der Ich-Form und im Präsens, ohne Redebegleitsatz.
-- Musterantwort: Da ist sie ja. Und was hält sie da? Mein Heft. Offen! Hat sie die Seite gesehen? Den Zopf, das Stirnband … und den Satz darunter? Mir wird ganz heiß. Vielleicht hat sie gar nicht richtig hingeschaut. Doch, sie schaut mich so an. Findet sie das jetzt komisch? Ich tue einfach so, als ob … nein, ich frage sie.
+- Musterantwort: Da ist sie ja. Und was hält sie da? Mein Heft, offen! Hat sie die Seite gesehen? Den Zopf, das Stirnband … und den Satz darunter? Mir wird ganz heiß. Vielleicht hat sie gar nicht richtig hingeschaut. Doch, sie schaut mich so an. Findet sie das jetzt komisch? Ich tue einfach so, als ob … nein, ich frage sie.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#kemal-monolog](../?via=tutor#kemal-monolog)

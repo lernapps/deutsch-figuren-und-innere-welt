@@ -71,7 +71,7 @@ Jetzt die Ersatzprobe an vielen Wörtern.
 
 - **Vergleich**: Ein Bild mit „wie“, zum Beispiel „Der Schnee liegt wie eine dicke Decke auf dem Dach.“ Er zeigt etwas Unbekanntes mit etwas, das man kennt.
 
-Manchmal reicht ein Wort nicht. Dann hilft ein Bild: „Der Schnee liegt wie eine dicke Decke auf dem Dach.“ Ein guter
+Manchmal reicht ein Wort nicht. Dann hilft ein Bild, etwa: „Die Pfütze glänzt wie ein Spiegel.“ Ein guter
 Vergleich besteht drei Fragen: Kennt man das Bild? Hat es genau die Eigenschaft, um die es geht? Passt es zur
 Stimmung? „Nass wie etwas sehr Nasses“ zeigt nichts Neues.
 
@@ -86,8 +86,8 @@ Stimmung? „Nass wie etwas sehr Nasses“ zeigt nichts Neues.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Der Hund kommt rein und macht etwas mit seinem Fell. – „Kommt rein“ und „macht etwas“ passen fast immer. Du siehst nicht, wie.
   - ✓ Der Hund tappt herein und schüttelt sein triefendes Fell. – „Tappt“, „schüttelt“ und „triefend“ zeigen Schritte, Bewegung und Nässe.
-  - ✗ Der Hund kommt rein, und das ist wirklich sehr nass. – „Sehr“ macht lauter, aber du siehst nicht mehr.
-  - ✗ Der nasse Hund ist auf eine schöne Art nass und kommt. – „Schön“ ist ein Urteil und zeigt nichts.
+  - ✗ Der nasse Hund läuft ins Haus und ist sehr nass. – „Sehr“ macht lauter, aber du siehst nicht mehr.
+  - ✗ Der schöne Hund kommt langsam durch die Tür ins Haus. – „Schön“ ist ein Urteil und zeigt nichts.
 - Lösung: Der Hund tappt herein und schüttelt sein triefendes Fell.
 - Erklärung: Genaue Wörter zeigen, wie etwas ist, nicht nur, dass es so ist.
 - Link: [../?via=tutor#hund-fund](../?via=tutor#hund-fund)
@@ -166,7 +166,7 @@ Stimmung? „Nass wie etwas sehr Nasses“ zeigt nichts Neues.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der See liegt glatt wie ein Spiegel. – Einen Spiegel kennt jeder, er ist glatt, und er ist still.
   - ✗ Der See liegt glatt wie ein Trampolin. – Ein Trampolin steht für Springen und Wippen. Das passt nicht zur stillen Stimmung.
-  - ✗ Die Luft ist kalt wie ein Eis am Stiel. – Ein Eis ist kalt, aber es klingt nach Sommer und Naschen. Das passt nicht zur stillen Stimmung am Morgen.
+  - ✗ Die Luft ist kalt wie flüssiger Stickstoff im Labor. – Flüssigen Stickstoff hat kaum jemand schon gespürt. Ein Vergleich braucht ein Bild, das man kennt.
   - ✗ Die Luft ist kalt wie ein Sommernachmittag. – Ein Sommernachmittag ist nicht kalt. Die Eigenschaft fehlt.
 - Lösung: Der See liegt glatt wie ein Spiegel.
 - Erklärung: Ein Vergleich braucht ein bekanntes Bild mit der passenden Eigenschaft und Stimmung.
