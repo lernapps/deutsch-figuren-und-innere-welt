@@ -1,58 +1,56 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Deinen Monolog schreiben
-description: Einen inneren Monolog planen, schreiben und mit der Checkliste prüfen.
+description: "Einen inneren Monolog aus dem Plan schreiben und überarbeiten."
 competencies: [innerer-monolog]
 scope: |
-  Zur Leerstelle in „Das Skizzenheft“ schreiben die Lernenden Jules inneren Monolog. Checkliste: Ich-Form; Präsens;
-  jeder Gedanke passt zu dem, was Jule weiß und fühlt; kein Redebegleitsatz. Fragen, Ausrufe und abgebrochene Sätze
-  machen ihn sprunghaft. Verschiedene Deutungen von Jules Gefühlen sind möglich, wenn sie zum Text passen.
+  Zur Leerstelle in „Das Skizzenheft“ üben die Lernenden an Jule und schreiben dann Kemals inneren Monolog in dem
+  Augenblick, in dem er Jule mit dem offenen Heft sieht. Er weiß, was er gezeichnet hat, aber nicht, was Jule davon hält.
+  Checkliste: Ich-Form, Präsens, kein Redebegleitsatz, nur, was die Figur wissen oder vermuten kann.
 blocks:
+  - type: text
+    text: |
+      Die Rückseite ist dein Plan. Jetzt wird daraus ein Text, den jemand vorlesen oder spielen kann, sodass die Zuhörer
+      merken, was in der Figur vorgeht.
+  - type: section
+    id: fund
+    title: Plan oder Text?
+    blocks:
+      - type: single-choice
+        id: plan-text
+        text: |
+          Oles Plan (ausgedacht): *Päckchen vergessen · heiß, peinlich · Alma Bescheid sagen.* Zwei Kinder machen daraus
+          einen Text für eine Lesung:
+
+          A: *Ich habe das Päckchen vergessen. Mir ist heiß und peinlich. Ich sage Alma Bescheid.*
+
+          B: *Leer? Das kann nicht sein! Natürlich, die Treppe … Mir wird ganz heiß. Ich sage es Alma einfach.*
+
+          Bei welchem Text erlebst du Oles Schreck mit?
+        options:
+          - text: Bei A, denn alles aus dem Plan kommt vor.
+            correct: false
+            info: Der Plan steht nur in ganzen Sätzen da. Den Schreck hört man nicht.
+          - text: Bei B, denn Ole merkt es erst beim Denken.
+            correct: true
+            info: Die Frage, der Ausruf und das „…“ zeigen, wie ihm die Treppe einfällt.
+          - text: Bei beiden gleich, denn beide stehen im Präsens.
+            correct: false
+            info: Das Präsens haben beide, aber nur B klingt wie Denken.
+        explanation: Ein Monolog ist kein Plan in Sätzen. Er zeigt, wie ein Gedanke zum nächsten führt.
   - type: section
     id: fahrplan
     title: In vier Stationen
     blocks:
       - type: text
         text: |
-          Ich kann zu einer Figur einen inneren Monolog schreiben, der ihre Gedanken und Gefühle zeigt.
+          Wie im Schreibfahrplan klärst du erst, für wen und für welchen Augenblick du schreibst. Dann planst du mit der
+          Rückseite, dann schreibst du, und beim Überarbeiten prüfst du jeden Satz: Ich-Form, Präsens, kein Begleitsatz, und
+          nur, was die Figur jetzt wissen kann.
 
-          Dafür fährst du vier Stationen ab, den **Schreibfahrplan**:
-      - type: table
-        caption: Was fragst du dich an welcher Station?
-        header: [Station, Frage]
-        rows:
-          - [
-              "**1 · Ziel und Adressat**",
-              "Für wen schreibe ich, und wozu? Welchen Augenblick der Geschichte zeige ich?",
-            ]
-          - ["**2 · Plan**", "Welche Ideen brauche ich, und in welcher Reihenfolge? (Rückseite der Karte)"]
-          - ["**3 · Schreiben**", "Wie sage ich meinen Plan in Sätzen?"]
-          - ["**4 · Überarbeiten**", "Erfüllt mein Text jede Frage der Checkliste?"]
-      - type: note
-        title: Checkliste „Innerer Monolog“
-        blocks:
-          - type: text
-            text: |
-              - Schreibst du in der Ich-Form?
-              - Schreibst du im Präsens?
-              - Passt jeder Gedanke zu dem, was die Figur weiß und fühlt?
-              - Kommt kein Redebegleitsatz wie „sagte sie“ vor?
-  - type: section
-    id: beispiel
-    title: Vom Plan zum Text
-    blocks:
-      - type: example
-        title: Ole und das Geschenk
-        blocks:
-          - type: text
-            text: |
-              **Plan:** Päckchen auf der Treppe vergessen · heiß, peinlich · Alma Bescheid sagen.
-
-              **Monolog:** Leer? Das kann nicht sein! Die Treppe … natürlich, da liegt es noch. Mir wird ganz heiß. Alle legen etwas hin, nur ich nicht. Soll ich so tun, als ob … Nein. Ich sage es Alma einfach.
-
-              **Typischer Fehler:** „Ich merkte, dass der Rucksack leer war. ‚Oh nein‘, dachte ich. Morgen lacht Alma darüber.“ Die Verben stehen in der Vergangenheit, „dachte ich“ begleitet die Worte, und was morgen passiert, weiß Ole nicht.
+          **Merke: Lass einen Gedanken den nächsten auslösen.**
   - type: section
     id: uebung
-    title: Übung
+    title: Erst an Jule üben
     blocks:
       - type: vue-component
         id: monolog-fahrplan
@@ -129,17 +127,24 @@ blocks:
             correct: true
             info: „frage ich mich“ ist ein Redebegleitsatz. Die Frage allein genügt.
         explanation: Beim Überarbeiten gehst du jeden Satz mit der Checkliste durch.
+  - type: section
+    id: selbst
+    title: Und was denkt Kemal?
+    blocks:
       - type: open-task
-        id: jule-monolog
-        task: "Schreibe Jules inneren Monolog für den Augenblick, in dem die Tür quietscht und Kemals Schritte näher kommen. Schreibe sechs bis zehn Sätze. Plane zuerst: Was denkt sie, was fühlt sie, was nimmt sie sich vor?"
+        id: kemal-monolog
+        task: |
+          Ihr plant eine Lesung zu „Das Skizzenheft“. Jemand soll Kemal spielen: den Augenblick, in dem er in der Tür steht und
+          Jule mit dem offenen Heft sieht. Schreib seinen inneren Monolog in sechs bis zehn Sätzen. Die Zuhörer sollen merken,
+          was er weiß und was er nicht weiß. Die Geschichte steht oben auf dieser Seite.
         points:
-          - { text: Ich schreibe in der Ich-Form., source: /monolog/merkmale/#einstieg }
-          - { text: "Was gerade geschieht, steht im Präsens.", source: /monolog/merkmale/#beispiel }
-          - { text: "Jeder Gedanke passt zu dem, was Jule weiß und fühlt.", source: /monolog/rueckseite/#beispiel }
-          - { text: Es gibt keinen Redebegleitsatz wie „sagte sie“., source: /monolog/merkmale/#einstieg }
-          - {
-              text: "Mindestens eine Frage an sich selbst, ein Ausruf oder ein abgebrochener Satz.",
-              source: /monolog/merkmale/#einstieg,
-            }
+          - text: Kemal sieht, dass Jule sein offenes Heft in der Hand hält, und fragt sich, ob sie die Zeichnung gesehen hat.
+            source: /monolog/rueckseite/#einstieg
+          - text: "Er denkt an das Bild mit Zopf und Stirnband und an den Satz darunter, denn beides hat er selbst gemacht."
+            source: /monolog/rueckseite/#einstieg
+          - text: Was Jule davon hält, weiß er nicht. Er vermutet oder fragt es nur.
+            source: /monolog/rueckseite/#einstieg
+          - text: Ich schreibe in der Ich-Form und im Präsens, ohne Redebegleitsatz.
+            kind: form
         solution: |
-          Das bin ja ich! Mein Zopf, mein Stirnband. Meint Kemal wirklich mich? Mein Gesicht glüht. Die Tür! Und ich halte sein Heft in der Hand. Schnell zurück damit? Nein, das sieht er doch. Gestern hat er es sogar vor dem Trainer weggezogen … Ganz ruhig, ich halte es ihm einfach hin.
+          Da ist sie ja. Und was hält sie da? Mein Heft. Offen! Hat sie die Seite gesehen? Den Zopf, das Stirnband … und den Satz darunter? Mir wird ganz heiß. Vielleicht hat sie gar nicht richtig hingeschaut. Doch, sie schaut mich so an. Findet sie das jetzt komisch? Ich tue einfach so, als ob … nein, ich frage sie.

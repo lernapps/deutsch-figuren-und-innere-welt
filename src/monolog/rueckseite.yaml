@@ -1,50 +1,53 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Die Rückseite der Karte
-description: "Vor dem Schreiben sammeln: was die Figur denkt, fühlt und sich jetzt vornimmt."
+description: "Vor dem Schreiben sammeln, was die Figur denkt, fühlt und sich vornimmt."
 competencies: [innerer-monolog]
 scope: |
   Die Rückseite der Figurenkarte sammelt zu einer Leerstelle Gedanken (Was denkt sie?), Gefühle (Was fühlt sie?) und
   Ziele (der Plan für jetzt). Ein Wunsch ist allgemein und gehört nicht zu den Zielen. Alles muss zu dem passen, was
   die Figur an dieser Stelle weiß. Geübt wird an der Geschichte „Das Skizzenheft“.
 blocks:
+  - type: text
+    text: |
+      Du weißt, wie ein Monolog klingt. Aber was soll die Figur denken? Wer gleich losschreibt, erfindet leicht Dinge, die
+      die Figur gar nicht wissen kann, und dann glaubt ihr niemand mehr. Deshalb sammelst du zuerst.
+  - type: section
+    id: fund
+    title: Was kann Ole nicht wissen?
+    blocks:
+      - type: single-choice
+        id: ole-wissen
+        text: |
+          Lies (ausgedacht): *Alle stellten ihre Päckchen auf den Tisch. Ole griff in seinen Rucksack. Der Rucksack war leer.*
+
+          Welcher Gedanke passt **nicht** zu Ole in diesem Augenblick?
+        options:
+          - text: Hab ich es auf der Treppe stehen lassen?
+            correct: false
+            info: Das kann er vermuten.
+          - text: Alle schauen gleich zu mir.
+            correct: false
+            info: Das kann er befürchten.
+          - text: Morgen bringt Papa das Päckchen vorbei.
+            correct: true
+            info: Davon steht nichts da, und Ole kann es gerade nicht wissen.
+          - text: Mir wird ganz heiß.
+            correct: false
+            info: So kann man sich in diesem Augenblick fühlen.
+        explanation: Gedanken dürfen erfunden sein, müssen aber zu dem passen, was die Figur jetzt wissen oder vermuten kann.
   - type: section
     id: einstieg
-    title: Was geht in ihr vor?
+    title: Die Rückseite der Karte
     blocks:
       - type: text
         text: |
-          Ich kann zu einer Leerstelle sammeln, was eine Figur denkt, fühlt und sich vornimmt.
+          Auf der Vorderseite der Figurenkarte steht, was man an einer Figur sieht und wie sie ist. Zum Sammeln für einen
+          Monolog drehst du sie um: Auf die **Rückseite** kommen **Gedanken** (was die Figur denkt), **Gefühle** (was sie
+          fühlt) und **Ziele** (was sie sich jetzt vornimmt). Ein Ziel ist zwar auch ein Gedanke. Du legst es aber zu den
+          Zielen, wenn es ein Plan für gleich ist: „Ich schaue auf der Treppe nach.“ Ein **Wunsch** wie „Ich wäre gern
+          ordentlicher“ sagt nicht, was Ole gleich tut, und gehört deshalb auf die Vorderseite.
 
-          Von der Figurenkarte kennst du die Vorderseite: Aussehen, Eigenschaften, Wünsche, Beziehungen. Die **Rückseite** zeigt die innere Welt:
-      - type: table
-        caption: Welche Frage gehört zu welchem Feld?
-        header: [Feld, Frage]
-        rows:
-          - ["**Gedanken**", "Was denkt sie?"]
-          - ["**Gefühle**", "Was fühlt sie?"]
-          - ["**Ziele**", "Was nimmt sie sich jetzt vor?"]
-      - type: note
-        title: Ziel oder Wunsch?
-        blocks:
-          - type: text
-            text: |
-              Ein **Ziel** ist ein Plan für jetzt: „Ich will das Heft zurücklegen.“ Es steht auf der Rückseite.
-
-              Ein **Wunsch** ist allgemein: „Ich wünschte, ich wäre mutiger.“ Er sagt nicht, was die Figur gleich tut. Wünsche stehen auf der Vorderseite.
-  - type: section
-    id: beispiel
-    title: Was weiß die Figur?
-    blocks:
-      - type: example
-        title: Ole und das Geschenk
-        blocks:
-          - type: text
-            text: |
-              Text: „Alle stellten ihre Päckchen auf den Tisch. Ole griff in seinen Rucksack. Der Rucksack war leer.“
-
-              **Passt:** Gedanke: Das Päckchen liegt noch auf der Treppe. Gefühl: Mir wird ganz heiß. Ziel: Ich sage Alma, dass ich das Geschenk morgen bringe.
-
-              **Passt nicht:** Gedanke: Morgen bringt Papa das Geschenk vorbei. Davon kann Ole an dieser Stelle nichts wissen.
+          **Merke: Sammle nur, was die Figur in diesem Augenblick wissen, fühlen oder vorhaben kann.**
   - type: section
     id: szene
     title: "Die Szene: Das Skizzenheft"
@@ -65,7 +68,7 @@ blocks:
         nojs: { file: monolog-skizzenheft }
   - type: section
     id: uebung
-    title: Übung
+    title: Jetzt sammelst du
     blocks:
       - type: single-choice
         id: ziel-oder-wunsch

@@ -1,48 +1,59 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Die Merkmale
-description: "Ich-Form, Präsens, Fragen, Ausrufe, abgebrochene Sätze: woran du einen inneren Monolog erkennst."
+description: "Woran man einen inneren Monolog erkennt: was dazugehört und was oft vorkommt."
 competencies: [innerer-monolog]
 scope: |
-  Merkmale des inneren Monologs: Ich-Form, Präsens für das, was gerade geschieht (Rückblicke dürfen in der
-  Vergangenheit stehen), kein Redebegleitsatz, sprunghafte Gedanken mit Fragen an sich selbst, Ausrufen und
-  abgebrochenen Sätzen. Nicht hier: Erzähler und Erzählperspektive als Mittel.
+  Zum inneren Monolog gehören Ich-Form, Präsens für das, was gerade geschieht (Rückblicke dürfen in der Vergangenheit
+  stehen), kein Redebegleitsatz und Gedanken und Gefühle statt einer Aufzählung von Handlungen. Sprunghafte Gedanken,
+  Fragen, Ausrufe und abgebrochene Sätze sind typisch, aber nicht Pflicht. Nicht hier: Erzähler und Erzählperspektive.
 blocks:
+  - type: text
+    text: |
+      Du erkennst einen inneren Monolog. Sobald du selbst einen schreibst, etwa für eine Lesung, soll dein Publikum merken,
+      dass da jemand denkt und nicht erzählt. Dafür musst du wissen, woran man das merkt.
+  - type: section
+    id: fund
+    title: Wo merkst du, was Nele denkt?
+    blocks:
+      - type: single-choice
+        id: zwei-entwuerfe
+        text: |
+          Nele hat ihre Fahrkarte verloren. Zwei Entwürfe (ausgedacht):
+
+          A: *Ich stehe am Gleis. Ich suche in der Tasche. Ich finde nichts.*
+
+          B: *Wo ist sie? Eben war sie noch da! Bitte nicht jetzt …*
+
+          Bei welchem merkst du, wie es Nele gerade geht?
+        options:
+          - text: Bei A, denn dort steht alles der Reihe nach.
+            correct: false
+            info: Du erfährst, was sie tut, aber nicht, was sie dabei denkt und fühlt.
+          - text: Bei B, denn dort fragt und hofft Nele.
+            correct: true
+            info: Die Frage, der Ausruf und der abgebrochene Satz zeigen, dass sie aufgeregt ist.
+          - text: Bei beiden gleich, denn beide stehen in der Ich-Form.
+            correct: false
+            info: Die Ich-Form haben beide, aber nur einer zeigt, was in ihr vorgeht.
+        explanation: Ich-Form allein macht noch keinen Monolog. Es braucht Gedanken und Gefühle.
   - type: section
     id: einstieg
-    title: So klingen Gedanken
+    title: Was dazugehört und was oft vorkommt
     blocks:
       - type: text
         text: |
-          Ich kann die Merkmale eines inneren Monologs im Text finden.
+          Vier Dinge **gehören** zu einem inneren Monolog. Die Figur spricht in der **Ich-Form**, auch wenn sie dabei über
+          andere „er“ oder „sie“ denkt. Was gerade geschieht, steht im **Präsens**, ein Rückblick darf in der Vergangenheit
+          stehen. Es gibt **keinen Redebegleitsatz** wie „denke ich“ oder „rief sie“, denn niemand erzählt. Und es stehen
+          **Gedanken und Gefühle** da, nicht nur eine Liste von Handlungen wie in Entwurf A.
 
-          Gedanken kommen nicht schön der Reihe nach. Sie springen. Deshalb hat ein innerer Monolog diese Merkmale:
-      - type: table
-        caption: Woran erkennst du einen inneren Monolog?
-        header: [Merkmal, So sieht es aus]
-        rows:
-          - ["**Ich-Form**", "Die Figur sagt „ich“ zu sich. Andere dürfen „er“ oder „sie“ heißen."]
-          - ["**Präsens**", "Was jetzt passiert, steht in der Gegenwart."]
-          - ["**Kein Redebegleitsatz**", "Kein „sage ich“, „denke ich“, „rief sie“."]
-          - ["**Sprunghafte Gedanken**", "Fragen an sich selbst, Ausrufe und abgebrochene Sätze mit „…“."]
-  - type: section
-    id: beispiel
-    title: Richtig und falsch
-    blocks:
-      - type: example
-        title: Leon auf dem Sprungturm
-        blocks:
-          - type: text
-            text: |
-              **So ist es ein innerer Monolog:** Ganz schön hoch hier. Warum habe ich Ben gesagt, dass ich springe? Umdrehen? Auf keinen Fall! Wenn er lacht, dann …
+          **Oft**, aber nicht immer, springen die Gedanken: Die Figur fragt sich etwas, ruft innerlich oder bricht einen Satz
+          mit „…“ ab, wie in Entwurf B. Ein ruhiger Gedanke kann ebenso zum Monolog gehören.
 
-              „Warum habe ich … gesagt“ schaut zurück, deshalb steht es in der Vergangenheit. Alles, was jetzt passiert, steht im Präsens.
-
-              **Typischer Fehler:** Leon stand oben. „Das ist hoch“, dachte er. Er wollte nicht umdrehen.
-
-              Hier erzählt jemand mit „er“, die Verben stehen in der Vergangenheit, „dachte er“ begleitet die Worte, und nichts springt.
+          **Merke: Ich, jetzt, ohne Begleitsatz, mit dem, was im Kopf vorgeht.**
   - type: section
     id: uebung
-    title: Übung
+    title: Jetzt prüfst du
     blocks:
       - type: true-false
         id: rueckblick-praeteritum
@@ -118,9 +129,9 @@ blocks:
           text: "{{e.lage}}\n\nSo steht es im Entwurf:\n\n{{e.text}}\n\nWelche Regel verletzt der Entwurf?"
         answer:
           value: e.merkmal
-          compare: { choice: [Ich-Form, Präsens, kein Redebegleitsatz, sprunghafte Gedanken] }
+          compare: { choice: [Ich-Form, Präsens, kein Redebegleitsatz, Gedanken und Gefühle] }
         mistakes:
           - { value: e.f1, message: "{{e.hinweis}}" }
           - { value: e.f2, message: "{{e.hinweis}}" }
           - { value: e.f3, message: "{{e.hinweis}}" }
-        hint: "Prüfe der Reihe nach: Wer spricht über wen? In welcher Zeit? Gibt es „sage ich“? Springen die Gedanken?"
+        hint: "Prüfe der Reihe nach: Wer spricht über wen? In welcher Zeit? Gibt es „sage ich“? Steht da, was die Figur denkt und fühlt?"
