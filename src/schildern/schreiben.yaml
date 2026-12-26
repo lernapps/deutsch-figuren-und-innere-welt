@@ -15,16 +15,16 @@ blocks:
     id: fund
     title: Auf dem Sprungturm
     blocks:
-      - type: single-choice
-        id: turm-zweimal
+      - type: text
         text: |
           Zwei Texte über einen Sprung (ausgedacht):
 
           A: *Ich stieg auf den Turm. Dann schaute ich runter. Dann bin ich gesprungen und das war schön.*
 
           B: *Der raue Beton kratzt an meinen Zehen. Unten glitzert das Wasser. Es riecht nach Chlor. Mein Herz hämmert.*
-
-          Was macht B zu einer Schilderung?
+      - type: single-choice
+        id: turm-zweimal
+        text: "Was macht B zu einer Schilderung?"
         options:
           - text: B erzählt, was der Reihe nach passiert.
             correct: false

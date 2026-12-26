@@ -16,16 +16,16 @@ blocks:
     id: fund
     title: Zweimal Opa Rudi
     blocks:
-      - type: single-choice
-        id: rudi-zweimal
+      - type: text
         text: |
           Zwei Sätze (ausgedacht):
 
           A: „Opa Rudi ist sparsam“, sagt die Nachbarin.
 
           B: Opa Rudi dreht die Heizung ab, sobald jemand aus dem Zimmer geht.
-
-          In welchem Satz musst du selbst darauf kommen, wie Opa Rudi ist?
+      - type: single-choice
+        id: rudi-zweimal
+        text: "In welchem Satz musst du selbst darauf kommen, wie Opa Rudi ist?"
         options:
           - text: Nur in Satz A.
             correct: false

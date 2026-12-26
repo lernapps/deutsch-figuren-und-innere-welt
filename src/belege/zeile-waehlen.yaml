@@ -15,17 +15,20 @@ blocks:
     id: fund
     title: Nervös, ohne dass es dasteht
     blocks:
-      - type: multiple-choice
-        id: nervoes-ohne-wort
+      - type: text
         text: |
           Lies diese vier Zeilen (ausgedacht):
 
           *Ella dreht ihren Stift, bis er vom Tisch fällt.*
-          *Sie liest die erste Aufgabe dreimal.*
-          *Draußen scheint die Sonne.*
-          *Ihr Füller ist blau.*
 
-          Das Wort „nervös“ steht nirgends. Welche Zeilen zeigen trotzdem, dass Ella nervös ist? Wähle alle.
+          *Sie liest die erste Aufgabe dreimal.*
+
+          *Draußen scheint die Sonne.*
+
+          *Ihr Füller ist blau.*
+      - type: multiple-choice
+        id: nervoes-ohne-wort
+        text: "Das Wort „nervös“ steht nirgends. Welche Zeilen zeigen trotzdem, dass Ella nervös ist? Wähle alle."
         options:
           - text: „Ella dreht ihren Stift, bis er vom Tisch fällt.“
             correct: true

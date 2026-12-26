@@ -16,12 +16,13 @@ blocks:
     id: fund
     title: Ein Pfeil für zwei Cousins
     blocks:
-      - type: single-choice
-        id: welcher-pfeil
+      - type: text
         text: |
           Lies (ausgedacht): *Tom und Arda sind Cousins. Beide wollen das Solo beim Schulkonzert, aber nur einer bekommt es.*
-          Die Geschichte erzählt, wie beide darum üben. Zwischen Tom und Arda soll **ein** Pfeil. Welche Beschriftung sagt am
-          meisten über diese Geschichte?
+          Die Geschichte erzählt, wie beide darum üben.
+      - type: single-choice
+        id: welcher-pfeil
+        text: "Zwischen Tom und Arda soll ein Pfeil. Welche Beschriftung sagt am meisten über diese Geschichte?"
         options:
           - text: verwandt
             correct: false
@@ -109,11 +110,13 @@ blocks:
         text: Steht im Schaubild „A ist verliebt in B“, dann ist B auch in A verliebt.
         answer: false
         explanation: „Verliebt“ hat eine Richtung. Ob die andere Figur dasselbe fühlt, muss der Text eigens zeigen.
-      - type: single-choice
-        id: schwestern
+      - type: text
         text: |
           Lies (ausgedacht): *Seit dem Streit um das Zimmer redet Lea nicht mehr mit ihrer Schwester Mona. Lea vermisst die
-          Abende mit ihr.* Die Geschichte handelt davon. Welcher Pfeil gehört zwischen Lea und Mona?
+          Abende mit ihr.* Die Geschichte handelt davon.
+      - type: single-choice
+        id: schwestern
+        text: "Welcher Pfeil gehört zwischen Lea und Mona?"
         options:
           - text: verwandt
             correct: false

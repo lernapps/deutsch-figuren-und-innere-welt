@@ -15,8 +15,7 @@ blocks:
     id: fund
     title: Plan oder Text?
     blocks:
-      - type: single-choice
-        id: plan-text
+      - type: text
         text: |
           Oles Plan (ausgedacht): *Päckchen vergessen · heiß, peinlich · Alma Bescheid sagen.* Zwei Kinder machen daraus
           einen Text für eine Lesung:
@@ -24,8 +23,9 @@ blocks:
           A: *Ich habe das Päckchen vergessen. Mir ist heiß und peinlich. Ich sage Alma Bescheid.*
 
           B: *Leer? Das kann nicht sein! Natürlich, die Treppe … Mir wird ganz heiß. Ich sage es Alma einfach.*
-
-          Bei welchem Text erlebst du Oles Schreck mit?
+      - type: single-choice
+        id: plan-text
+        text: "Bei welchem Text erlebst du Oles Schreck mit?"
         options:
           - text: Bei A, denn alles aus dem Plan kommt vor.
             correct: false

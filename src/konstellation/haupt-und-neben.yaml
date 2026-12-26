@@ -14,13 +14,13 @@ blocks:
     id: fund
     title: Um wen geht es?
     blocks:
-      - type: single-choice
-        id: um-wen
+      - type: text
         text: |
           Lies (ausgedacht): *Der Postbote klingelte und gab Ida ein Päckchen. Ida sah es nicht einmal an. Seit dem Morgen
           suchte sie ihren Schlüssel und hatte Angst, zu spät zu kommen. Ihr Vater half ihr beim Suchen.*
-
-          Um wen dreht sich diese Geschichte?
+      - type: single-choice
+        id: um-wen
+        text: "Um wen dreht sich diese Geschichte?"
         options:
           - text: Um den Postboten, denn er kommt als Erster vor.
             correct: false

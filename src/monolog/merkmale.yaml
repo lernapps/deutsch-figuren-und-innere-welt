@@ -15,16 +15,16 @@ blocks:
     id: fund
     title: Wo merkst du, was Nele denkt?
     blocks:
-      - type: single-choice
-        id: zwei-entwuerfe
+      - type: text
         text: |
           Nele hat ihre Fahrkarte verloren. Zwei Entwürfe (ausgedacht):
 
           A: *Ich stehe am Gleis. Ich suche in der Tasche. Ich finde nichts.*
 
           B: *Wo ist sie? Eben war sie noch da! Bitte nicht jetzt …*
-
-          Bei welchem merkst du, wie es Nele gerade geht?
+      - type: single-choice
+        id: zwei-entwuerfe
+        text: "Bei welchem merkst du, wie es Nele gerade geht?"
         options:
           - text: Bei A, denn dort steht alles der Reihe nach.
             correct: false

@@ -14,11 +14,12 @@ blocks:
     id: fund
     title: Was fehlt?
     blocks:
+      - type: text
+        text: |
+          In einem Entwurf über eine Figur (ausgedacht) steht: *Lotta ist sehr mutig.*
       - type: single-choice
         id: nett-fund
-        text: |
-          In einem Entwurf über eine Figur (ausgedacht) steht: *Lotta ist sehr mutig.* Die Figurenkarte zeigt, dass sie in
-          der Geschichte vom Fünfmeterbrett springt. Was vermisst ein Leser am meisten?
+        text: "Die Figurenkarte zeigt, dass sie in der Geschichte vom Fünfmeterbrett springt. Was vermisst ein Leser am meisten?"
         options:
           - text: Eine Stelle, die zeigt, warum man Lotta mutig nennen kann.
             correct: true

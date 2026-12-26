@@ -15,11 +15,12 @@ blocks:
     id: fund
     title: Dieselbe Heizung, zwei Schlüsse
     blocks:
+      - type: text
+        text: |
+          Im Text (ausgedacht) steht: *Opa Rudi dreht die Heizung ab, sobald niemand im Zimmer ist.*
       - type: single-choice
         id: heizung-schluss
-        text: |
-          Im Text (ausgedacht) steht: *Opa Rudi dreht die Heizung ab, sobald niemand im Zimmer ist.* Zwei Kinder schließen
-          daraus etwas. Welches Wort trägt diese Stelle?
+        text: "Zwei Kinder schließen daraus etwas. Welches Wort trägt diese Stelle?"
         options:
           - text: Er ist sparsam.
             correct: true

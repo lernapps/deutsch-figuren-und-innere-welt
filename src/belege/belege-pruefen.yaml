@@ -14,16 +14,16 @@ blocks:
     id: fund
     title: Alles richtig abgeschrieben, und trotzdem falsch
     blocks:
-      - type: single-choice
-        id: pruefen-fund
+      - type: text
         text: |
           Im Text stehen diese zwei Zeilen (ausgedacht):
 
           *Oskar packte seine Tasche.*
-          *Dabei pfiff er ein Lied.*
 
-          Jemand schreibt: Oskar ist traurig, denn er „packte seine Tasche“ (Z. 1). Zitat und Zeile stimmen. Was stimmt
-          trotzdem nicht?
+          *Dabei pfiff er ein Lied.*
+      - type: single-choice
+        id: pruefen-fund
+        text: "Jemand schreibt: Oskar ist traurig, denn er „packte seine Tasche“ (Z. 1). Zitat und Zeile stimmen. Was stimmt trotzdem nicht?"
         options:
           - text: Nichts, denn das Zitat steht wirklich in Zeile 1.
             correct: false

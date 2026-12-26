@@ -15,12 +15,12 @@ blocks:
     id: fund
     title: Was kann Ole nicht wissen?
     blocks:
-      - type: single-choice
-        id: ole-wissen
+      - type: text
         text: |
           Lies (ausgedacht): *Alle stellten ihre Päckchen auf den Tisch. Ole griff in seinen Rucksack. Der Rucksack war leer.*
-
-          Welcher Gedanke passt **nicht** zu Ole in diesem Augenblick?
+      - type: single-choice
+        id: ole-wissen
+        text: "Welcher Gedanke passt nicht zu Ole in diesem Augenblick?"
         options:
           - text: Hab ich es auf der Treppe stehen lassen?
             correct: false

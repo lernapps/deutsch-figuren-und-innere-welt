@@ -14,16 +14,16 @@ blocks:
     id: fund
     title: Zwei Bahnsteige
     blocks:
-      - type: single-choice
-        id: zwei-bahnsteige
+      - type: text
         text: |
           Zwei Texte über denselben Bahnsteig (ausgedacht):
 
           A: *Am Bahnsteig steht ein roter Zug. Daneben stehen Leute.*
 
           B: *Die Bremsen kreischen. Es duftet nach Brezeln, und der eisige Wind fährt mir unter die Jacke.*
-
-          Was macht B anders als A?
+      - type: single-choice
+        id: zwei-bahnsteige
+        text: "Was macht B anders als A?"
         options:
           - text: B hat mehr Wörter.
             correct: false

@@ -15,11 +15,12 @@ blocks:
     id: fund
     title: Ein Anfang, mit dem niemand etwas anfängt
     blocks:
+      - type: text
+        text: |
+          Ein Text über eine Figur beginnt so: *Er ist ängstlich (vgl. Z. 4).*
       - type: single-choice
         id: anfang-fund
-        text: |
-          Ein Text über eine Figur beginnt so: *Er ist ängstlich (vgl. Z. 4).* Was fragt sich ein Leser, der die Geschichte
-          nicht kennt, zuerst?
+        text: "Was fragt sich ein Leser, der die Geschichte nicht kennt, zuerst?"
         options:
           - text: Wer ist „er“, und aus welcher Geschichte?
             correct: true

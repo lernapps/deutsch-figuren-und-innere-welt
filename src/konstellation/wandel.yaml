@@ -17,13 +17,13 @@ blocks:
     id: fund
     title: Ein Pfeil zu wenig
     blocks:
-      - type: single-choice
-        id: ein-pfeil
+      - type: text
         text: |
           Lies (ausgedacht): *Noor und Leon wollten beide das letzte Beet im Schulgarten. Dann brach Leon beim Gießen die
           Kanne. Noor hielt ihm ihre hin, und von da an gossen sie gemeinsam.*
-
-          Jemand zeichnet zwischen den beiden nur einen Pfeil: **befreundet**. Was erfährt man dann nicht?
+      - type: single-choice
+        id: ein-pfeil
+        text: "Jemand zeichnet zwischen den beiden nur einen Pfeil: befreundet. Was erfährt man dann nicht?"
         options:
           - text: Dass Noor und Leon zuerst beide dasselbe Beet wollten.
             correct: true
