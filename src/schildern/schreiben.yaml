@@ -48,7 +48,8 @@ blocks:
           B bleibt in **einem Augenblick**, die Handlung tritt zurück. So planst du: Zuerst überlegst du, wer es liest und welche
           Stimmung er spüren soll. Dann sammelst du Eindrücke mit den Sinnen und ordnest sie, etwa von außen nach innen. Erst
           dann schreibst du ganze Sätze, alle in **derselben Zeitform**, im Präsens oder im Präteritum, nur nicht gemischt. Zum
-          Schluss liest du laut und prüfst.
+          Schluss liest du laut und prüfst mit der **Checkliste**: Kommen mindestens drei Sinne vor? Sind Verben und
+          Adjektive treffend? Gibt es ein Bild oder einen Vergleich? Bleibt die Zeitform gleich?
 
           **Merke: Ein Augenblick genügt, wenn man ihn miterlebt.**
   - type: section
@@ -127,7 +128,7 @@ blocks:
           Notizen: *Bus um acht · Bahn riecht warm nach Gummi · Lautsprecher knackt und ruft unsere Klasse · Staffelholz glatt,
           klebt in der Hand · Anmeldung am Zelt · Knie weich · Zuschauer klatschen im Takt · mittags Käsebrötchen*
 
-          Schildere Milo diesen Augenblick in sechs bis zehn Sätzen.
+          Schildere Milo diesen Augenblick in sechs bis zehn Sätzen, alle in derselben Zeitform.
         hint: "Frag zuerst: Welche Notizen gehören in die Sekunden vor dem Start? Mit welchem Sinn nimmst du sie wahr?"
         points:
           - text: "Ich bleibe kurz vor dem Start. Bus, Anmeldung und Käsebrötchen lasse ich weg."
@@ -138,7 +139,5 @@ blocks:
             source: /schildern/bericht-oder-schilderung/#einstieg
           - text: "Ein Vergleich mit „wie“ passt zur Anspannung."
             source: /schildern/treffend/#vergleich
-          - text: Alle Sätze stehen in derselben Zeitform.
-            kind: form
         solution: |
           Die Bahn riecht warm nach Gummi. Der Lautsprecher knackt, dann dröhnt der Name unserer Klasse über den Platz. Hinter mir klatschen die Zuschauer im Takt, immer schneller. Meine Finger kleben am glatten Staffelholz. Die Knie sind weich wie Pudding. Ich starre auf die weiße Linie und höre nur noch mein eigenes Atmen.

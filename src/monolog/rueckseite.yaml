@@ -66,10 +66,6 @@ blocks:
             - { id: weiss, name: Das weiß Jule }
             - { id: fuehlt, name: So geht es Jule }
         nojs: { file: monolog-skizzenheft }
-  - type: section
-    id: uebung
-    title: Jetzt sammelst du
-    blocks:
       - type: single-choice
         id: ziel-oder-wunsch
         text: "Ole steht mit leerem Rucksack da. Welcher Satz nennt ein Ziel?"

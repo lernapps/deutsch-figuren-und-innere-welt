@@ -23,8 +23,4 @@ blocks:
           correct: false,
           info: "„Trampeln“ ist laut. Das passt nicht zu jemandem, der nicht gehört werden will.",
         }
-      - {
-          text: Ida macht sich über den Flur.,
-          correct: false,
-          info: "„Sich machen“ zeigt keine Bewegung, die man sehen oder hören kann.",
-        }
+      - { text: Ida läuft über den Flur., correct: false, info: "„Läuft“ sagt nicht, ob Ida leise ist." }

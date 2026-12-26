@@ -13,27 +13,27 @@ blocks:
       ausgedacht.“ Damit deine Eigenschaft hält, brauchst du einen Weg von dem, was dasteht, zu dem, was du behauptest.
   - type: section
     id: fund
-    title: Dieselbe Heizung, zwei Schlüsse
+    title: Ein Teller Suppe, zwei Schlüsse
     blocks:
       - type: text
         text: |
-          Im Text (ausgedacht) steht: *Opa Rudi dreht die Heizung ab, sobald niemand im Zimmer ist.*
+          Im Text (ausgedacht) steht: *Tante Hilde stellt jedem Besuch sofort einen Teller Suppe hin.*
       - type: single-choice
-        id: heizung-schluss
-        text: "Zwei Kinder schließen daraus etwas. Welches Wort trägt diese Stelle?"
+        id: suppe-schluss
+        text: Vier Kinder schließen daraus etwas. Welche Eigenschaft trägt diese Stelle?
         options:
-          - text: Er ist sparsam.
+          - text: Sie ist gastfreundlich.
             correct: true
-            info: Er lässt nichts laufen, was gerade niemand braucht.
-          - text: Er ist einsam.
+            info: Sie versorgt jeden, der kommt, ohne gefragt zu werden.
+          - text: Sie ist einsam.
             correct: false
-            info: Dass niemand im Zimmer ist, heißt nicht, dass er allein lebt oder sich allein fühlt.
-          - text: Er ist ängstlich.
+            info: Vielleicht freut sie sich über Besuch. Dass ihr sonst jemand fehlt, sieht man an der Stelle nicht.
+          - text: Sie ist ungeduldig.
             correct: false
-            info: Von Angst ist in der Stelle nichts zu sehen.
-          - text: Er ist vergesslich.
+            info: „Sofort“ sagt, wie schnell die Suppe kommt, nicht, dass sie nicht warten kann.
+          - text: Sie ist sparsam.
             correct: false
-            info: Im Gegenteil, er denkt an die Heizung.
+            info: Wer jedem Suppe hinstellt, hält sie nicht zurück.
         explanation: Ein Schluss hält nur, wenn man an der Stelle sieht, warum er passt.
   - type: section
     id: prinzip
@@ -44,20 +44,19 @@ blocks:
         explanation: Was eine Stelle über die Figur bedeutet. Sie steht nicht im Text, du schließt sie, und ein Beleg trägt sie.
       - type: text
         text: |
-          „Sparsam“ passt, weil du den Weg zeigen kannst: Erst siehst du, **was da steht**, dann nennst du die **Stelle mit
-          Zeile**, und erst darauf baust du die **Deutung**. Fehlt unten etwas, hält die Stufe darüber nicht: „Opa Rudi ist
-          einsam“ bleibt ohne Stelle in der Luft. Und „Er dreht die Heizung ab“ ist noch keine Deutung, das erzählt nur nach.
-          Oft passen mehrere Deutungen, etwa „sparsam“ oder „achtet auf jeden Cent“. Wichtig ist, dass eine Stelle sie
-          trägt.
+          „Gastfreundlich“ passt, weil du den Weg zeigen kannst: Erst siehst du, **was da steht**, dann nennst du die **Stelle
+          mit Zeile**, und erst darauf baust du die **Deutung**. Fehlt unten etwas, hält die Stufe darüber nicht: „Tante Hilde
+          ist einsam“ bleibt ohne Stelle in der Luft. Und „Sie stellt Suppe hin“ ist noch keine Deutung, das erzählt nur nach.
+          Oft passen mehrere Deutungen, etwa „gastfreundlich“ oder „großzügig“. Wichtig ist, dass eine Stelle sie trägt.
 
           **Merke: Keine Eigenschaft ohne Stelle.**
       - type: table
         caption: Die Treppe mit drei Stufen (von unten nach oben gelesen)
         header: [Stufe, Beispiel]
         rows:
-          - ["**3 · Deutung:** Was bedeutet es?", "Opa Rudi ist sparsam."]
-          - ["**2 · Beleg:** Wo steht es?", "„… dreht er die Heizung ab“ (Z. 6)"]
-          - ["**1 · Beobachtung:** Was steht da?", "Opa Rudi dreht die Heizung ab, wenn niemand im Zimmer ist."]
+          - ["**3 · Deutung:** Was bedeutet es?", "Tante Hilde ist gastfreundlich."]
+          - ["**2 · Beleg:** Wo steht es?", "„stellt jedem Besuch sofort einen Teller Suppe hin“ (Z. 6)"]
+          - ["**1 · Beobachtung:** Was steht da?", "Tante Hilde stellt jedem Besuch sofort einen Teller Suppe hin."]
   - type: section
     id: text
     title: Der Text und seine Belege
@@ -202,39 +201,6 @@ blocks:
                   },
               },
             ]
-      - type: single-choice
-        id: deutung-erkennen
-        text: Welcher Satz über Miras Bruder Jaro gehört auf die Stufe Deutung?
-        options:
-          - text: Jaro sagt, das wachse schon wieder.
-            correct: false
-            info: Das steht so im Text. Es ist eine Beobachtung.
-          - text: „Ach, das wächst schon wieder“ (Z. 12)
-            correct: false
-            info: Ein Zitat mit Zeile ist ein Beleg.
-          - text: Jaro hat die Stangen selbst umgeworfen.
-            correct: false
-            info: Dafür gibt es keine Stelle. Im Text war es der Wind.
-          - text: Jaro nimmt die Sache leichter als Mira.
-            correct: true
-            info: Das steht nicht da. Du schließt es aus dem, was er sagt.
-        explanation: Eine Deutung sagt, was eine Stelle über die Figur bedeutet.
-      - type: open-task
-        id: eigene-deutung
-        task: |
-          Beim Abendessen sagt Jaro (ausgedacht): „Der Wenzel ist doch nur ein Brummbär. Dem ist völlig egal, was mit den
-          Bohnen passiert.“ Antworte ihm in drei bis vier Sätzen. Der Text steht oben auf dieser Seite.
-        points:
-          - text: "Ich sage, was Herr Wenzel tut: Er kommt herüber, knotet Mira eine Schlinge vor oder legt Schnur vor die Tür."
-            source: /charakterisierung/treppe/#prinzip
-          - text: "Ich belege das mit Zitat und Zeile, etwa „kam aber herüber“ (Z. 23) oder „legte er weiche Schnur vor Frau Aydins Tür“ (Z. 25)."
-            source: /charakterisierung/treppe/#prinzip
-          - text: "Ich deute es: Er hilft, also ist ihm die Sache nicht egal."
-            source: /charakterisierung/treppe/#prinzip
-          - text: "Ich sage, was an Jaros Satz stimmt: Herr Wenzel brummt und knurrt. Das zeigt aber nur, wie er redet."
-            source: /charakterisierung/treppe/#prinzip
-        solution: |
-          Ganz egal ist es ihm nicht, Jaro. Er knurrt zwar („Die Schnur ist viel zu fest“, Z. 20), aber als Mira fragt, „kam“ er „herüber“ (Z. 23) und knotet ihr eine Schlinge vor. Am nächsten Tag „legte er weiche Schnur vor Frau Aydins Tür“ (Z. 25). Er redet brummig, hilft aber.
   - type: section
     id: karte
     title: Auf die Figurenkarte
@@ -324,3 +290,51 @@ blocks:
                   },
               },
             ]
+  - type: section
+    id: selbst
+    title: Deute selbst
+    blocks:
+      - type: single-choice
+        id: deutung-erkennen
+        text: Welcher Satz über Miras Bruder Jaro gehört auf die Stufe Deutung?
+        options:
+          - text: Jaro sagt, das wachse schon wieder.
+            correct: false
+            info: Das steht so im Text. Es ist eine Beobachtung.
+          - text: „Ach, das wächst schon wieder“ (Z. 12)
+            correct: false
+            info: Ein Zitat mit Zeile ist ein Beleg.
+          - text: Jaro hat die Stangen selbst umgeworfen.
+            correct: false
+            info: Dafür gibt es keine Stelle. Im Text war es der Wind.
+          - text: Jaro nimmt die Sache leichter als Mira.
+            correct: true
+            info: Das steht nicht da. Du schließt es aus dem, was er sagt.
+        explanation: Eine Deutung sagt, was eine Stelle über die Figur bedeutet.
+      - type: vue-component
+        id: lesen-bohnen-antwort
+        component: TextReader
+        props:
+          id: charakterisierung-bohnen-antwort
+          name: Die Bohnenstangen
+          text: { file: charakterisierung-bohnen }
+          credit: { file: charakterisierung-bohnen, as: credit }
+          categories:
+            - { id: beleg, name: Beleg }
+        nojs: { file: charakterisierung-bohnen }
+      - type: open-task
+        id: eigene-deutung
+        task: |
+          Beim Abendessen sagt Jaro (ausgedacht): „Der Wenzel ist doch nur ein Brummbär. Dem ist völlig egal, was mit den
+          Bohnen passiert.“ Antworte ihm in drei bis vier Sätzen. Die Geschichte steht darüber.
+        points:
+          - text: "Ich sage, was Herr Wenzel tut: Er kommt herüber, knotet Mira eine Schlinge vor oder legt Schnur vor die Tür."
+            source: /charakterisierung/treppe/#prinzip
+          - text: "Ich belege das mit Zitat und Zeile, etwa „kam aber herüber“ (Z. 23) oder „legte er weiche Schnur vor Frau Aydins Tür“ (Z. 25)."
+            source: /charakterisierung/treppe/#prinzip
+          - text: "Ich deute es: Er hilft, also ist ihm die Sache nicht egal."
+            source: /charakterisierung/treppe/#prinzip
+          - text: "Ich sage, was an Jaros Satz stimmt: Herr Wenzel brummt und knurrt. Das zeigt aber nur, wie er redet."
+            source: /charakterisierung/treppe/#prinzip
+        solution: |
+          Ganz egal ist es ihm nicht, Jaro. Er knurrt zwar („Die Schnur ist viel zu fest“, Z. 20), aber als Mira fragt, „kam“ er „herüber“ (Z. 23) und knotet ihr eine Schlinge vor. Am nächsten Tag „legte er weiche Schnur vor Frau Aydins Tür“ (Z. 25). Er redet brummig, hilft aber.

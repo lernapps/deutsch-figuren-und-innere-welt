@@ -242,7 +242,7 @@ blocks:
           - { left: Rosa ist abhängig von Herrn Brandt, right: "„Nur er hatte eine Säge und Schrauben“ (Z. 2)" }
           - { left: Rosa und Jonas sind Rivalen, right: "„Beide wollten ihn, und nur einer konnte ihn holen.“ (Z. 17)" }
           - { left: Rosa und Aylin sind befreundet, right: "„erzählten die beiden sich alles“ (Z. 13)" }
-        distractors: ["„Rosa nickte sofort.“ (Z. 5)"]
+        distractors: ["„Dann gingen die Geschwister zusammen nach Hause.“ (Z. 24)"]
         explanation: Zu jedem Pfeil gehört eine Stelle, an der die beiden etwas tun, sagen oder voneinander brauchen.
       - type: single-choice
         id: pfeil-pruefen

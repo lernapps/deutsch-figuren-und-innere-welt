@@ -110,8 +110,7 @@
   modus: "aussage"
   zeile: 2
   richtig: "Tim ist unruhig."
-  falsch:
-    ["Die beiden üben das Stück seit Wochen.", "Tim bekommt Hilfe von Nele.", "Tim hat keine Lust mehr zu spielen."]
+  falsch: ["Die zwei üben seit Wochen.", "Tim bekommt Hilfe.", "Tim hat keine Lust."]
   grund: "Frag: Was verrät das, was Tim mit der Mütze macht?"
 - id: "a5"
   modus: "aussage"
@@ -140,12 +139,7 @@
   modus: "aussage"
   zeile: 18
   richtig: "Tim will sich beruhigen."
-  falsch:
-    [
-      "Tim ist außer Atem, weil er gerannt ist.",
-      "Tim ist froh, dass alles vorbei ist.",
-      "Tim will noch nicht auf die Bühne.",
-    ]
+  falsch: ["Tim ist außer Atem.", "Tim ist schon fertig.", "Tim will nicht spielen."]
   grund: "Frag: Wozu atmet jemand vor einem Auftritt tief ein?"
 # modus pruefen: `zeile` ist die Zeile, in der das Zitat wirklich steht, `angabe` die, die angegeben wird.
 - id: "p1"

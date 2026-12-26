@@ -96,7 +96,7 @@ blocks:
             info: Anführungszeichen stehen nur um Wörter, die so im Text stehen.
           - text: Er stellt die Heizung ab (Z. 6).
             correct: false
-            info: Ohne „vgl.“ sieht es aus, als stünden diese Wörter im Text.
+            info: Bei eigenen Worten gehört „vgl.“ vor die Zeile.
           - text: Er stellt die Heizung ab (vgl.).
             correct: false
             info: Die Zeile fehlt.
@@ -162,7 +162,7 @@ blocks:
               - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
               - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
               - { nr: 3, name: Schreiben, frage: Wie sage ich meinen Plan in Sätzen? }
-              - { nr: 4, name: Überarbeiten, frage: Erfüllt mein Text jede Frage der Checkliste? }
+              - { nr: 4, name: Überarbeiten, frage: "Stimmt alles, was ein Leser nachprüfen würde?" }
             vorrat: Karten
             station: "Station {nr}, {name}, {n} Karten"
             leer: hier ablegen

@@ -44,8 +44,8 @@ blocks:
       - type: text
         text: |
           Wie im Schreibfahrplan klärst du erst, für wen und für welchen Augenblick du schreibst. Dann planst du mit der
-          Rückseite, dann schreibst du, und beim Überarbeiten prüfst du jeden Satz: Ich-Form, Präsens, kein Begleitsatz, und
-          nur, was die Figur jetzt wissen kann.
+          Rückseite, dann schreibst du, und beim Überarbeiten prüfst du jeden Satz mit der **Checkliste**: Steht er in der
+          Ich-Form? Im Präsens? Kann die Figur das jetzt wissen oder vermuten? Kommt kein Redebegleitsatz vor?
 
           **Merke: Lass einen Gedanken den nächsten auslösen.**
   - type: section
@@ -80,7 +80,7 @@ blocks:
           accepted: [{ seed: 1, answer: { mo-k1: 1, mo-k2: 2, mo-k3: 2, mo-k4: 3, mo-k5: 3, mo-k6: 4, mo-k7: 4 } }]
           rejected: [{ seed: 1, answer: { mo-k1: 4, mo-k2: 4, mo-k3: 4, mo-k4: 1, mo-k5: 1, mo-k6: 1, mo-k7: 1 } }]
       - type: text
-        text: "Lies noch einmal „Das Skizzenheft“. Gleich schreibst du, was Jule denkt, während die Schritte näher kommen."
+        text: "Lies noch einmal „Das Skizzenheft“. Erst prüfst du Sätze für Jules Monolog, danach schreibst du selbst, und zwar für Kemal."
       - type: vue-component
         id: skizzenheft-nochmal
         component: TextReader
@@ -131,12 +131,24 @@ blocks:
     id: selbst
     title: Und was denkt Kemal?
     blocks:
+      - type: vue-component
+        id: skizzenheft-kemal
+        component: TextReader
+        props:
+          id: monolog-skizzenheft
+          name: Das Skizzenheft
+          text: { file: monolog-skizzenheft }
+          credit: { file: monolog-skizzenheft, as: credit }
+          categories:
+            - { id: weiss, name: Das weiß Jule }
+            - { id: fuehlt, name: So geht es Jule }
+        nojs: { file: monolog-skizzenheft }
       - type: open-task
         id: kemal-monolog
         task: |
           Ihr plant eine Lesung zu „Das Skizzenheft“. Jemand soll Kemal spielen: den Augenblick, in dem er in der Tür steht und
           Jule mit dem offenen Heft sieht. Schreib seinen inneren Monolog in sechs bis zehn Sätzen. Die Zuhörer sollen merken,
-          was er weiß und was er nicht weiß. Die Geschichte steht oben auf dieser Seite.
+          was er weiß und was er nicht weiß. Die Geschichte steht darüber.
         points:
           - text: Kemal sieht, dass Jule sein offenes Heft in der Hand hält, und fragt sich, ob sie die Zeichnung gesehen hat.
             source: /monolog/rueckseite/#einstieg
@@ -147,4 +159,4 @@ blocks:
           - text: Ich schreibe in der Ich-Form und im Präsens, ohne Redebegleitsatz.
             kind: form
         solution: |
-          Da ist sie ja. Und was hält sie da? Mein Heft. Offen! Hat sie die Seite gesehen? Den Zopf, das Stirnband … und den Satz darunter? Mir wird ganz heiß. Vielleicht hat sie gar nicht richtig hingeschaut. Doch, sie schaut mich so an. Findet sie das jetzt komisch? Ich tue einfach so, als ob … nein, ich frage sie.
+          Da ist sie ja. Und was hält sie da? Mein Heft, offen! Hat sie die Seite gesehen? Den Zopf, das Stirnband … und den Satz darunter? Mir wird ganz heiß. Vielleicht hat sie gar nicht richtig hingeschaut. Doch, sie schaut mich so an. Findet sie das jetzt komisch? Ich tue einfach so, als ob … nein, ich frage sie.

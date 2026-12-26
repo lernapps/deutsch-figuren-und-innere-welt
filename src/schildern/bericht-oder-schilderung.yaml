@@ -112,6 +112,10 @@ blocks:
               left: Wir kamen auf dem Gipfel an.,
               right: "Der Wind zerrt an meiner Mütze, und tief unten glitzern winzige Dächer.",
             }
+        distractors:
+          - Der große Kuchen kam um drei Uhr fertig aus dem Ofen.
+          - Die lange Fahrt ging pünktlich um acht Uhr endlich los.
+          - Oben auf dem Gipfel war es für alle wirklich sehr schön.
         explanation: Die Berichte nennen das Ereignis. Die Schilderungen lassen dich sehen, hören, riechen und fühlen, was dabei war.
       - type: single-choice
         id: schilderung-waehlen

@@ -4,11 +4,11 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Increment: ueberarbeitung
@@ -137,11 +137,12 @@ page, which a link. -->
 - [x] (skipped: Fable-Prüfer nach der Vorschau (Überarbeitungsauftrag Schritt 6) deckt Kind- und Fachsicht ab) Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
 - [x] (skipped: Fable-Prüfer nach der Vorschau (Überarbeitungsauftrag Schritt 6) deckt Kind- und Fachsicht ab) A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
+- [x] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+      Creator: Orchestrator: Weiter bis Fertig ohne Zwischenstopp.
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
 
@@ -152,7 +153,7 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
+- [x] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
 - [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
@@ -177,12 +178,14 @@ page, which a link. -->
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Code und Vorschau-PR; Fable-Prüfung eingearbeitet. Merge und Veröffentlichen übernimmt die Orchestrator-Session.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Keine. Die Antworten kamen von der Orchestrator-Session.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Fragetexte stellen kein Markdown dar: erst in der Vorschau bemerkt, Material steht nun in Textblöcken davor.
+- Wiederholungsseite für das Kapitel Charakterisierung (Vorschlag der Prüfung) nicht ergänzt: nicht Teil von Nachtrag 7.
+- Keine eigenen Kind- und Fachprüfer vor der Fable-Prüfung; diese deckte beides ab. Nach den Korrekturen keine zweite Prüfung.

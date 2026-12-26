@@ -130,7 +130,7 @@ blocks:
         id: tun-eigenschaft
         text: Ordne jedem Verhalten die passende Eigenschaft zu.
         pairs:
-          - left: "Sie schraubt das alte Radio auf, um zu sehen, wie es klingt."
+          - left: "Sie schraubt das alte Radio auf, um zu sehen, wie es innen aussieht."
             right: neugierig
           - left: "Er bindet seinem Bruder zum fünften Mal den Schuh und lächelt."
             right: geduldig

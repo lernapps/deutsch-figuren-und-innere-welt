@@ -86,7 +86,7 @@ blocks:
           - text: Das irdene Schüsselchen fällt zur Erde und zerbricht.
             correct: false
             info: Danach wird der Großvater noch schlechter behandelt.
-          - text: Die junge Frau schalt, und der Großvater seufzte nur.
+          - text: Die junge Frau schimpft, und der Großvater seufzt nur.
             correct: false
             info: Das zeigt den Stand vorher, nichts ändert sich dadurch.
           - text: Der Vater fragt den Enkel, warum er nicht mit am Tisch isst.
@@ -158,16 +158,16 @@ blocks:
         id: nachher-belege
         text: Welche Stellen zeigen, wie die Erwachsenen den Großvater jetzt anders behandeln? Wähle alle.
         options:
-          - text: „holten alsofort den alten Großvater an den Tisch“
+          - text: „holten alsofort den alten Großvater an den Tisch“ (Z. 30)
             correct: true
             info: Sie holen ihn zurück in ihre Runde.
-          - text: „und noch dazu nicht einmal satt“
+          - text: „und noch dazu nicht einmal satt“ (Z. 12)
             correct: false
             info: Das gehört in die Zeit davor, als er in der Ecke essen musste.
-          - text: „sagten auch nichts, wenn er ein wenig verschüttete“
+          - text: „sagten auch nichts, wenn er ein wenig verschüttete“ (Z. 32)
             correct: true
             info: Was früher Ekel auslöste, nehmen sie nun hin.
-          - text: „er sagte aber nichts und seufzte nur“
+          - text: „er sagte aber nichts und seufzte nur“ (Z. 19)
             correct: false
             info: Hier geht es um den Großvater, und zwar vor der Änderung.
         explanation: Die Änderung sieht man am Tun von Sohn und Frau nach dem Wendepunkt.
@@ -176,10 +176,10 @@ blocks:
         task: |
           In den Klassenchat schreibt Jonte (ausgedacht): „Der Sohn und seine Frau haben den Großvater von Anfang an lieb
           gehabt. Sie haben ihm sogar extra ein eigenes Schüsselchen gekauft. Nur der kleine Enkel hat sie mit seinem Gerede
-          geärgert.“ Antworte Jonte in vier bis sechs Sätzen. Stell richtig, was nicht stimmt: Wie stehen die drei vorher
+          geärgert.“ Antworte Jonte in vier bis sechs Sätzen. Nenne mindestens zwei Zeilen und stell richtig, was nicht stimmt: Wie stehen die drei vorher
           zueinander, was ist der Wendepunkt, wie stehen sie nachher?
         points:
-          - text: "Vorher behandeln Sohn und Frau den Großvater schlecht: Er muss hinter den Ofen und wird nicht satt. Er ist von ihnen abhängig."
+          - text: "Vorher behandeln Sohn und Frau den Großvater schlecht: Er muss hinter den Ofen und wird nicht satt. Er ist von ihnen abhängig (mit Zeile)."
             source: /konstellation/wandel/#einstieg
           - text: "Das hölzerne Schüsselchen ist kein Geschenk aus Liebe: Die Frau kauft es, nachdem das alte zerbrochen ist und sie geschimpft hat."
             source: /konstellation/wandel/#einstieg
@@ -187,7 +187,5 @@ blocks:
             source: /konstellation/wandel/#einstieg
           - text: "Nachher holen sie ihn an den Tisch und schimpfen nicht mehr, wenn er etwas verschüttet."
             source: /konstellation/wandel/#einstieg
-          - text: Ich nenne mindestens zwei Zeilen in Klammern.
-            kind: form
         solution: |
-          So war es nicht, Jonte. Am Anfang stehen Sohn und Frau gegen den Großvater, der auf sie angewiesen ist: Er muss „hinter den Ofen in die Ecke“ (Z. 10) und wird nicht satt. Das Holzschüsselchen kaufen sie, nachdem das alte zerbrochen ist und die Frau geschimpft hat (Z. 18–21). Der Wendepunkt ist der Enkel: Er baut ein Tröglein, aus dem Vater und Mutter einmal essen sollen (Z. 25–27). Da weinen die Eltern, holen den Großvater „an den Tisch“ (Z. 30) und sagen nichts mehr, wenn er verschüttet (Z. 32).
+          So war es nicht, Jonte. Am Anfang stehen Sohn und Frau gegen den Großvater, der auf sie angewiesen ist: Er muss „hinter den Ofen in die Ecke“ (Z. 10) und wird nicht satt. Das Holzschüsselchen kauft die Frau erst, nachdem das alte zerbrochen ist und sie geschimpft hat (Z. 18–21). Der Wendepunkt ist der Enkel: Er baut ein Tröglein, aus dem Vater und Mutter einmal essen sollen (Z. 25–27). Da weinen die Eltern, holen den Großvater „an den Tisch“ (Z. 30) und sagen nichts mehr, wenn er verschüttet (Z. 32).

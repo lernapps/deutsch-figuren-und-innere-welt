@@ -159,7 +159,8 @@ blocks:
         task: |
           In eurem Lesekreis schreibt Nika (ausgedacht): „Lennart ist ein Angeber. Mehr gibt es über ihn nicht zu sagen.“
           Schreib für den Lesekreis eine Charakterisierung von Lennart, die prüft, ob das stimmt. Die Geschichte wurde für
-          diese App geschrieben. Plane zuerst: Was spricht für Nika, was dagegen?
+          diese App geschrieben. Plane zuerst: Was spricht für Nika, was dagegen? Schreib acht bis zwölf Sätze im Präsens. Nenne in der Einleitung
+          Titel, Herkunft und Figur. Über sein Aussehen sagt der Text fast nichts, das darfst du weglassen.
         points:
           - text: "Ich sage mit Stelle, warum er als Angeber gilt: Er redet ständig von seinem Rad, und die Klasse nennt ihn so."
             source: /charakterisierung/direkt-indirekt/#einstieg
@@ -169,13 +170,11 @@ blocks:
             source: /charakterisierung/direkt-indirekt/#einstieg
           - text: "Am Ende sage ich als meine Meinung, was ich von Nikas Satz halte, und begründe sie."
             source: /charakterisierung/aufbau/#bauplan
-          - text: Ich nenne in der Einleitung Titel, Herkunft und Figur, und ich schreibe im Präsens.
-            kind: form
         solution: |
           In der Erzählung „Die Fahrradkette“, die für diese App geschrieben wurde, lernt man Lennart kennen.
 
           Er redet gern über sein neues Rad und nennt jedem die „Achtzehn Gänge“ (Z. 2). Deshalb nennt ihn die Klasse einen Angeber (vgl. Z. 4). Er lacht auch über Paulines Kette (vgl. Z. 8–9).
 
-          Doch am nächsten Morgen kommt er vor allen anderen (vgl. Z. 10) und legt „die Kette auf die Zähne“ (Z. 12). Dabei wird seine neue Jacke schwarz (vgl. Z. 13). Er ist hilfsbereit und nimmt dafür sogar Schmutz in Kauf. Zugeben will er es nicht: Er sagt, er habe „genug mit meinem eigenen Rad zu tun“ (Z. 17), obwohl seine Finger noch schwarz sind (vgl. Z. 20). Offenbar soll niemand sehen, dass er geholfen hat.
+          Doch am nächsten Morgen kommt er vor allen anderen (vgl. Z. 10) und legt „die Kette auf die Zähne“ (Z. 12). Dabei wird seine neue Jacke schwarz (vgl. Z. 13). Er ist hilfsbereit und nimmt dafür sogar Schmutz in Kauf. Zugeben will er es nicht: Er sagt: „Ich habe genug mit meinem eigenen Rad zu tun“ (Z. 17), obwohl seine Finger noch schwarz sind (vgl. Z. 20). Offenbar soll niemand sehen, dass er geholfen hat.
 
-          Ich finde, dass Nika zu schnell urteilt. Lennart prahlt, aber er ist mehr als ein Angeber.
+          Ich finde, dass Nika zu schnell urteilt, weil Lennart heimlich hilft und dafür sogar seine Jacke schmutzig macht. Er prahlt, ist aber mehr als ein Angeber.

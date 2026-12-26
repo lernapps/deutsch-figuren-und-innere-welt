@@ -168,6 +168,7 @@ blocks:
           - { left: Aus der Mensa weht Zwiebeldunst herüber., right: riechen }
           - { left: Mein Apfel ist herrlich säuerlich., right: schmecken }
           - { left: Die Bank brennt an meinen Beinen., right: fühlen }
+          - { left: Die Pause dauert zwanzig Minuten., right: kein Sinneseindruck }
         explanation: "„Flimmert“ sieht man, „knallt“ hört man, „Dunst“ riecht man, „säuerlich“ schmeckt man, „brennt an den Beinen“ fühlt man."
       - type: single-choice
         id: sinn-fehlt
