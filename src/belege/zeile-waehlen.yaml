@@ -1,46 +1,69 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Die richtige Zeile finden
-description: Eine Aussage über einen Text mit der Zeile belegen, die sie wirklich trägt.
+description: "Eine Aussage über einen Text an einer Stelle zeigen und die Zeile angeben."
 competencies: [textbelege-angeben]
 scope: |
   Ein Textbeleg ist eine Stelle mit ihrer Zeile, die eine Aussage trägt. Manche Aussagen stehen fast wörtlich im Text,
   andere zeigt der Text nur durch das Verhalten einer Figur. Steht keine Stelle da, gibt es keinen Beleg.
 blocks:
+  - type: text
+    text: |
+      Du kannst schon sagen, worum es in einem Text geht. Aber was, wenn dir jemand nicht glaubt? Nach dem Lesen sagst du:
+      „Die Figur war total nervös“, und jemand fragt: „Woher willst du das wissen?“ Dann brauchst du eine Stelle, die man
+      nachlesen kann.
+  - type: section
+    id: fund
+    title: Nervös, ohne dass es dasteht
+    blocks:
+      - type: multiple-choice
+        id: nervoes-ohne-wort
+        text: |
+          Lies diese vier Zeilen (ausgedacht):
+
+          *Ella dreht ihren Stift, bis er vom Tisch fällt.*
+          *Sie liest die erste Aufgabe dreimal.*
+          *Draußen scheint die Sonne.*
+          *Ihr Füller ist blau.*
+
+          Das Wort „nervös“ steht nirgends. Welche Zeilen zeigen trotzdem, dass Ella nervös ist? Wähle alle.
+        options:
+          - text: „Ella dreht ihren Stift, bis er vom Tisch fällt.“
+            correct: true
+            info: Die unruhigen Finger sind etwas, das man sehen kann.
+          - text: „Sie liest die erste Aufgabe dreimal.“
+            correct: true
+            info: Wer dreimal dasselbe liest, kann sich gerade schlecht sammeln.
+          - text: „Draußen scheint die Sonne.“
+            correct: false
+            info: Das sagt etwas über das Wetter, nicht über Ella.
+          - text: „Ihr Füller ist blau.“
+            correct: false
+            info: Das sagt etwas über den Füller. Wie Ella sich fühlt, erfährst du dadurch nicht.
+        explanation: Du hast das Gefühl an dem erkannt, was Ella tut. Genau auf solche Stellen kannst du zeigen.
   - type: section
     id: einstieg
-    title: Was trägt deine Aussage?
+    title: Behaupten und zeigen
     blocks:
+      - type: definition
+        term: Beleg
+        explanation: Eine Stelle im Text, die eine Aussage stützt, mit der Zeile, in der sie steht.
       - type: text
         text: |
-          Ich kann eine Aussage über einen Text mit einer Stelle und der **Zeile** belegen.
+          Du hast gerade zwei Dinge getrennt: die **Aussage** („Ella ist nervös“) und das, was im Text zu sehen ist (der
+          Stift, das dreimalige Lesen). Die Aussage hast du selbst gebildet. Die Stelle steht da, und jeder kann sie
+          nachlesen. Wenn du sie mit ihrer **Zeile** angibst, zum Beispiel (Z. 2), findet sie auch jemand, der dir nicht
+          glaubt. Am Rand des Textes steht jede fünfte Nummer, Leerzeilen zählen nicht mit.
 
-          Stell dir eine Treppe vor. Unten liegt die **Beobachtung**: Was steht da? Eine Stufe höher liegt der **Beleg**: die Stelle, die sie stützt. Erst mit Beleg darf die Aussage nach oben.
-      - type: table
-        caption: Die Treppe mit zwei Stufen (von unten nach oben gelesen)
-        header: [Stufe, Beispiel]
-        rows:
-          - ["**2 · Beleg:** Wo steht es?", "Neben Tim „ordnete Nele die Kostüme“ (Z. 3)."]
-          - ["**1 · Beobachtung:** Was steht da?", "Nele ordnet die Kostüme."]
-  - type: section
-    id: beispiel
-    title: So belegst du
-    blocks:
-      - type: example
-        title: Richtig belegt und falsch belegt
-        blocks:
-          - type: text
-            text: |
-              **Richtig:** Nele bereitet den Auftritt mit vor, denn neben Tim „ordnete Nele die Kostüme“ (Z. 3). Die Stelle zeigt, was Nele tut.
+          Steht keine Stelle da, ist deine Aussage nur eine Vermutung. Das passiert leicht: „Ella hat nicht gelernt“ klingt
+          passend, aber davon steht in den vier Zeilen nichts.
 
-              **Falsch:** Nele hat die Kostüme selbst genäht (Z. 3). In Zeile 3 steht nur, dass sie die Kostüme ordnet. Vom Nähen steht da nichts.
-
-              Die **Zeilenangabe** steht in Klammern hinter der Stelle: (Z. 3). Am Rand steht jede fünfte Nummer. Leerzeilen zählen nicht mit.
+          **Merke: Behaupte nur, was du an einer Stelle zeigen kannst.**
   - type: section
     id: uebung
-    title: Übung
+    title: Jetzt belegst du
     blocks:
       - type: text
-        text: Erst leicht. Diese Aussagen stehen fast wörtlich im Text. Tippe die Zeile an, die sie belegt, und drück „Prüfen“.
+        text: Unten steht die Geschichte „Vor dem Auftritt“. Diese Aussagen stehen fast wörtlich darin. Tippe die Zeile an, die sie belegt, und drück „Prüfen“.
       - type: vue-component
         id: zeile-woertlich
         component: Belegsuche
