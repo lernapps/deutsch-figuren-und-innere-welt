@@ -43,29 +43,28 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Eine Beziehung vorher und nachher zeigen und das Schaubild erklären.
 
-### Vorher und nachher
+Du hast ein Schaubild gebaut, das zeigt, wie alle zueinander stehen. Beziehungen bleiben aber nicht so: Aus Streit
+wird Freundschaft, oder jemand merkt, wie er einen anderen behandelt hat. Wer eine Geschichte erklärt, muss sagen, was
+sich ändert und wodurch.
 
-Ich kann eine Beziehung, die sich ändert, in zwei Schaubildern zeigen und erklären.
+### Ein Pfeil zu wenig
 
-Geschichten erzählen oft, wie sich etwas zwischen Figuren ändert. Ein Schaubild zeigt aber immer nur **einen Augenblick**. Deshalb zeichnest du zwei: **vorher** und **nachher**. Dazwischen liegt der **Wendepunkt**, also das Ereignis, das die Änderung auslöst.
+Lies (ausgedacht): *Noor und Leon wollten beide das letzte Beet im Schulgarten. Dann brach Leon beim Gießen die
+Kanne. Noor hielt ihm ihre hin, und von da an gossen sie gemeinsam.*
 
-So erklärst du ein Schaubild in drei Sätzen:
-- Satz | Er sagt
-- 1 | Wie die Figuren am Anfang zueinander stehen, mit Beleg.
-- 2 | Was die Änderung auslöst.
-- 3 | Wie sie danach zueinander stehen, mit Beleg.
+- Aufgabe `ein-pfeil` (unten)
 
-### Beispiel und typischer Fehler
+### Vorher, Wendepunkt, nachher
 
-**Beispiel: Noor und Leon**
+Weil ein Schaubild nur einen Augenblick zeigt, zeichnest du für eine Änderung **zwei**: eines vorher und eines
+nachher. Dazwischen liegt der **Wendepunkt**, also das Ereignis, das die Änderung auslöst. Bei Noor und Leon sind
+das Rivalen, dann die Kanne, dann Freunde. Erklärst du so ein Bild, gehst du in derselben Reihenfolge: Wie stehen
+die Figuren am Anfang zueinander, und woran sieht man das? Was passiert dann? Wie stehen sie danach zueinander, und
+woran sieht man das?
 
-*Noor und Leon wollten beide das letzte Beet im Schulgarten. Dann brach Leon beim Gießen die Kanne. Noor hielt ihm ihre hin, und von da an gossen sie gemeinsam.*
+**Merke: Zeig den Anfang, den Wendepunkt und das Ende, jedes mit einer Stelle.**
 
-**Vorher:** Noor und Leon sind Rivalen („wollten beide das letzte Beet“). **Wendepunkt:** Noor gibt Leon ihre Kanne. **Nachher:** Sie sind befreundet („gossen sie gemeinsam“).
-
-**Falsch:** „Noor und Leon sind befreundet.“ Ein Schaubild für alles verschweigt, dass sie zuerst um das Beet stritten.
-
-### Märchen und Übung
+### Der alte Großvater und der Enkel
 
 Ein Märchen der Brüder Grimm. Ein **irdenes** Schüsselchen ist aus Ton, **Heller** sind kleine Münzen, **alsofort** heißt sofort, ein **Tröglein** ist ein kleiner Futtertrog.
 
@@ -83,6 +82,19 @@ Jetzt zwei Schaubilder: **vorher** und **nachher**. Verwandt sind die drei die g
 
 - Aufgabe `schaubild-erklaeren` (unten)
 
+### Aufgabe ein-pfeil
+
+- Aufgabe: Jemand zeichnet zwischen den beiden nur einen Pfeil: befreundet. Was erfährt man dann nicht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Dass Noor und Leon zuerst beide dasselbe Beet wollten. – Der Pfeil zeigt nur das Ende. Dass sie Rivalen waren, ist weg, und damit, was sich geändert hat.
+  - ✗ Dass Noor und Leon zusammen gießen. – Genau das sagt „befreundet“.
+  - ✗ Dass es in der Geschichte zwei Figuren gibt. – Beide Namen stehen ja am Pfeil.
+  - ✗ Dass die Kanne aus dem Schulgarten stammt. – Das sagt kein Schaubild, und es ändert an der Beziehung nichts.
+- Lösung: Dass Noor und Leon zuerst beide dasselbe Beet wollten.
+- Erklärung: Ein Schaubild zeigt nur einen Augenblick.
+- Link: [../?via=tutor#ein-pfeil](../?via=tutor#ein-pfeil)
+
 ### Aufgabe reihenfolge
 
 - Aufgabe: In welcher Reihenfolge geschieht es?
@@ -97,7 +109,7 @@ Jetzt zwei Schaubilder: **vorher** und **nachher**. Verwandt sind die drei die g
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Das irdene Schüsselchen fällt zur Erde und zerbricht. – Danach wird der Großvater noch schlechter behandelt.
-  - ✗ Die junge Frau schalt, und der Großvater seufzte nur. – Das zeigt den Stand vorher, nichts ändert sich dadurch.
+  - ✗ Die junge Frau schimpft, und der Großvater seufzt nur. – Das zeigt den Stand vorher, nichts ändert sich dadurch.
   - ✗ Der Vater fragt den Enkel, warum er nicht mit am Tisch isst. – Der Vater fragt nur, was der Junge da macht. Ändert sich schon durch die Frage etwas?
   - ✓ Der Enkel sagt, für wen er das Tröglein baut. – Die Eltern sehen, dass ihnen dasselbe geschehen könnte.
 - Lösung: Der Enkel sagt, für wen er das Tröglein baut.
@@ -124,24 +136,23 @@ Jetzt zwei Schaubilder: **vorher** und **nachher**. Verwandt sind die drei die g
 - Aufgabe: Welche Stellen zeigen, wie die Erwachsenen den Großvater jetzt anders behandeln? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ „holten alsofort den alten Großvater an den Tisch“ – Sie holen ihn zurück in ihre Runde.
-  - ✗ „und noch dazu nicht einmal satt“ – Das gehört in die Zeit davor, als er in der Ecke essen musste.
-  - ✓ „sagten auch nichts, wenn er ein wenig verschüttete“ – Was früher Ekel auslöste, nehmen sie nun hin.
-  - ✗ „er sagte aber nichts und seufzte nur“ – Hier geht es um den Großvater, und zwar vor der Änderung.
-- Lösung: „holten alsofort den alten Großvater an den Tisch“; „sagten auch nichts, wenn er ein wenig verschüttete“
+  - ✓ „holten alsofort den alten Großvater an den Tisch“ (Z. 30) – Sie holen ihn zurück in ihre Runde.
+  - ✗ „und noch dazu nicht einmal satt“ (Z. 12) – Das gehört in die Zeit davor, als er in der Ecke essen musste.
+  - ✓ „sagten auch nichts, wenn er ein wenig verschüttete“ (Z. 32) – Was früher Ekel auslöste, nehmen sie nun hin.
+  - ✗ „er sagte aber nichts und seufzte nur“ (Z. 19) – Hier geht es um den Großvater, und zwar vor der Änderung.
+- Lösung: „holten alsofort den alten Großvater an den Tisch“ (Z. 30); „sagten auch nichts, wenn er ein wenig verschüttete“ (Z. 32)
 - Erklärung: Die Änderung sieht man am Tun von Sohn und Frau nach dem Wendepunkt.
 - Link: [../?via=tutor#nachher-belege](../?via=tutor#nachher-belege)
 
 ### Aufgabe schaubild-erklaeren
 
-- Aufgabe: Erkläre das Schaubild zu „Der alte Großvater und der Enkel“ in drei Sätzen: vorher, Wendepunkt, nachher. Nenne mindestens zwei Zeilen.
+- Aufgabe: In den Klassenchat schreibt Jonte (ausgedacht): „Der Sohn und seine Frau haben den Großvater von Anfang an lieb gehabt. Sie haben ihm sogar extra ein eigenes Schüsselchen gekauft. Nur der kleine Enkel hat sie mit seinem Gerede geärgert.“ Antworte Jonte in vier bis sechs Sätzen. Nenne mindestens zwei Zeilen und stell richtig, was nicht stimmt: Wie stehen die drei vorher zueinander, was ist der Wendepunkt, wie stehen sie nachher?
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Vorher: Du sagst, wie Sohn und Frau zum Großvater stehen, und nennst eine Zeile. Quelle: [/konstellation/wandel/#einstieg](../../../konstellation/wandel/#einstieg)
-  - P2 (Inhalt) Wendepunkt: Du nennst, was der Enkel tut oder sagt. Quelle: [/konstellation/wandel/#einstieg](../../../konstellation/wandel/#einstieg)
-  - P3 (Inhalt) Nachher: Du sagst, was sich geändert hat, und nennst eine Zeile. Quelle: [/konstellation/wandel/#einstieg](../../../konstellation/wandel/#einstieg)
-  - P4 (Inhalt) Du verwendest die Arten als Wörter für die Pfeile und nennst bei „abhängig“ die Richtung. Quelle: [/konstellation/schaubild/#regel](../../../konstellation/schaubild/#regel)
-  - P5 (Form) Ganze Sätze mit Zeilenangaben in Klammern, etwa (Z. 10).
-- Musterantwort: Am Anfang stehen der Sohn und dessen Frau gegen den Großvater, der von ihnen abhängig ist: Er muss „hinter den Ofen in die Ecke“ (Z. 10). Dann baut der Enkel ein Tröglein und sagt, daraus sollten Vater und Mutter essen, wenn er groß sei (Z. 25–27). Daraufhin holen die Eltern den Großvater „an den Tisch“ (Z. 30) und gehen nun gut mit ihm um.
+  - P1 (Inhalt) Vorher behandeln Sohn und Frau den Großvater schlecht: Er muss hinter den Ofen und wird nicht satt. Er ist von ihnen abhängig (mit Zeile). Quelle: [/konstellation/wandel/#einstieg](../../../konstellation/wandel/#einstieg)
+  - P2 (Inhalt) Das hölzerne Schüsselchen ist kein Geschenk aus Liebe: Die Frau kauft es, nachdem das alte zerbrochen ist und sie geschimpft hat. Quelle: [/konstellation/wandel/#einstieg](../../../konstellation/wandel/#einstieg)
+  - P3 (Inhalt) Der Enkel ärgert niemanden: Er will, dass Vater und Mutter später aus einem Tröglein essen, und das bringt die Eltern zum Umdenken. Quelle: [/konstellation/wandel/#einstieg](../../../konstellation/wandel/#einstieg)
+  - P4 (Inhalt) Nachher holen sie ihn an den Tisch und schimpfen nicht mehr, wenn er etwas verschüttet. Quelle: [/konstellation/wandel/#einstieg](../../../konstellation/wandel/#einstieg)
+- Musterantwort: So war es nicht, Jonte. Am Anfang stehen Sohn und Frau gegen den Großvater, der auf sie angewiesen ist: Er muss „hinter den Ofen in die Ecke“ (Z. 10) und wird nicht satt. Das Holzschüsselchen kauft die Frau erst, nachdem das alte zerbrochen ist und sie geschimpft hat (Z. 18–21). Der Wendepunkt ist der Enkel: Er baut ein Tröglein, aus dem Vater und Mutter einmal essen sollen (Z. 25–27). Da weinen die Eltern, holen den Großvater „an den Tisch“ (Z. 30) und sagen nichts mehr, wenn er verschüttet (Z. 32).
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#schaubild-erklaeren](../?via=tutor#schaubild-erklaeren)

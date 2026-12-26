@@ -41,45 +41,38 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Gesagt oder gezeigt?“
 
-Direkte und indirekte Charakterisierung unterscheiden.
+Unterscheiden, ob ein Text eine Eigenschaft sagt oder nur zeigt.
 
-### Zwei Wege zur Figur
+Im Schaubild hast du gezeigt, wie Figuren zueinander stehen. Jetzt geht es um eine einzelne Figur: Wie ist sie? Sagst du
+„Die ist geizig“, fragt vielleicht jemand, ob das so dasteht. Dann ist es gut zu wissen, ob der Text das Wort
+nennt oder ob du selbst darauf gekommen bist.
 
-Ich kann unterscheiden, ob ein Text eine Eigenschaft **sagt** oder nur **zeigt**.
+### Zweimal Opa Rudi
 
-Du kennst schon die Figurenkarte mit Aussehen, Eigenschaften, Wünschen und Beziehungen
-([Figuren untersuchen](https://lernapps.net/apps/map/deutsch/c/figuren-untersuchen/)). Und du belegst Aussagen
-mit einer Stelle und der Zeile, etwa so (Opa Rudi ist ein erfundenes Beispiel): Opa Rudi friert, denn er „zieht den Schal höher“ (Z. 2). Wenn du
-das auffrischen willst: Die richtige Zeile finden.
+Zwei Sätze (ausgedacht):
+
+A: „Opa Rudi ist sparsam“, sagt die Nachbarin.
+
+B: Opa Rudi dreht die Heizung ab, sobald jemand aus dem Zimmer geht.
+
+- Aufgabe `rudi-zweimal` (unten)
+
+### Gesagt oder gezeigt
 
 - **Direkte Charakterisierung**: Der Erzähler oder eine Figur sagt mit einem Wort, wie jemand ist.
 
 - **Indirekte Charakterisierung**: Der Text zeigt, was eine Figur tut oder sagt. Die Eigenschaft schließt du selbst daraus.
 
-Die Texte zu Opa Rudi musst du nicht kennen.
+Satz A ist direkt, Satz B indirekt. Du erkennst es, wenn du fragst: **Steht da ein Wort für die Eigenschaft, das
+der Erzähler oder eine Figur über jemanden sagt?** Ein Satz wie „Oma Lotte lachte so laut, dass die Tassen
+klirrten“ ist deshalb indirekt, auch wenn du sofort „fröhlich“ denkst, denn das Wort steht nicht da. Sagt eine
+Figur etwas über sich selbst („Ich bin mutig“), ist das direkt. Ob es stimmt, zeigt erst ihr Verhalten.
 
-Derselbe Opa Rudi, zweimal:
-- Satz | Weg
-- „Opa Rudi ist sparsam“, sagt die Nachbarin. | direkt: Das Wort „sparsam“ steht da.
-- Opa Rudi dreht die Heizung ab, sobald jemand aus dem Zimmer geht. | indirekt: Du schließt: Er ist sparsam.
+**Merke: Steht das Wort nicht da, hast du es selbst geschlossen.**
 
-### So prüfst du es
+### Jetzt prüfst du
 
-Die **Wort-Probe**: Steht im Satz ein Wort für die Eigenschaft, das der Erzähler oder eine Figur über
-jemanden sagt? Dann ist es **direkt**. Musst du die Eigenschaft selbst finden? Dann ist es **indirekt**.
-
-**Beispiel: Typischer Fehler**
-
-Jemand liest „Oma Lotte lachte so laut, dass die Tassen klirrten“ und nennt das direkt, weil man
-sofort merkt, wie fröhlich sie ist. **Falsch:** Das Wort „fröhlich“ steht nicht da. Du hast es
-geschlossen. Also ist der Satz indirekt.
-
-Vorsicht auch hier: Sagt eine Figur etwas über sich selbst („Ich bin mutig“), ist das direkt. Ob es
-stimmt, zeigt erst ihr Verhalten.
-
-### Übung
-
-Prüfe jeden Satz mit der Wort-Probe.
+Frag bei jedem Satz: Steht das Wort für die Eigenschaft da?
 
 - Aufgabe `direkt-sortieren` (unten)
 
@@ -90,6 +83,19 @@ Jetzt umgekehrt. Die Sätze zeigen nur. Welche Eigenschaft schließt du daraus?
 - Aufgabe `tun-eigenschaft` (unten)
 
 - Aufgabe `welche-indirekt` (unten)
+
+### Aufgabe rudi-zweimal
+
+- Aufgabe: In welchem Satz musst du selbst darauf kommen, wie Opa Rudi ist?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Nur in Satz A. – Dort steht das Wort „sparsam“ schon. Du musst nichts erraten.
+  - ✓ Nur in Satz B. – Du siehst, was er tut. Das Wort „sparsam“ findest du selbst.
+  - ✗ In beiden Sätzen. – In Satz A sagt jemand, wie er ist.
+  - ✗ In keinem Satz. – Satz B sagt nur, was Rudi tut, nicht, wie er ist.
+- Lösung: Nur in Satz B.
+- Erklärung: Beide Sätze führen zu „sparsam“, aber auf verschiedenen Wegen.
+- Link: [../?via=tutor#rudi-zweimal](../?via=tutor#rudi-zweimal)
 
 ### Aufgabe direkt-sortieren
 
@@ -150,8 +156,7 @@ Jetzt umgekehrt. Die Sätze zeigen nur. Welche Eigenschaft schließt du daraus?
   - Nr. 48: Sagt der Satz, wie jemand ist, oder zeigt er es nur? direkt (es wird gesagt) · indirekt (es wird gezeigt) - Alle wussten, dass Emma ehrgeizig war. - Am Morgen wartete Malik an der Ecke, bis auch der Letzte kam. - Emma fragte dreimal, ob die Haustür wirklich zu war. - „Du bist aber neugierig“, lachte der Onkel. - Paul zählte sein Taschengeld am Abend zweimal nach. - Lina trug die schwere Tasche ihrer kleinen Schwester. → Lösung: - Alle wussten, dass Emma ehrgeizig war. → direkt (es wird gesagt) - Am Morgen wartete Malik an der Ecke, bis auch der Letzte kam. → indirekt (es wird gezeigt) - Emma fragte dreimal, ob die Haustür wirklich zu war. → indirekt (es wird gezeigt) - „Du bist aber neugierig“, lachte der Onkel. → direkt (es wird gesagt) - Paul zählte sein Taschengeld am Abend zweimal nach. → indirekt (es wird gezeigt) - Lina trug die schwere Tasche ihrer kleinen Schwester. → indirekt (es wird gezeigt)
   - Nr. 49: Sagt der Satz, wie jemand ist, oder zeigt er es nur? direkt (es wird gesagt) · indirekt (es wird gezeigt) - Der Hamster Bodo gab sein letztes Sonnenblumenkern-Eis an die Nachbarskatze ab. - Alle in der Klasse fanden Malik schüchtern. - „Nimm du die letzte Waffel“, sagte Ben. - Frau Lohmann war eine sehr geduldige Lehrerin. - Felix war fröhlich. - Als das Licht ausging, hielt Tom die Luft an und griff nach der Hand seiner Mutter. → Lösung: - Der Hamster Bodo gab sein letztes Sonnenblumenkern-Eis an die Nachbarskatze ab. → indirekt (es wird gezeigt) - Alle in der Klasse fanden Malik schüchtern. → direkt (es wird gesagt) - „Nimm du die letzte Waffel“, sagte Ben. → indirekt (es wird gezeigt) - Frau Lohmann war eine sehr geduldige Lehrerin. → direkt (es wird gesagt) - Felix war fröhlich. → direkt (es wird gesagt) - Als das Licht ausging, hielt Tom die Luft an und griff nach der Hand seiner Mutter. → indirekt (es wird gezeigt)
   - Nr. 50: Sagt der Satz, wie jemand ist, oder zeigt er es nur? direkt (es wird gesagt) · indirekt (es wird gezeigt) - Die Giraffe Gundula war außerordentlich ordentlich. - Der Hamster Bodo gab sein letztes Sonnenblumenkern-Eis an die Nachbarskatze ab. - Die Schnecke Sigrid wartete beim Wettlauf auf den Regenwurm, obwohl sie führte. - „Ich bin total mutig“, sagte Tom. - Als das Licht ausging, hielt Tom die Luft an und griff nach der Hand seiner Mutter. - Frau Lohmann war eine sehr geduldige Lehrerin. → Lösung: - Die Giraffe Gundula war außerordentlich ordentlich. → direkt (es wird gesagt) - Der Hamster Bodo gab sein letztes Sonnenblumenkern-Eis an die Nachbarskatze ab. → indirekt (es wird gezeigt) - Die Schnecke Sigrid wartete beim Wettlauf auf den Regenwurm, obwohl sie führte. → indirekt (es wird gezeigt) - „Ich bin total mutig“, sagte Tom. → direkt (es wird gesagt) - Als das Licht ausging, hielt Tom die Luft an und griff nach der Hand seiner Mutter. → indirekt (es wird gezeigt) - Frau Lohmann war eine sehr geduldige Lehrerin. → direkt (es wird gesagt)
-  - Nr. 51: Sagt der Satz, wie jemand ist, oder zeigt er es nur? direkt (es wird gesagt) · indirekt (es wird gezeigt) - Malik hob das Bonbonpapier auf, das jemand anderes fallen ließ. - „Schon wieder habe ich meinen Schlüssel vergessen“, rief Opa. - Die Giraffe Gundula war außerordentlich ordentlich. - Lina war neugierig. - Emma war ordentlich. - Der ehrgeizige Malik übte noch eine Stunde länger. → Lösung: - Malik hob das Bonbonpapier auf, das jemand anderes fallen ließ. → indirekt (es wird gezeigt) - „Schon wieder habe ich meinen Schlüssel vergessen“, rief Opa. → indirekt (es wird gezeigt) - Die Giraffe Gundula war außerordentlich ordentlich. → direkt (es wird gesagt) - Lina war neugierig. → direkt (es wird gesagt) - Emma war ordentlich. → direkt (es wird gesagt) - Der ehrgeizige Malik übte noch eine Stunde länger. → direkt (es wird gesagt)
-- Hier stehen die Nummern 1 bis 51 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 50 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe indirekt-finden
 
@@ -170,7 +175,7 @@ Jetzt umgekehrt. Die Sätze zeigen nur. Welche Eigenschaft schließt du daraus?
 
 - Aufgabe: Ordne jedem Verhalten die passende Eigenschaft zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Sie schraubt das alte Radio auf, um zu sehen, wie es klingt. – neugierig; Er bindet seinem Bruder zum fünften Mal den Schuh und lächelt. – geduldig; Sie verschenkt die letzte Eintrittskarte an das Kind hinter ihr. – großzügig; Er sucht seine Brille, die auf seiner Stirn sitzt. – zerstreut
+- Lösung: Sie schraubt das alte Radio auf, um zu sehen, wie es innen aussieht. – neugierig; Er bindet seinem Bruder zum fünften Mal den Schuh und lächelt. – geduldig; Sie verschenkt die letzte Eintrittskarte an das Kind hinter ihr. – großzügig; Er sucht seine Brille, die auf seiner Stirn sitzt. – zerstreut
 - Erklärung: Die Eigenschaft steht in keinem Satz. Du erschließt sie aus dem, was die Figur tut.
 - Link: [../?via=tutor#tun-eigenschaft](../?via=tutor#tun-eigenschaft)
 

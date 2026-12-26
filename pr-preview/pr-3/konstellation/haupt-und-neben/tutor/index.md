@@ -41,31 +41,28 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Haupt- und Nebenfiguren“
 
-Erkennen, um welche Figur sich eine Geschichte dreht, bevor du ein Schaubild zeichnest.
+Erkennen, um welche Figur sich eine Geschichte dreht.
+
+Eine Aussage über eine Figur kannst du jetzt belegen. Geschichten haben aber meist mehrere Figuren. Wenn du zu Hause
+erzählst, was du gelesen hast, fängst du nicht beim Postboten an, sondern bei der Figur, um die es geht.
 
 ### Um wen geht es?
 
-Ich kann in einem Text bestimmen, welche Figur die Hauptfigur ist und welche Figuren Nebenfiguren sind.
+Lies (ausgedacht): *Der Postbote klingelte und gab Ida ein Päckchen. Ida sah es nicht einmal an. Seit dem Morgen
+suchte sie ihren Schlüssel und hatte Angst, zu spät zu kommen. Ihr Vater half ihr beim Suchen.*
 
-Bevor du zeigst, wie die Figuren zueinander stehen, brauchst du die Mitte. Die **Hauptfigur** ist die Figur, um deren Ziel oder Problem sich die Geschichte dreht. Deshalb erfährst du über sie am meisten: was sie tut, denkt und fühlt. **Nebenfiguren** helfen ihr, stehen ihr im Weg oder begleiten sie.
+- Aufgabe `um-wen` (unten)
 
-Drei Fragen zum Entscheiden:
-- Frage | Ja, dann eher …
-- Dreht sich die Geschichte um das Ziel dieser Figur? | Hauptfigur
-- Erfährst du, was sie fühlt oder fürchtet? | Hauptfigur
-- Ist sie nur da, wenn sie einer anderen Figur hilft oder sie stört? | Nebenfigur
+### Die Mitte finden
 
-### Beispiel und typischer Fehler
+Ida steht in der Mitte, weil sich alles um ihr Problem dreht und du erfährst, was sie fühlt. So eine Figur heißt
+**Hauptfigur**. Die anderen helfen ihr, stehen ihr im Weg oder begleiten sie, so wie der Vater. Sie heißen
+**Nebenfiguren**. Dass jemand zuerst genannt wird oder am Ende gewinnt, sagt darüber nichts. Entscheidend ist,
+um wessen Ziel oder Problem es geht.
 
-**Beispiel: Ida und der Schlüssel**
+**Merke: Frag, wessen Problem erzählt wird.**
 
-*Der Postbote klingelte und gab Ida ein Päckchen. Ida sah es nicht einmal an. Seit dem Morgen suchte sie ihren Schlüssel und hatte Angst, zu spät zu kommen. Ihr Vater half ihr beim Suchen.*
-
-**Richtig:** Ida ist die Hauptfigur. Ihr Problem ist der Schlüssel, und du erfährst, dass sie Angst hat. Der Vater und der Postbote sind Nebenfiguren.
-
-**Falsch:** „Der Postbote ist die Hauptfigur, denn er kommt zuerst vor.“ Wer zuerst genannt wird, ist nicht deshalb wichtig. Frag, um wessen Problem es geht.
-
-### Geschichte und Übung
+### Die Seifenkiste
 
 Lies die Geschichte. Du brauchst sie auf dieser und der nächsten Seite. Am Rand steht jede fünfte Zeilennummer.
 
@@ -78,6 +75,18 @@ Interaktiv: Am Samstag stand Rosa früh vor der Werkstatt von Herrn Brandt. Nur 
 - Aufgabe `warum-rosa` (unten)
 
 - Aufgabe `wer-gewinnt` (unten)
+
+### Aufgabe um-wen
+
+- Aufgabe: Um wen dreht sich diese Geschichte?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Um den Postboten, denn er kommt als Erster vor. – Er steht zwar am Anfang, hat aber kein Problem und kein Ziel. Er bringt nur etwas.
+  - ✓ Um Ida, denn sie hat ein Problem und Angst. – Ihr Schlüssel treibt alles an, und du erfährst, was sie fühlt.
+  - ✗ Um den Vater, denn er hilft beim Suchen. – Er ist nur da, weil Ida ihren Schlüssel sucht.
+- Lösung: Um Ida, denn sie hat ein Problem und Angst.
+- Erklärung: Die Geschichte dreht sich um die Figur, deren Problem erzählt wird.
+- Link: [../?via=tutor#um-wen](../?via=tutor#um-wen)
 
 ### Aufgabe wer-haupt
 
@@ -161,8 +170,7 @@ Interaktiv: Am Samstag stand Rosa früh vor der Werkstatt von Herrn Brandt. Nur 
   - Nr. 58: Spricht das Merkmal eher für eine Hauptfigur oder für eine Nebenfigur? Hauptfigur · Nebenfigur - Sie wird ganz am Anfang genannt und spielt danach nicht mehr mit. - Sie kommt nur in einer Szene vor. - Sie will auch gewinnen, aber die Geschichte folgt nicht ihrem Weg. - Sie redet weniger als andere, aber alles dreht sich um ihr Vorhaben. - Du erfährst immer wieder, was die Figur fühlt und denkt. → Lösung: - Sie wird ganz am Anfang genannt und spielt danach nicht mehr mit. → Nebenfigur - Sie kommt nur in einer Szene vor. → Nebenfigur - Sie will auch gewinnen, aber die Geschichte folgt nicht ihrem Weg. → Nebenfigur - Sie redet weniger als andere, aber alles dreht sich um ihr Vorhaben. → Hauptfigur - Du erfährst immer wieder, was die Figur fühlt und denkt. → Hauptfigur
   - Nr. 59: Spricht das Merkmal eher für eine Hauptfigur oder für eine Nebenfigur? Hauptfigur · Nebenfigur - Sie hilft oder stört jemanden, dessen Ziel die Geschichte erzählt. - Du erfährst immer wieder, was die Figur fühlt und denkt. - Sie wird ganz am Anfang genannt und spielt danach nicht mehr mit. - Sie redet weniger als andere, aber alles dreht sich um ihr Vorhaben. - Sie kommt nur in einer Szene vor. → Lösung: - Sie hilft oder stört jemanden, dessen Ziel die Geschichte erzählt. → Nebenfigur - Du erfährst immer wieder, was die Figur fühlt und denkt. → Hauptfigur - Sie wird ganz am Anfang genannt und spielt danach nicht mehr mit. → Nebenfigur - Sie redet weniger als andere, aber alles dreht sich um ihr Vorhaben. → Hauptfigur - Sie kommt nur in einer Szene vor. → Nebenfigur
   - Nr. 60: Spricht das Merkmal eher für eine Hauptfigur oder für eine Nebenfigur? Hauptfigur · Nebenfigur - Sie redet weniger als andere, aber alles dreht sich um ihr Vorhaben. - Sie kommt nur in einer Szene vor. - Du erfährst immer wieder, was die Figur fühlt und denkt. - Am Ende wartest du gespannt, ob sie ihr Ziel erreicht. - Sie will auch gewinnen, aber die Geschichte folgt nicht ihrem Weg. → Lösung: - Sie redet weniger als andere, aber alles dreht sich um ihr Vorhaben. → Hauptfigur - Sie kommt nur in einer Szene vor. → Nebenfigur - Du erfährst immer wieder, was die Figur fühlt und denkt. → Hauptfigur - Am Ende wartest du gespannt, ob sie ihr Ziel erreicht. → Hauptfigur - Sie will auch gewinnen, aber die Geschichte folgt nicht ihrem Weg. → Nebenfigur
-  - Nr. 61: Spricht das Merkmal eher für eine Hauptfigur oder für eine Nebenfigur? Hauptfigur · Nebenfigur - Sie hilft oder stört jemanden, dessen Ziel die Geschichte erzählt. - Sie wird ganz am Anfang genannt und spielt danach nicht mehr mit. - Sie kommt nur in einer Szene vor. - Du erfährst immer wieder, was die Figur fühlt und denkt. - Sie redet weniger als andere, aber alles dreht sich um ihr Vorhaben. → Lösung: - Sie hilft oder stört jemanden, dessen Ziel die Geschichte erzählt. → Nebenfigur - Sie wird ganz am Anfang genannt und spielt danach nicht mehr mit. → Nebenfigur - Sie kommt nur in einer Szene vor. → Nebenfigur - Du erfährst immer wieder, was die Figur fühlt und denkt. → Hauptfigur - Sie redet weniger als andere, aber alles dreht sich um ihr Vorhaben. → Hauptfigur
-- Hier stehen die Nummern 1 bis 61 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 60 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe warum-rosa
 

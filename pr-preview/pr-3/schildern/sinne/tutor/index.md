@@ -43,15 +43,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Sinneseindrücke den fünf Sinnen zuordnen und das Wort finden, das den Sinn trägt.
 
+Im Monolog hast du gezeigt, was in einer Figur vorgeht. Manchmal willst du aber, dass jemand einen Ort miterlebt, an dem
+er nicht war, etwa wie es im Zeltlager am Abend ist. „Es war schön“ reicht dafür nicht.
+
+### Zwei Bahnsteige
+
+Zwei Texte über denselben Bahnsteig (ausgedacht):
+
+A: *Am Bahnsteig steht ein roter Zug. Daneben stehen Leute.*
+
+B: *Die Bremsen kreischen. Es duftet nach Brezeln, und der eisige Wind fährt mir unter die Jacke.*
+
+- Aufgabe `zwei-bahnsteige` (unten)
+
 ### Womit nimmst du das wahr?
 
-Ich kann eine Situation oder Stimmung mit Sinneseindrücken anschaulich schildern.
-
-Dafür sammelst du zuerst, was man an einem Ort wahrnimmt. Dafür gibt es fünf Sinne.
-
-Ein Bericht sagt, was geschah. Eine **Schilderung** lässt miterleben, wie es war, und spricht dabei die Sinne an.
-
 - **Sinneseindruck**: Etwas, das du siehst, hörst, riechst, schmeckst oder fühlst.
+
+Wer B liest, steht fast selbst am Bahnsteig, weil er nicht nur sieht. Deshalb sammelst du vor dem Schildern, was man
+mit den fünf Sinnen wahrnimmt. Welcher Sinn gemeint ist, verrät das **Wort, das ihn trägt**: Nicht das Brot
+entscheidet, sondern ob es „braun“ ist oder „duftet“. Manche Wendungen sprechen zwei Sinne an, etwa „die bunte
+Trillerpfeife schrillt“.
+
+**Merke: Frag bei jedem Eindruck, womit du ihn wahrnimmst.**
 
 Die fünf Sinne und je ein Beispiel:
 - Sinn | Womit | Beispiel
@@ -61,21 +75,7 @@ Die fünf Sinne und je ein Beispiel:
 - schmecken | Zunge | der Kaugummi ist **minzig**
 - fühlen | Haut | der Griff ist **eisig**
 
-**Merke: Merke**
-
-Suche das **Wort, das den Sinn trägt**, und frag: **Womit nehme ich das wahr?** Nicht das Ding entscheidet. Ein Brot kannst du sehen, riechen oder schmecken: „das **braune** Brot“, „das Brot **duftet**“.
-
-Manche Wendungen sprechen **zwei Sinne** an: „Die **bunte** Trillerpfeife **schrillt**“ (sehen und hören).
-
-### Am Bahnsteig
-
-**Beispiel: Nur gesehen oder mit vielen Sinnen**
-
-**Mit vielen Sinnen:** Die Bremsen kreischen. Es duftet nach Brezeln, und der eisige Wind fährt mir unter die Jacke.
-
-**Typischer Fehler:** Am Bahnsteig steht ein Zug. Er ist rot. Daneben stehen Leute. Hier gibt es nur etwas zu **sehen**. Wer das liest, hört und spürt nichts.
-
-### Übung
+### Jetzt ordnest du
 
 - Aufgabe `traegerwort` (unten)
 
@@ -88,6 +88,19 @@ Jetzt du. Tippe eine Wendung an und dann den Sinn. Bei zwei Sinnen reicht einer 
 - Aufgabe `pausenhof` (unten)
 
 - Aufgabe `sinn-fehlt` (unten)
+
+### Aufgabe zwei-bahnsteige
+
+- Aufgabe: Was macht B anders als A?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ B hat mehr Wörter. – Länger allein hilft nicht. Auch eine lange Liste von Dingen lässt dich nur zusehen.
+  - ✓ In B gibt es etwas zu hören, zu riechen und auf der Haut zu spüren. – A lässt dich nur sehen, B nimmt dich mit allen Sinnen mit.
+  - ✗ B nennt, wann der Zug fährt. – Eine Zeit steht in keinem der beiden Texte.
+  - ✗ B sagt, dass es schön ist. – Ein Urteil steht in B gar nicht.
+- Lösung: In B gibt es etwas zu hören, zu riechen und auf der Haut zu spüren.
+- Erklärung: Wer mehr Sinne anspricht, lässt andere mehr miterleben.
+- Link: [../?via=tutor#zwei-bahnsteige](../?via=tutor#zwei-bahnsteige)
 
 ### Aufgabe traegerwort
 
@@ -169,8 +182,7 @@ Jetzt du. Tippe eine Wendung an und dann den Sinn. Bei zwei Sinnen reicht einer 
   - Nr. 56: Womit nimmst du das wahr? Ordne jede Wendung einem Sinn zu. sehen · hören · riechen · schmecken · fühlen - der Wind pfeift um die Ecke - die goldene Glocke läutet - der Zitronensaft ist furchtbar sauer - ein langer Schatten fällt auf die Wand - die Tür der Turnhalle quietscht → Lösung: - der Wind pfeift um die Ecke → hören: „pfeift“ hört man - die goldene Glocke läutet → sehen oder hören: „goldene“ sieht man und „läutet“ hört man - der Zitronensaft ist furchtbar sauer → schmecken: „sauer“ schmeckt man - ein langer Schatten fällt auf die Wand → sehen: „Schatten“ sieht man - die Tür der Turnhalle quietscht → hören: „quietscht“ hört man
   - Nr. 57: Womit nimmst du das wahr? Ordne jede Wendung einem Sinn zu. sehen · hören · riechen · schmecken · fühlen - das Radieschen schmeckt scharf - die Sonne wärmt deinen Nacken - das frisch gemähte Gras duftet - zuckersüßer Erdbeersaft - das Sofa kitzelt dich am Bauch - im Aufzug hängt noch eine Wolke Parfüm - die Tür der Turnhalle quietscht → Lösung: - das Radieschen schmeckt scharf → schmecken: „schmeckt scharf“ schmeckt man - die Sonne wärmt deinen Nacken → fühlen: „wärmt“ fühlt man - das frisch gemähte Gras duftet → riechen: „duftet“ riecht man - zuckersüßer Erdbeersaft → schmecken: „zuckersüßer“ schmeckt man - das Sofa kitzelt dich am Bauch → fühlen: „kitzelt“ fühlt man - im Aufzug hängt noch eine Wolke Parfüm → riechen: „Parfüm“ riecht man - die Tür der Turnhalle quietscht → hören: „quietscht“ hört man
   - Nr. 58: Womit nimmst du das wahr? Ordne jede Wendung einem Sinn zu. sehen · hören · riechen · schmecken · fühlen - die Tür der Turnhalle quietscht - der raue Teppich pikt an den nackten Füßen - der Toaster schnurrt zufrieden - im Schwimmbad hängt Chlorgeruch - die Straßenlaterne flackert - im Aufzug hängt noch eine Wolke Parfüm → Lösung: - die Tür der Turnhalle quietscht → hören: „quietscht“ hört man - der raue Teppich pikt an den nackten Füßen → fühlen: „pikt“ fühlt man - der Toaster schnurrt zufrieden → hören: „schnurrt“ hört man - im Schwimmbad hängt Chlorgeruch → riechen: „Chlorgeruch“ riecht man - die Straßenlaterne flackert → sehen: „flackert“ sieht man - im Aufzug hängt noch eine Wolke Parfüm → riechen: „Parfüm“ riecht man
-  - Nr. 59: Womit nimmst du das wahr? Ordne jede Wendung einem Sinn zu. sehen · hören · riechen · schmecken · fühlen - der raue Teppich pikt an den nackten Füßen - ein Schlüsselbund klimpert im Flur - ein knallgrüner, saurer Gummibär - salziges Meerwasser liegt dir auf der Zunge - die Suppe dampft - auf deinen Armen kribbelt es → Lösung: - der raue Teppich pikt an den nackten Füßen → fühlen: „pikt“ fühlt man - ein Schlüsselbund klimpert im Flur → hören: „klimpert“ hört man - ein knallgrüner, saurer Gummibär → sehen oder schmecken: „knallgrüner“ sieht man und „saurer“ schmeckt man - salziges Meerwasser liegt dir auf der Zunge → schmecken: „salziges“ schmeckt man - die Suppe dampft → sehen: „dampft“ sieht man - auf deinen Armen kribbelt es → fühlen: „kribbelt“ fühlt man
-- Hier stehen die Nummern 1 bis 59 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 58 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe hoeren-finden
 
@@ -189,7 +201,7 @@ Jetzt du. Tippe eine Wendung an und dann den Sinn. Bei zwei Sinnen reicht einer 
 
 - Aufgabe: Auf dem Pausenhof. Welcher Sinn gehört zu welchem Satz?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Die Luft flimmert über dem Asphalt. – sehen; Ein Ball knallt gegen die Wand. – hören; Aus der Mensa weht Zwiebeldunst herüber. – riechen; Mein Apfel ist herrlich säuerlich. – schmecken; Die Bank brennt an meinen Beinen. – fühlen
+- Lösung: Die Luft flimmert über dem Asphalt. – sehen; Ein Ball knallt gegen die Wand. – hören; Aus der Mensa weht Zwiebeldunst herüber. – riechen; Mein Apfel ist herrlich säuerlich. – schmecken; Die Bank brennt an meinen Beinen. – fühlen; Die Pause dauert zwanzig Minuten. – kein Sinneseindruck
 - Erklärung: „Flimmert“ sieht man, „knallt“ hört man, „Dunst“ riecht man, „säuerlich“ schmeckt man, „brennt an den Beinen“ fühlt man.
 - Link: [../?via=tutor#pausenhof](../?via=tutor#pausenhof)
 

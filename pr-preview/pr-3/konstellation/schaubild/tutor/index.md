@@ -43,15 +43,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die Figuren eines Textes mit Pfeilen verbinden, jeden Pfeil benennen und belegen.
 
-### Figuren auf einer Fläche
+Du weißt jetzt, wer in der Mitte steht. Willst du jemandem erklären, warum es in einer Geschichte Streit gibt, braucht
+es mehr als eine Figur: Du musst zeigen, wer mit wem wie zu tun hat, und das geht mit einem Bild schneller als mit
+vielen Sätzen.
 
-Ich kann die Beziehungen zwischen den Figuren eines Textes in einem Schaubild darstellen und erklären.
+### Ein Pfeil für zwei Cousins
 
-Stell dir vor, die Figurenkarten liegen auf einem Tisch. Aus dem Feld „Beziehungen“ werden nun **Pfeile** zwischen den Karten. Das Ergebnis heißt **Figurenkonstellation**: Sie zeigt, wer mit wem wie verbunden ist. Jeder Pfeil braucht eine **Textstelle**.
+Lies (ausgedacht): *Tom und Arda sind Cousins. Beide wollen das Solo beim Schulkonzert, aber nur einer bekommt es.*
+Die Geschichte erzählt, wie beide darum üben.
+
+- Aufgabe `welcher-pfeil` (unten)
+
+### Was die Pfeile sagen
 
 - **Figurenkonstellation**: Ein Schaubild, das die Figuren eines Textes und ihre Beziehungen zueinander zeigt.
 
-### Sechs Arten von Beziehungen
+Jedes Paar bekommt höchstens einen Pfeil. Das geht nicht immer glatt auf: Cousins können Rivalen sein, Freundinnen
+können voneinander abhängen. Dann nimmst du die Art, um die sich die Geschichte dreht. Das andere vergisst du
+nicht, es steht auf der Figurenkarte unter Beziehungen. Damit das Bild nicht bloß dein Gefühl wiedergibt, braucht
+jeder Pfeil eine **Textstelle**: etwas, das die beiden tun oder sagen. Findest du keine, gehört dort kein Pfeil hin.
 
 Welche Art passt?:
 - Art | Daran erkennst du sie
@@ -62,21 +72,12 @@ Welche Art passt?:
 - abhängig (mit Richtung) | Jemand kommt ohne die andere Figur nicht weiter.
 - Rivalen | Beide wollen dasselbe, und nur eine Seite kann es bekommen.
 
-Zwei Arten haben eine **Richtung**, weil sie nur von einer Seite ausgehen können: „A ist verliebt in B“ heißt nicht, dass B auch in A verliebt ist. Genauso bei „A ist abhängig von B“. Die Pfeilspitze zeigt auf die Figur, in die jemand verliebt ist oder von der jemand abhängt. Bei den anderen vier gilt der Pfeil für beide.
+Zwei Arten haben eine **Richtung**, weil sie nur von einer Seite ausgehen können: „A ist verliebt in B“ heißt
+nicht, dass B auch in A verliebt ist, und wer abhängig ist, braucht die andere Figur, nicht umgekehrt. Die
+Pfeilspitze zeigt auf die Figur, in die jemand verliebt ist oder von der jemand abhängt. Bei den anderen Arten gilt
+der Pfeil für beide.
 
-**Merke:** Erst die Textstelle suchen, dann die Art wählen. Frag: Was tun oder sagen die beiden zueinander?
-
-### Beispiel und typischer Fehler
-
-**Beispiel: Ben, Ole und Frau Sommer**
-
-*„Ich zuerst!“, rief Ben. Er und Ole wollten beide der Torwart sein. Frau Sommer, die Trainerin, hatte die Handschuhe. Ohne sie konnte keiner ins Tor.*
-
-**Richtig:** Ben und Ole: Rivalen („wollten beide der Torwart sein“). Ben ist abhängig von Frau Sommer („Ohne sie konnte keiner ins Tor“).
-
-**Falsch:** „Ben und Ole sind verfeindet, denn sie reden laut.“ Beide wollen denselben Platz, mehr steht nicht da. Dass sie sich hassen, hat man sich nur dazugedacht.
-
-**Falsch:** „Frau Sommer ist abhängig von Ben.“ Die Richtung ist vertauscht: Ben braucht die Handschuhe, nicht Frau Sommer.
+**Merke: Frag bei jedem Paar, was die beiden in dieser Geschichte miteinander tun.**
 
 ### Die Seifenkiste
 
@@ -84,13 +85,18 @@ Lies die Geschichte noch einmal. Am Rand steht jede fünfte Zeilennummer.
 
 Interaktiv: Am Samstag stand Rosa früh vor der Werkstatt von Herrn Brandt. Nur er hatte eine Säge und Schrauben, und ohne seine Werkbank würde ihre Seifenkiste nie fertig. „Samstags darfst du“, brummte er. „Danach fegst du.“ Rosa nickte sofort. Was blieb ihr anderes übrig? Nebenan schaute Frau Kron über den Zaun. Herr Brandt sah sie, knallte die Tür zu und schimpfte. Seit dem Streit um den Zaun gönnten sich die beiden nicht einmal mehr einen Gruß. Am Nachmittag kam Aylin mit zwei Broten. „Du hast bestimmt nichts gegessen“, sagte sie und setzte sich neben Rosa auf die Werkbank. Seit dem ersten Schultag erzählten die beiden sich alles. Dann rollte draußen Jonas mit seiner neuen Kiste vorbei. „Diesmal gewinne ich den Pokal“, rief er. „Das werden wir ja sehen!“, rief Rosa zurück. Beide wollten ihn, und nur einer konnte ihn holen. Aylin wurde rot, als Jonas zu ihr herübersah. In ihr Heft hatte sie heimlich ein J mit einem Herzen gemalt. „Sag ihm bloß nichts“, flüsterte sie. Am Abend stürmte Rosas kleiner Bruder Paul herein. „Darf ich mitfahren?“, fragte er zum dritten Mal. „Wenn du größer bist“, sagte Rosa. Dann gingen die Geschwister zusammen nach Hause. Am Renntag stand Rosa ganz oben am Start. Ihre Knie waren weich. Sie dachte an die vielen Samstage in der Werkstatt. Dann ließ sie die Bremse los.
 
-### Übung
+### Jetzt zeichnest du
 
 Erst leicht. Welche Art zeigt jeder Satz?
 
 - Aufgabe `art-zum-satz` (unten)
 
 - Aufgabe `richtung` (unten)
+
+Lies (ausgedacht): *Seit dem Streit um das Zimmer redet Lea nicht mehr mit ihrer Schwester Mona. Lea vermisst die
+Abende mit ihr.* Die Geschichte handelt davon.
+
+- Aufgabe `schwestern` (unten)
 
 Jetzt das Schaubild. Wähle **Figur A**, **Figur B** und die **Art**, bei „verliebt“ und „abhängig“ auch die **Richtung**, und drück „Pfeil setzen“. Ein neuer Pfeil für dasselbe Paar ersetzt den alten. Fang mit drei Figuren an.
 
@@ -103,6 +109,19 @@ Nun alle sechs Figuren. Achtung, nicht jedes Paar bekommt einen Pfeil.
 - Aufgabe `pfeil-zur-zeile` (unten)
 
 - Aufgabe `pfeil-pruefen` (unten)
+
+### Aufgabe welcher-pfeil
+
+- Aufgabe: Zwischen Tom und Arda soll ein Pfeil. Welche Beschriftung sagt am meisten über diese Geschichte?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ verwandt – Das stimmt, erklärt aber nicht, worum es zwischen beiden geht.
+  - ✓ Rivalen – Beide wollen dasselbe, und nur einer kann es bekommen. Darum geht es hier.
+  - ✗ verfeindet – Von Streit oder Abneigung steht nichts da. Man kann um etwas wetteifern, ohne sich zu hassen.
+  - ✗ abhängig – Keiner braucht den anderen, um weiterzukommen.
+- Lösung: Rivalen
+- Erklärung: Zwei Wörter können gleichzeitig stimmen. Der Pfeil zeigt, was in der Geschichte zählt.
+- Link: [../?via=tutor#welcher-pfeil](../?via=tutor#welcher-pfeil)
 
 ### Aufgabe art-zum-satz
 
@@ -119,6 +138,19 @@ Nun alle sechs Figuren. Achtung, nicht jedes Paar bekommt einen Pfeil.
 - Lösung: Die Aussage stimmt nicht.
 - Erklärung: „Verliebt“ hat eine Richtung. Ob die andere Figur dasselbe fühlt, muss der Text eigens zeigen.
 - Link: [../?via=tutor#richtung](../?via=tutor#richtung)
+
+### Aufgabe schwestern
+
+- Aufgabe: Welcher Pfeil gehört zwischen Lea und Mona?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ verwandt – Schwestern sind sie auch, aber daran ändert der Streit nichts. Worum dreht sich die Geschichte?
+  - ✗ befreundet – Lea wünscht sich die gemeinsamen Abende zurück, doch gerade reden sie nicht miteinander.
+  - ✓ verfeindet – Der Streit und das Schweigen bestimmen, was zwischen den beiden gerade ist.
+  - ✗ Rivalen – Um das Zimmer wurde gestritten, aber jetzt wetteifern sie um nichts.
+- Lösung: verfeindet
+- Erklärung: Verwandt und verfeindet können beide stimmen. Die Geschichte erzählt vom Streit.
+- Link: [../?via=tutor#schwestern](../?via=tutor#schwestern)
 
 ### Aufgabe trio
 

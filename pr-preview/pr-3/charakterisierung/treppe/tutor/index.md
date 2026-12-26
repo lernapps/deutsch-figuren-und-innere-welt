@@ -43,35 +43,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Aus Beobachtung und Beleg auf eine Eigenschaft schließen und sie auf die Figurenkarte legen.
 
+Bei der indirekten Charakterisierung schließt du selbst. Genau da kann dir jemand sagen: „Das hast du dir nur
+ausgedacht.“ Damit deine Eigenschaft hält, brauchst du einen Weg von dem, was dasteht, zu dem, was du behauptest.
+
+### Ein Teller Suppe, zwei Schlüsse
+
+Im Text (ausgedacht) steht: *Tante Hilde stellt jedem Besuch sofort einen Teller Suppe hin.*
+
+- Aufgabe `suppe-schluss` (unten)
+
 ### Drei Stufen
-
-Ich kann aus einer Beobachtung und ihrem Beleg auf eine Eigenschaft schließen.
-
-Die Treppe bekommt eine dritte Stufe: die **Deutung**. Du gehst von unten nach oben. Fehlt eine Stufe,
-hält die nächste nicht.
-
-Opa Rudi ist ein erfundenes Beispiel. Den Text dazu musst du nicht kennen.
-
-Die Treppe mit drei Stufen (von unten nach oben gelesen):
-- Stufe | Beispiel
-- **3 · Deutung:** Was bedeutet es? | Opa Rudi ist sparsam.
-- **2 · Beleg:** Wo steht es? | „… dreht er die Heizung ab“ (Z. 6)
-- **1 · Beobachtung:** Was steht da? | Opa Rudi dreht die Heizung ab, wenn niemand im Zimmer ist.
 
 - **Deutung**: Was eine Stelle über die Figur bedeutet. Sie steht nicht im Text, du schließt sie, und ein Beleg trägt sie.
 
-**Beispiel: Typische Fehler**
+„Gastfreundlich“ passt, weil du den Weg zeigen kannst: Erst siehst du, **was da steht**, dann nennst du die **Stelle
+mit Zeile**, und erst darauf baust du die **Deutung**. Fehlt unten etwas, hält die Stufe darüber nicht: „Tante Hilde
+ist einsam“ bleibt ohne Stelle in der Luft. Und „Sie stellt Suppe hin“ ist noch keine Deutung, das erzählt nur nach.
+Oft passen mehrere Deutungen, etwa „gastfreundlich“ oder „großzügig“. Wichtig ist, dass eine Stelle sie trägt.
 
-**Deutung als Beobachtung:** „Opa Rudi ist sparsam“ auf Stufe 1. Frag dich: Steht das so im Text,
-oder schließt du es?
+**Merke: Keine Eigenschaft ohne Stelle.**
 
-**Eigenschaft ohne Beleg:** „Opa Rudi ist einsam“, aber keine Stelle zeigt es. Dann bleibt Stufe 2
-leer, und die Deutung trägt nicht.
-
-**Nacherzählung als Deutung:** „Er dreht die Heizung ab“ sagt nur, was passiert, nicht, wie er ist.
-
-Oft passen mehrere Deutungen, etwa „sparsam“ und „achtet auf jeden Cent“. Wichtig ist, dass eine
-Stelle sie trägt.
+Die Treppe mit drei Stufen (von unten nach oben gelesen):
+- Stufe | Beispiel
+- **3 · Deutung:** Was bedeutet es? | Tante Hilde ist gastfreundlich.
+- **2 · Beleg:** Wo steht es? | „stellt jedem Besuch sofort einen Teller Suppe hin“ (Z. 6)
+- **1 · Beobachtung:** Was steht da? | Tante Hilde stellt jedem Besuch sofort einen Teller Suppe hin.
 
 ### Der Text und seine Belege
 
@@ -90,10 +86,6 @@ Jetzt zwei Ketten auf einmal. Wähle zu jeder Deutung den Beleg, der sie stützt
 
 - Aufgabe `treppe-zwei` (unten)
 
-- Aufgabe `eigene-deutung` (unten)
-
-- Aufgabe `deutung-erkennen` (unten)
-
 ### Auf die Figurenkarte
 
 Ist eine Deutung belegt, kommt die Eigenschaft auf die **Figurenkarte**. Welches Wort passt zu Miras
@@ -102,6 +94,27 @@ Verhalten? Danach sortierst du Textstellen in die vier Felder der Karte.
 - Aufgabe `karte-eigenschaft` (unten)
 
 - Aufgabe `karte-felder` (unten)
+
+### Deute selbst
+
+- Aufgabe `deutung-erkennen` (unten)
+
+Interaktiv: Mira war ein stilles Mädchen, das lieber zuhörte als redete. Sie trug fast immer einen grünen Pullover, dessen Ärmel weit über ihre Hände hingen. Seit Ostern lag ihre Nachbarin, Frau Aydin, im Krankenhaus, und Mira goss für sie die Beete. Jeden Morgen vor der Schule stand sie mit der Kanne im Garten. Auf einem Zettel hakte sie ab, welches Beet schon Wasser hatte. Kein einziges Mal fehlte ein Haken. Wenn Frau Aydin heimkam, sollte alles noch grün sein. Eines Morgens lagen die jungen Bohnen flach auf der Erde. Der Wind hatte in der Nacht die Stangen umgeworfen. „Ach, das wächst schon wieder“, sagte ihr Bruder Jaro. Mira schüttelte den Kopf und kniete sich ins nasse Beet. Sie richtete jede Stange auf und band die Ranken fest, bis ihre Finger klamm waren. Zweimal kippte eine Stange wieder um. Beim dritten Mal holte sie Steine und stützte sie ab. Nebenan schaute Herr Wenzel über den Zaun. In der Straße hieß es, er sei ein Brummbär. „Die Schnur ist viel zu fest“, knurrte er. Mira wurde rot und sah auf ihre Schuhe. Dann holte sie tief Luft und fragte: „Zeigen Sie es mir?“ Herr Wenzel brummte etwas, kam aber herüber. Er knotete ihr eine lockere Schlinge vor und sagte kein Wort. Am nächsten Tag legte er weiche Schnur vor Frau Aydins Tür. Am Abend malte Mira eine Karte für Frau Aydin. „Alle Bohnen stehen“, schrieb sie darunter. Dass die Stangen umgefallen waren, verschwieg sie, damit Frau Aydin sich im Bett keine Sorgen machte. Dann stellte sie den Wecker eine Viertelstunde früher.
+
+- Aufgabe `eigene-deutung` (unten)
+
+### Aufgabe suppe-schluss
+
+- Aufgabe: Vier Kinder schließen daraus etwas. Welche Eigenschaft trägt diese Stelle?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Sie ist gastfreundlich. – Sie versorgt jeden, der kommt, ohne gefragt zu werden.
+  - ✗ Sie ist einsam. – Vielleicht freut sie sich über Besuch. Dass ihr sonst jemand fehlt, sieht man an der Stelle nicht.
+  - ✗ Sie ist ungeduldig. – „Sofort“ sagt, wie schnell die Suppe kommt, nicht, dass sie nicht warten kann.
+  - ✗ Sie ist sparsam. – Wer jedem Suppe hinstellt, hält sie nicht zurück.
+- Lösung: Sie ist gastfreundlich.
+- Erklärung: Ein Schluss hält nur, wenn man an der Stelle sieht, warum er passt.
+- Link: [../?via=tutor#suppe-schluss](../?via=tutor#suppe-schluss)
 
 ### Aufgabe belege-markieren
 
@@ -133,8 +146,7 @@ Verhalten? Danach sortierst du Textstellen in die vier Felder der Karte.
   - Nr. 4: Lege jeden Baustein auf seine Stufe. Was nicht passt, kommt auf „passt nicht“. - 1 Mira war ein stilles Mädchen, das lieber zuhörte als redete. - 2 Sie trug fast immer einen grünen Pullover, - 3 dessen Ärmel weit über ihre Hände hingen. - 4 Seit Ostern lag ihre Nachbarin, Frau Aydin, im Krankenhaus, - 5 und Mira goss für sie die Beete. - 6 Jeden Morgen vor der Schule stand sie mit der Kanne im Garten. - 7 Auf einem Zettel hakte sie ab, welches Beet schon Wasser hatte. - 8 Kein einziges Mal fehlte ein Haken. - 9 Wenn Frau Aydin heimkam, sollte alles noch grün sein. - 10 Eines Morgens lagen die jungen Bohnen flach auf der Erde. - 11 Der Wind hatte in der Nacht die Stangen umgeworfen. - 12 „Ach, das wächst schon wieder“, sagte ihr Bruder Jaro. - 13 Mira schüttelte den Kopf und kniete sich ins nasse Beet. - 14 Sie richtete jede Stange auf und band die Ranken fest, - 15 bis ihre Finger klamm waren. - 16 Zweimal kippte eine Stange wieder um. - 17 Beim dritten Mal holte sie Steine und stützte sie ab. - 18 Nebenan schaute Herr Wenzel über den Zaun. - 19 In der Straße hieß es, er sei ein Brummbär. - 20 „Die Schnur ist viel zu fest“, knurrte er. - 21 Mira wurde rot und sah auf ihre Schuhe. - 22 Dann holte sie tief Luft und fragte: „Zeigen Sie es mir?“ - 23 Herr Wenzel brummte etwas, kam aber herüber. - 24 Er knotete ihr eine lockere Schlinge vor und sagte kein Wort. - 25 Am nächsten Tag legte er weiche Schnur vor Frau Aydins Tür. - 26 Am Abend malte Mira eine Karte für Frau Aydin. - 27 „Alle Bohnen stehen“, schrieb sie darunter. - 28 Dass die Stangen umgefallen waren, verschwieg sie, - 29 damit Frau Aydin sich im Bett keine Sorgen machte. - 30 Dann stellte sie den Wecker eine Viertelstunde früher. - Als eine Stange wieder umkippt, holt Mira Steine und stützt sie ab. - „Beim dritten Mal holte sie Steine und stützte sie ab“ (Z. 17) - „sagte ihr Bruder Jaro“ (Z. 12) - Mira gibt nicht schnell auf. → Lösung: - Als eine Stange wieder umkippt, holt Mira Steine und stützt sie ab. → Beobachtung - „Beim dritten Mal holte sie Steine und stützte sie ab“ (Z. 17) → Beleg - „sagte ihr Bruder Jaro“ (Z. 12) → passt nicht - Mira gibt nicht schnell auf. → Deutung
   - Nr. 5: Lege jeden Baustein auf seine Stufe. Was nicht passt, kommt auf „passt nicht“. - 1 Mira war ein stilles Mädchen, das lieber zuhörte als redete. - 2 Sie trug fast immer einen grünen Pullover, - 3 dessen Ärmel weit über ihre Hände hingen. - 4 Seit Ostern lag ihre Nachbarin, Frau Aydin, im Krankenhaus, - 5 und Mira goss für sie die Beete. - 6 Jeden Morgen vor der Schule stand sie mit der Kanne im Garten. - 7 Auf einem Zettel hakte sie ab, welches Beet schon Wasser hatte. - 8 Kein einziges Mal fehlte ein Haken. - 9 Wenn Frau Aydin heimkam, sollte alles noch grün sein. - 10 Eines Morgens lagen die jungen Bohnen flach auf der Erde. - 11 Der Wind hatte in der Nacht die Stangen umgeworfen. - 12 „Ach, das wächst schon wieder“, sagte ihr Bruder Jaro. - 13 Mira schüttelte den Kopf und kniete sich ins nasse Beet. - 14 Sie richtete jede Stange auf und band die Ranken fest, - 15 bis ihre Finger klamm waren. - 16 Zweimal kippte eine Stange wieder um. - 17 Beim dritten Mal holte sie Steine und stützte sie ab. - 18 Nebenan schaute Herr Wenzel über den Zaun. - 19 In der Straße hieß es, er sei ein Brummbär. - 20 „Die Schnur ist viel zu fest“, knurrte er. - 21 Mira wurde rot und sah auf ihre Schuhe. - 22 Dann holte sie tief Luft und fragte: „Zeigen Sie es mir?“ - 23 Herr Wenzel brummte etwas, kam aber herüber. - 24 Er knotete ihr eine lockere Schlinge vor und sagte kein Wort. - 25 Am nächsten Tag legte er weiche Schnur vor Frau Aydins Tür. - 26 Am Abend malte Mira eine Karte für Frau Aydin. - 27 „Alle Bohnen stehen“, schrieb sie darunter. - 28 Dass die Stangen umgefallen waren, verschwieg sie, - 29 damit Frau Aydin sich im Bett keine Sorgen machte. - 30 Dann stellte sie den Wecker eine Viertelstunde früher. - Mira gibt nicht schnell auf. - Mira gibt gern vor anderen an. - „Beim dritten Mal holte sie Steine und stützte sie ab“ (Z. 17) - Als eine Stange wieder umkippt, holt Mira Steine und stützt sie ab. - „sagte ihr Bruder Jaro“ (Z. 12) → Lösung: - Mira gibt nicht schnell auf. → Deutung - Mira gibt gern vor anderen an. → passt nicht - „Beim dritten Mal holte sie Steine und stützte sie ab“ (Z. 17) → Beleg - Als eine Stange wieder umkippt, holt Mira Steine und stützt sie ab. → Beobachtung - „sagte ihr Bruder Jaro“ (Z. 12) → passt nicht
   - Nr. 6: Lege jeden Baustein auf seine Stufe. Was nicht passt, kommt auf „passt nicht“. - 1 Mira war ein stilles Mädchen, das lieber zuhörte als redete. - 2 Sie trug fast immer einen grünen Pullover, - 3 dessen Ärmel weit über ihre Hände hingen. - 4 Seit Ostern lag ihre Nachbarin, Frau Aydin, im Krankenhaus, - 5 und Mira goss für sie die Beete. - 6 Jeden Morgen vor der Schule stand sie mit der Kanne im Garten. - 7 Auf einem Zettel hakte sie ab, welches Beet schon Wasser hatte. - 8 Kein einziges Mal fehlte ein Haken. - 9 Wenn Frau Aydin heimkam, sollte alles noch grün sein. - 10 Eines Morgens lagen die jungen Bohnen flach auf der Erde. - 11 Der Wind hatte in der Nacht die Stangen umgeworfen. - 12 „Ach, das wächst schon wieder“, sagte ihr Bruder Jaro. - 13 Mira schüttelte den Kopf und kniete sich ins nasse Beet. - 14 Sie richtete jede Stange auf und band die Ranken fest, - 15 bis ihre Finger klamm waren. - 16 Zweimal kippte eine Stange wieder um. - 17 Beim dritten Mal holte sie Steine und stützte sie ab. - 18 Nebenan schaute Herr Wenzel über den Zaun. - 19 In der Straße hieß es, er sei ein Brummbär. - 20 „Die Schnur ist viel zu fest“, knurrte er. - 21 Mira wurde rot und sah auf ihre Schuhe. - 22 Dann holte sie tief Luft und fragte: „Zeigen Sie es mir?“ - 23 Herr Wenzel brummte etwas, kam aber herüber. - 24 Er knotete ihr eine lockere Schlinge vor und sagte kein Wort. - 25 Am nächsten Tag legte er weiche Schnur vor Frau Aydins Tür. - 26 Am Abend malte Mira eine Karte für Frau Aydin. - 27 „Alle Bohnen stehen“, schrieb sie darunter. - 28 Dass die Stangen umgefallen waren, verschwieg sie, - 29 damit Frau Aydin sich im Bett keine Sorgen machte. - 30 Dann stellte sie den Wecker eine Viertelstunde früher. - „Dass die Stangen umgefallen waren, verschwieg sie, damit Frau Aydin sich im Bett keine Sorgen machte“ (Z. 28–29) - Mira ist rücksichtsvoll. - Mira ist nachlässig. - Mira schreibt Frau Aydin nichts von den umgefallenen Stangen. → Lösung: - „Dass die Stangen umgefallen waren, verschwieg sie, damit Frau Aydin sich im Bett keine Sorgen machte“ (Z. 28–29) → Beleg - Mira ist rücksichtsvoll. → Deutung - Mira ist nachlässig. → passt nicht - Mira schreibt Frau Aydin nichts von den umgefallenen Stangen. → Beobachtung
-  - Nr. 7: Lege jeden Baustein auf seine Stufe. Was nicht passt, kommt auf „passt nicht“. - 1 Mira war ein stilles Mädchen, das lieber zuhörte als redete. - 2 Sie trug fast immer einen grünen Pullover, - 3 dessen Ärmel weit über ihre Hände hingen. - 4 Seit Ostern lag ihre Nachbarin, Frau Aydin, im Krankenhaus, - 5 und Mira goss für sie die Beete. - 6 Jeden Morgen vor der Schule stand sie mit der Kanne im Garten. - 7 Auf einem Zettel hakte sie ab, welches Beet schon Wasser hatte. - 8 Kein einziges Mal fehlte ein Haken. - 9 Wenn Frau Aydin heimkam, sollte alles noch grün sein. - 10 Eines Morgens lagen die jungen Bohnen flach auf der Erde. - 11 Der Wind hatte in der Nacht die Stangen umgeworfen. - 12 „Ach, das wächst schon wieder“, sagte ihr Bruder Jaro. - 13 Mira schüttelte den Kopf und kniete sich ins nasse Beet. - 14 Sie richtete jede Stange auf und band die Ranken fest, - 15 bis ihre Finger klamm waren. - 16 Zweimal kippte eine Stange wieder um. - 17 Beim dritten Mal holte sie Steine und stützte sie ab. - 18 Nebenan schaute Herr Wenzel über den Zaun. - 19 In der Straße hieß es, er sei ein Brummbär. - 20 „Die Schnur ist viel zu fest“, knurrte er. - 21 Mira wurde rot und sah auf ihre Schuhe. - 22 Dann holte sie tief Luft und fragte: „Zeigen Sie es mir?“ - 23 Herr Wenzel brummte etwas, kam aber herüber. - 24 Er knotete ihr eine lockere Schlinge vor und sagte kein Wort. - 25 Am nächsten Tag legte er weiche Schnur vor Frau Aydins Tür. - 26 Am Abend malte Mira eine Karte für Frau Aydin. - 27 „Alle Bohnen stehen“, schrieb sie darunter. - 28 Dass die Stangen umgefallen waren, verschwieg sie, - 29 damit Frau Aydin sich im Bett keine Sorgen machte. - 30 Dann stellte sie den Wecker eine Viertelstunde früher. - Mira ist mutiger, als sie wirkt. - Mira wird rot und bittet Herrn Wenzel trotzdem um Hilfe. - „Dann holte sie tief Luft und fragte“ (Z. 22) - „Sie trug fast immer einen grünen Pullover“ (Z. 2) → Lösung: - Mira ist mutiger, als sie wirkt. → Deutung - Mira wird rot und bittet Herrn Wenzel trotzdem um Hilfe. → Beobachtung - „Dann holte sie tief Luft und fragte“ (Z. 22) → Beleg - „Sie trug fast immer einen grünen Pullover“ (Z. 2) → passt nicht
-- Hier stehen die Nummern 1 bis 7 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 6 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe treppe-zwei
 
@@ -153,31 +165,6 @@ Verhalten? Danach sortierst du Textstellen in die vier Felder der Karte.
   - Nr. 5: Lege jeden Baustein auf seine Stufe. Was nicht passt, kommt auf „passt nicht“. - 1 Mira war ein stilles Mädchen, das lieber zuhörte als redete. - 2 Sie trug fast immer einen grünen Pullover, - 3 dessen Ärmel weit über ihre Hände hingen. - 4 Seit Ostern lag ihre Nachbarin, Frau Aydin, im Krankenhaus, - 5 und Mira goss für sie die Beete. - 6 Jeden Morgen vor der Schule stand sie mit der Kanne im Garten. - 7 Auf einem Zettel hakte sie ab, welches Beet schon Wasser hatte. - 8 Kein einziges Mal fehlte ein Haken. - 9 Wenn Frau Aydin heimkam, sollte alles noch grün sein. - 10 Eines Morgens lagen die jungen Bohnen flach auf der Erde. - 11 Der Wind hatte in der Nacht die Stangen umgeworfen. - 12 „Ach, das wächst schon wieder“, sagte ihr Bruder Jaro. - 13 Mira schüttelte den Kopf und kniete sich ins nasse Beet. - 14 Sie richtete jede Stange auf und band die Ranken fest, - 15 bis ihre Finger klamm waren. - 16 Zweimal kippte eine Stange wieder um. - 17 Beim dritten Mal holte sie Steine und stützte sie ab. - 18 Nebenan schaute Herr Wenzel über den Zaun. - 19 In der Straße hieß es, er sei ein Brummbär. - 20 „Die Schnur ist viel zu fest“, knurrte er. - 21 Mira wurde rot und sah auf ihre Schuhe. - 22 Dann holte sie tief Luft und fragte: „Zeigen Sie es mir?“ - 23 Herr Wenzel brummte etwas, kam aber herüber. - 24 Er knotete ihr eine lockere Schlinge vor und sagte kein Wort. - 25 Am nächsten Tag legte er weiche Schnur vor Frau Aydins Tür. - 26 Am Abend malte Mira eine Karte für Frau Aydin. - 27 „Alle Bohnen stehen“, schrieb sie darunter. - 28 Dass die Stangen umgefallen waren, verschwieg sie, - 29 damit Frau Aydin sich im Bett keine Sorgen machte. - 30 Dann stellte sie den Wecker eine Viertelstunde früher. - „Auf einem Zettel hakte sie ab, welches Beet schon Wasser hatte“ (Z. 7) - Als eine Stange wieder umkippt, holt Mira Steine und stützt sie ab. - „Sie trug fast immer einen grünen Pullover“ (Z. 2) - Mira schreibt sich auf, welche Beete sie schon gegossen hat. - „Beim dritten Mal holte sie Steine und stützte sie ab“ (Z. 17) - Mira nimmt ihre Aufgabe sehr ernst. - Mira gibt nicht schnell auf. → Lösung: - „Auf einem Zettel hakte sie ab, welches Beet schon Wasser hatte“ (Z. 7) → Beleg - Als eine Stange wieder umkippt, holt Mira Steine und stützt sie ab. → Beobachtung - „Sie trug fast immer einen grünen Pullover“ (Z. 2) → passt nicht - Mira schreibt sich auf, welche Beete sie schon gegossen hat. → Beobachtung - „Beim dritten Mal holte sie Steine und stützte sie ab“ (Z. 17) → Beleg - Mira nimmt ihre Aufgabe sehr ernst. → Deutung - Mira gibt nicht schnell auf. → Deutung - Mira gibt nicht schnell auf. – Beleg: „Beim dritten Mal holte sie Steine und stützte sie ab“ (Z. 17) - Mira nimmt ihre Aufgabe sehr ernst. – Beleg: „Auf einem Zettel hakte sie ab, welches Beet schon Wasser hatte“ (Z. 7) / „Beim dritten Mal holte sie Steine und stützte sie ab“ (Z. 17)
   - Nr. 6: Lege jeden Baustein auf seine Stufe. Was nicht passt, kommt auf „passt nicht“. - 1 Mira war ein stilles Mädchen, das lieber zuhörte als redete. - 2 Sie trug fast immer einen grünen Pullover, - 3 dessen Ärmel weit über ihre Hände hingen. - 4 Seit Ostern lag ihre Nachbarin, Frau Aydin, im Krankenhaus, - 5 und Mira goss für sie die Beete. - 6 Jeden Morgen vor der Schule stand sie mit der Kanne im Garten. - 7 Auf einem Zettel hakte sie ab, welches Beet schon Wasser hatte. - 8 Kein einziges Mal fehlte ein Haken. - 9 Wenn Frau Aydin heimkam, sollte alles noch grün sein. - 10 Eines Morgens lagen die jungen Bohnen flach auf der Erde. - 11 Der Wind hatte in der Nacht die Stangen umgeworfen. - 12 „Ach, das wächst schon wieder“, sagte ihr Bruder Jaro. - 13 Mira schüttelte den Kopf und kniete sich ins nasse Beet. - 14 Sie richtete jede Stange auf und band die Ranken fest, - 15 bis ihre Finger klamm waren. - 16 Zweimal kippte eine Stange wieder um. - 17 Beim dritten Mal holte sie Steine und stützte sie ab. - 18 Nebenan schaute Herr Wenzel über den Zaun. - 19 In der Straße hieß es, er sei ein Brummbär. - 20 „Die Schnur ist viel zu fest“, knurrte er. - 21 Mira wurde rot und sah auf ihre Schuhe. - 22 Dann holte sie tief Luft und fragte: „Zeigen Sie es mir?“ - 23 Herr Wenzel brummte etwas, kam aber herüber. - 24 Er knotete ihr eine lockere Schlinge vor und sagte kein Wort. - 25 Am nächsten Tag legte er weiche Schnur vor Frau Aydins Tür. - 26 Am Abend malte Mira eine Karte für Frau Aydin. - 27 „Alle Bohnen stehen“, schrieb sie darunter. - 28 Dass die Stangen umgefallen waren, verschwieg sie, - 29 damit Frau Aydin sich im Bett keine Sorgen machte. - 30 Dann stellte sie den Wecker eine Viertelstunde früher. - „Beim dritten Mal holte sie Steine und stützte sie ab“ (Z. 17) - „Seit Ostern lag ihre Nachbarin, Frau Aydin, im Krankenhaus“ (Z. 4) - Mira schreibt Frau Aydin nichts von den umgefallenen Stangen. - „Dass die Stangen umgefallen waren, verschwieg sie, damit Frau Aydin sich im Bett keine Sorgen machte“ (Z. 28–29) - Mira ist rücksichtsvoll. - Als eine Stange wieder umkippt, holt Mira Steine und stützt sie ab. - Mira gibt nicht schnell auf. → Lösung: - „Beim dritten Mal holte sie Steine und stützte sie ab“ (Z. 17) → Beleg - „Seit Ostern lag ihre Nachbarin, Frau Aydin, im Krankenhaus“ (Z. 4) → passt nicht - Mira schreibt Frau Aydin nichts von den umgefallenen Stangen. → Beobachtung - „Dass die Stangen umgefallen waren, verschwieg sie, damit Frau Aydin sich im Bett keine Sorgen machte“ (Z. 28–29) → Beleg - Mira ist rücksichtsvoll. → Deutung - Als eine Stange wieder umkippt, holt Mira Steine und stützt sie ab. → Beobachtung - Mira gibt nicht schnell auf. → Deutung - Mira ist rücksichtsvoll. – Beleg: „Dass die Stangen umgefallen waren, verschwieg sie, damit Frau Aydin sich im Bett keine Sorgen machte“ (Z. 28–29) - Mira gibt nicht schnell auf. – Beleg: „Beim dritten Mal holte sie Steine und stützte sie ab“ (Z. 17)
 - Hier stehen die Nummern 1 bis 6 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe eigene-deutung
-
-- Aufgabe: Jetzt deine Deutung: Schreib einen Satz über Mira, etwa „Mira ist …, denn …“, mit einem Beleg und der Zeile. Der Text steht oben auf dieser Seite. Der Satz wird nicht automatisch geprüft.
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
-- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Der Satz nennt eine Deutung und erzählt nicht nur nach. Quelle: [/charakterisierung/treppe/#treppe](../../../charakterisierung/treppe/#treppe)
-  - P2 (Inhalt) Ein Zitat in Anführungszeichen mit Zeile steht dabei. Quelle: [/charakterisierung/treppe/#treppe](../../../charakterisierung/treppe/#treppe)
-  - P3 (Inhalt) Die Stelle zeigt wirklich, was du behauptest. Quelle: [/charakterisierung/treppe/#treppe](../../../charakterisierung/treppe/#treppe)
-- Musterantwort: Zum Beispiel: Mira ist zuverlässig, denn „Jeden Morgen vor der Schule stand sie mit der Kanne im Garten“ (Z. 6). Auch andere Deutungen gelten, wenn deine Stelle sie zeigt.
-- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#eigene-deutung](../?via=tutor#eigene-deutung)
-
-### Aufgabe deutung-erkennen
-
-- Aufgabe: Welcher Satz über Herrn Wenzel gehört auf die Stufe Deutung?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Herr Wenzel kommt herüber und knotet eine Schlinge. – Das steht so im Text. Es ist eine Beobachtung.
-  - ✗ „Herr Wenzel brummte etwas, kam aber herüber“ (Z. 23) – Ein Zitat mit Zeile ist ein Beleg.
-  - ✗ Herr Wenzel hat den Zaun selbst gebaut. – Dafür gibt es keine Stelle im Text. Das ist eine Vermutung ohne Grundlage.
-  - ✓ Herr Wenzel ist hilfsbereit, obwohl er brummig wirkt. – Das steht nicht da. Du schließt es aus seinem Tun.
-- Lösung: Herr Wenzel ist hilfsbereit, obwohl er brummig wirkt.
-- Erklärung: Eine Deutung nennt die Eigenschaft, die du aus dem Verhalten schließt und mit einer Stelle stützen kannst.
-- Link: [../?via=tutor#deutung-erkennen](../?via=tutor#deutung-erkennen)
 
 ### Aufgabe karte-eigenschaft
 
@@ -212,5 +199,30 @@ Verhalten? Danach sortierst du Textstellen in die vier Felder der Karte.
   - Nr. 3: Die Figurenkarte für Mira - „ihr Bruder Jaro“ - „ihre Nachbarin, Frau Aydin“ - „Mira war ein stilles Mädchen“ - „Wenn Frau Aydin heimkam, sollte alles noch grün sein.“ - „Kein einziges Mal fehlte ein Haken.“ - „dessen Ärmel weit über ihre Hände hingen“ → Lösung: - „ihr Bruder Jaro“ → Beziehungen - „ihre Nachbarin, Frau Aydin“ → Beziehungen - „Mira war ein stilles Mädchen“ → Eigenschaften - „Wenn Frau Aydin heimkam, sollte alles noch grün sein.“ → Wünsche - „Kein einziges Mal fehlte ein Haken.“ → Eigenschaften - „dessen Ärmel weit über ihre Hände hingen“ → Aussehen
   - Nr. 4: Die Figurenkarte für Mira - „Kein einziges Mal fehlte ein Haken.“ - „Sie trug fast immer einen grünen Pullover“ - „ihre Nachbarin, Frau Aydin“ - „Wenn Frau Aydin heimkam, sollte alles noch grün sein.“ - „ihr Bruder Jaro“ - „dessen Ärmel weit über ihre Hände hingen“ → Lösung: - „Kein einziges Mal fehlte ein Haken.“ → Eigenschaften - „Sie trug fast immer einen grünen Pullover“ → Aussehen - „ihre Nachbarin, Frau Aydin“ → Beziehungen - „Wenn Frau Aydin heimkam, sollte alles noch grün sein.“ → Wünsche - „ihr Bruder Jaro“ → Beziehungen - „dessen Ärmel weit über ihre Hände hingen“ → Aussehen
   - Nr. 5: Die Figurenkarte für Mira - „ihr Bruder Jaro“ - „Mira war ein stilles Mädchen“ - „dessen Ärmel weit über ihre Hände hingen“ - „Sie trug fast immer einen grünen Pullover“ - „Kein einziges Mal fehlte ein Haken.“ - „Wenn Frau Aydin heimkam, sollte alles noch grün sein.“ → Lösung: - „ihr Bruder Jaro“ → Beziehungen - „Mira war ein stilles Mädchen“ → Eigenschaften - „dessen Ärmel weit über ihre Hände hingen“ → Aussehen - „Sie trug fast immer einen grünen Pullover“ → Aussehen - „Kein einziges Mal fehlte ein Haken.“ → Eigenschaften - „Wenn Frau Aydin heimkam, sollte alles noch grün sein.“ → Wünsche
-  - Nr. 6: Die Figurenkarte für Mira - „Mira war ein stilles Mädchen“ - „ihre Nachbarin, Frau Aydin“ - „Wenn Frau Aydin heimkam, sollte alles noch grün sein.“ - „dessen Ärmel weit über ihre Hände hingen“ - „ihr Bruder Jaro“ - „Kein einziges Mal fehlte ein Haken.“ → Lösung: - „Mira war ein stilles Mädchen“ → Eigenschaften - „ihre Nachbarin, Frau Aydin“ → Beziehungen - „Wenn Frau Aydin heimkam, sollte alles noch grün sein.“ → Wünsche - „dessen Ärmel weit über ihre Hände hingen“ → Aussehen - „ihr Bruder Jaro“ → Beziehungen - „Kein einziges Mal fehlte ein Haken.“ → Eigenschaften
-- Hier stehen die Nummern 1 bis 6 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 5 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe deutung-erkennen
+
+- Aufgabe: Welcher Satz über Miras Bruder Jaro gehört auf die Stufe Deutung?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Jaro sagt, das wachse schon wieder. – Das steht so im Text. Es ist eine Beobachtung.
+  - ✗ „Ach, das wächst schon wieder“ (Z. 12) – Ein Zitat mit Zeile ist ein Beleg.
+  - ✗ Jaro hat die Stangen selbst umgeworfen. – Dafür gibt es keine Stelle. Im Text war es der Wind.
+  - ✓ Jaro nimmt die Sache leichter als Mira. – Das steht nicht da. Du schließt es aus dem, was er sagt.
+- Lösung: Jaro nimmt die Sache leichter als Mira.
+- Erklärung: Eine Deutung sagt, was eine Stelle über die Figur bedeutet.
+- Link: [../?via=tutor#deutung-erkennen](../?via=tutor#deutung-erkennen)
+
+### Aufgabe eigene-deutung
+
+- Aufgabe: Beim Abendessen sagt Jaro (ausgedacht): „Der Wenzel ist doch nur ein Brummbär. Dem ist völlig egal, was mit den Bohnen passiert.“ Antworte ihm in drei bis vier Sätzen. Die Geschichte steht darüber.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich sage, was Herr Wenzel tut: Er kommt herüber, knotet Mira eine Schlinge vor oder legt Schnur vor die Tür. Quelle: [/charakterisierung/treppe/#prinzip](../../../charakterisierung/treppe/#prinzip)
+  - P2 (Inhalt) Ich belege das mit Zitat und Zeile, etwa „kam aber herüber“ (Z. 23) oder „legte er weiche Schnur vor Frau Aydins Tür“ (Z. 25). Quelle: [/charakterisierung/treppe/#prinzip](../../../charakterisierung/treppe/#prinzip)
+  - P3 (Inhalt) Ich deute es: Er hilft, also ist ihm die Sache nicht egal. Quelle: [/charakterisierung/treppe/#prinzip](../../../charakterisierung/treppe/#prinzip)
+  - P4 (Inhalt) Ich sage, was an Jaros Satz stimmt: Herr Wenzel brummt und knurrt. Das zeigt aber nur, wie er redet. Quelle: [/charakterisierung/treppe/#prinzip](../../../charakterisierung/treppe/#prinzip)
+- Musterantwort: Ganz egal ist es ihm nicht, Jaro. Er knurrt zwar („Die Schnur ist viel zu fest“, Z. 20), aber als Mira fragt, „kam“ er „herüber“ (Z. 23) und knotet ihr eine Schlinge vor. Am nächsten Tag „legte er weiche Schnur vor Frau Aydins Tür“ (Z. 25). Er redet brummig, hilft aber.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#eigene-deutung](../?via=tutor#eigene-deutung)

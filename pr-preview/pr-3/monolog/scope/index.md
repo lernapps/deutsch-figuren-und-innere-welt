@@ -15,9 +15,9 @@ Die Merkmale im Einzelnen und das Schreiben folgen auf den nächsten Seiten.
 
 ## Die Merkmale
 
-Merkmale des inneren Monologs: Ich-Form, Präsens für das, was gerade geschieht (Rückblicke dürfen in der
-Vergangenheit stehen), kein Redebegleitsatz, sprunghafte Gedanken mit Fragen an sich selbst, Ausrufen und
-abgebrochenen Sätzen. Nicht hier: Erzähler und Erzählperspektive als Mittel.
+Zum inneren Monolog gehören Ich-Form, Präsens für das, was gerade geschieht (Rückblicke dürfen in der Vergangenheit
+stehen), kein Redebegleitsatz und Gedanken und Gefühle statt einer Aufzählung von Handlungen. Sprunghafte Gedanken,
+Fragen, Ausrufe und abgebrochene Sätze sind typisch, aber nicht Pflicht. Nicht hier: Erzähler und Erzählperspektive.
 
 ## Die Rückseite der Karte
 
@@ -27,9 +27,9 @@ die Figur an dieser Stelle weiß. Geübt wird an der Geschichte „Das Skizzenhe
 
 ## Deinen Monolog schreiben
 
-Zur Leerstelle in „Das Skizzenheft“ schreiben die Lernenden Jules inneren Monolog. Checkliste: Ich-Form; Präsens;
-jeder Gedanke passt zu dem, was Jule weiß und fühlt; kein Redebegleitsatz. Fragen, Ausrufe und abgebrochene Sätze
-machen ihn sprunghaft. Verschiedene Deutungen von Jules Gefühlen sind möglich, wenn sie zum Text passen.
+Zur Leerstelle in „Das Skizzenheft“ üben die Lernenden an Jule und schreiben dann Kemals inneren Monolog in dem
+Augenblick, in dem er Jule mit dem offenen Heft sieht. Er weiß, was er gezeichnet hat, aber nicht, was Jule davon hält.
+Checkliste: Ich-Form, Präsens, kein Redebegleitsatz, nur, was die Figur wissen oder vermuten kann.
 
 ## Gehört nicht dazu
 

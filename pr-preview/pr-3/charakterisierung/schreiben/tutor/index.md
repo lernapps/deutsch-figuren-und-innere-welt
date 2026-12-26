@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=fehler-zuordnen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=nett-fund`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/charakterisierung/schreiben/?via=tutor#fehler-zuordnen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/charakterisierung/schreiben/?via=tutor#nett-fund`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -43,18 +43,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Fehler in einer Charakterisierung finden und eine eigene schreiben.
 
-### Die Checkliste
+Du kennst den Bauplan. Bevor jemand anderes deinen Text liest, liest du ihn selbst noch einmal. Beim Schreiben merkt
+man nämlich oft nicht, was fehlt.
 
-Ich kann eine Charakterisierung prüfen, verbessern und selbst schreiben.
+### Was fehlt?
 
-Lies deinen Text mit vier Fragen:
+In einem Entwurf über eine Figur (ausgedacht) steht: *Lotta ist sehr mutig.*
 
-- Nennt die Einleitung **Titel, Autorin oder Autor und Figur**?
-- Hat **jede Eigenschaft** einen **Beleg mit Zeile**?
-- Steht alles im **Präsens** (auch wenn die Geschichte in der Vergangenheit erzählt ist)?
-- Trennt der Schluss **deine Einschätzung** vom Text?
+- Aufgabe `nett-fund` (unten)
 
-### Fehler finden und selbst schreiben
+### Vier Fragen an deinen Text
+
+Solche Lücken findest du, wenn du deinen Entwurf mit Fragen liest, die der Leser stellen würde. Weiß er, **um wen
+und welchen Text** es geht? Kann er **jede Eigenschaft** an einem **Beleg mit Zeile** prüfen? Bleibst du im
+**Präsens**, auch wenn die Geschichte in der Vergangenheit erzählt ist? Und merkt er, wo **deine Meinung**
+anfängt?
+
+**Merke: Lies deinen Text mit den Fragen eines Lesers, der die Geschichte nicht kennt.**
+
+### Fehler finden
 
 Interaktiv: Mira war ein stilles Mädchen, das lieber zuhörte als redete. Sie trug fast immer einen grünen Pullover, dessen Ärmel weit über ihre Hände hingen. Seit Ostern lag ihre Nachbarin, Frau Aydin, im Krankenhaus, und Mira goss für sie die Beete. Jeden Morgen vor der Schule stand sie mit der Kanne im Garten. Auf einem Zettel hakte sie ab, welches Beet schon Wasser hatte. Kein einziges Mal fehlte ein Haken. Wenn Frau Aydin heimkam, sollte alles noch grün sein. Eines Morgens lagen die jungen Bohnen flach auf der Erde. Der Wind hatte in der Nacht die Stangen umgeworfen. „Ach, das wächst schon wieder“, sagte ihr Bruder Jaro. Mira schüttelte den Kopf und kniete sich ins nasse Beet. Sie richtete jede Stange auf und band die Ranken fest, bis ihre Finger klamm waren. Zweimal kippte eine Stange wieder um. Beim dritten Mal holte sie Steine und stützte sie ab. Nebenan schaute Herr Wenzel über den Zaun. In der Straße hieß es, er sei ein Brummbär. „Die Schnur ist viel zu fest“, knurrte er. Mira wurde rot und sah auf ihre Schuhe. Dann holte sie tief Luft und fragte: „Zeigen Sie es mir?“ Herr Wenzel brummte etwas, kam aber herüber. Er knotete ihr eine lockere Schlinge vor und sagte kein Wort. Am nächsten Tag legte er weiche Schnur vor Frau Aydins Tür. Am Abend malte Mira eine Karte für Frau Aydin. „Alle Bohnen stehen“, schrieb sie darunter. Dass die Stangen umgefallen waren, verschwieg sie, damit Frau Aydin sich im Bett keine Sorgen machte. Dann stellte sie den Wecker eine Viertelstunde früher.
 
@@ -76,14 +83,26 @@ charakterisiert. Die Sätze sind nummeriert.
 
 - Aufgabe `schluss-verbessern` (unten)
 
-Figurenkarte zu Mira, falls du deine nicht mehr hast:
-- Feld | Stellen
-- Aussehen | grüner Pullover, lange Ärmel (Z. 2–3)
-- Eigenschaften | still (Z. 1); Haken auf dem Zettel (Z. 7–8); Steine (Z. 17); fragt trotz Rotwerden (Z. 21–22)
-- Wünsche | Alles soll noch grün sein (Z. 9)
-- Beziehungen | Frau Aydin (Z. 4–5), Bruder Jaro (Z. 12), Herr Wenzel (Z. 22–24)
+### Ist Lennart nur ein Angeber?
 
-- Aufgabe `mira-charakterisieren` (unten)
+Jetzt eine Figur, die du noch nicht kennst. Lies die Geschichte, bevor du schreibst.
+
+Interaktiv: Lennart redete gern über sein neues Rad. „Achtzehn Gänge“, sagte er jedem, der es wissen wollte, und auch jedem, der es nicht wissen wollte. In der Klasse nannten ihn alle nur den Angeber. Am Montag stand Pauline ratlos am Fahrradständer. Die Kette ihres alten Rades hing lose herunter, und der Bus zum Training war schon weg. „Ist doch nur eine Kette“, rief Lennart im Vorbeigehen. Er lachte und schob sein Rad weiter. Am nächsten Morgen kam er vor allen anderen. Er kniete sich neben Paulines Rad, legte die Kette auf die Zähne und drehte langsam am Pedal. Seine neue Jacke wurde dabei ganz schwarz. Als er Schritte hörte, stand er schnell auf und wischte sich die Finger an der Hose ab. „Hast du das gemacht?“, fragte Pauline. „Ich? Ich habe genug mit meinem eigenen Rad zu tun“, sagte er. In der Pause erzählte er wieder von seinen achtzehn Gängen. Pauline hörte zu und sagte nichts, aber sie schaute auf seine schwarzen Finger.
+
+- Aufgabe `lennart-charakterisieren` (unten)
+
+### Aufgabe nett-fund
+
+- Aufgabe: Die Figurenkarte zeigt, dass sie in der Geschichte vom Fünfmeterbrett springt. Was vermisst ein Leser am meisten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Eine Stelle, die zeigt, warum man Lotta mutig nennen kann. – Ohne Stelle und Zeile muss der Leser dir einfach glauben.
+  - ✗ Ein stärkeres Wort als „mutig“. – Ein lauteres Wort begründet nichts.
+  - ✗ Die Haarfarbe von Lotta. – Das gehört zum Äußeren, belegt aber den Mut nicht.
+  - ✗ Ein Ausrufezeichen. – Das macht den Satz lauter, nicht richtiger.
+- Lösung: Eine Stelle, die zeigt, warum man Lotta mutig nennen kann.
+- Erklärung: Jede Eigenschaft braucht eine Stelle mit Zeile.
+- Link: [../?via=tutor#nett-fund](../?via=tutor#nett-fund)
 
 ### Aufgabe fehler-zuordnen
 
@@ -132,16 +151,15 @@ Figurenkarte zu Mira, falls du deine nicht mehr hast:
 - Erklärung: Im Schluss steht deine begründete Einschätzung, als deine erkennbar.
 - Link: [../?via=tutor#schluss-verbessern](../?via=tutor#schluss-verbessern)
 
-### Aufgabe mira-charakterisieren
+### Aufgabe lennart-charakterisieren
 
-- Aufgabe: Schreibe eine Charakterisierung von **Mira** aus der Erzählung „Die Bohnenstangen“. Die Geschichte wurde für diese App geschrieben: Schreib das an die Stelle von Autorin oder Autor. Nutze deine Figurenkarte als Plan. Der Text steht oben auf dieser Seite.
+- Aufgabe: In eurem Lesekreis schreibt Nika (ausgedacht): „Lennart ist ein Angeber. Mehr gibt es über ihn nicht zu sagen.“ Schreib für den Lesekreis eine Charakterisierung von Lennart, die prüft, ob das stimmt. Die Geschichte wurde für diese App geschrieben. Plane zuerst: Was spricht für Nika, was dagegen? Schreib acht bis zwölf Sätze im Präsens. Nenne in der Einleitung Titel, Herkunft und Figur. Über sein Aussehen sagt der Text fast nichts, das darfst du weglassen.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Die Einleitung nennt Titel, Autorin oder Autor und die Figur. Quelle: [/charakterisierung/aufbau/#bauplan](../../../charakterisierung/aufbau/#bauplan)
-  - P2 (Inhalt) Jede Eigenschaft hat einen Beleg mit Zeile. Quelle: [/charakterisierung/treppe/#prinzip](../../../charakterisierung/treppe/#prinzip)
-  - P3 (Inhalt) Auch das Äußere und die Beziehungen kommen vor. Quelle: [/charakterisierung/aufbau/#bauplan](../../../charakterisierung/aufbau/#bauplan)
-  - P4 (Form) Der Text steht im Präsens.
-  - P5 (Inhalt) Der Schluss trennt deine eigene Einschätzung vom Text. Quelle: [/charakterisierung/aufbau/#bauplan](../../../charakterisierung/aufbau/#bauplan)
-- Musterantwort: In der Erzählung „Die Bohnenstangen“, die für diese App geschrieben wurde, lernt man das Mädchen Mira kennen. Mira trägt fast immer einen grünen Pullover, dessen Ärmel über ihre Hände hängen (vgl. Z. 2–3). Sie ist still, denn sie ist ein Mädchen, „das lieber zuhörte als redete“ (Z. 1). Außerdem ist sie gewissenhaft: „Kein einziges Mal fehlte ein Haken“ (Z. 8). Sie ist hartnäckig, denn als die Stange zum dritten Mal kippt, holt sie Steine (vgl. Z. 17). Trotz ihrer Scheu ist sie mutig: Sie holt tief Luft und fragt Herrn Wenzel um Hilfe (vgl. Z. 22). Mira hat ein gutes Verhältnis zu ihrer Nachbarin Frau Aydin, für die sie die Beete gießt (vgl. Z. 4–5). Ihr Bruder Jaro nimmt die Sache leichter als sie (vgl. Z. 12). Den Nachbarn Herrn Wenzel traut sie sich um Hilfe zu bitten, und er hilft ihr (vgl. Z. 22–24). Ich finde Mira besonders rücksichtsvoll, weil sie Frau Aydin die umgefallenen Stangen verschweigt, damit sie sich keine Sorgen macht (vgl. Z. 28–29).
+  - P1 (Inhalt) Ich sage mit Stelle, warum er als Angeber gilt: Er redet ständig von seinem Rad, und die Klasse nennt ihn so. Quelle: [/charakterisierung/direkt-indirekt/#einstieg](../../../charakterisierung/direkt-indirekt/#einstieg)
+  - P2 (Inhalt) Ich zeige mit Zeile, dass er früh kommt und Paulines Kette auflegt, und schließe daraus eine Eigenschaft wie hilfsbereit. Quelle: [/charakterisierung/treppe/#prinzip](../../../charakterisierung/treppe/#prinzip)
+  - P3 (Inhalt) Ich erkläre, dass sein „genug mit meinem eigenen Rad zu tun“ nicht zu den schwarzen Fingern passt: Er will seine Hilfe verbergen. Quelle: [/charakterisierung/direkt-indirekt/#einstieg](../../../charakterisierung/direkt-indirekt/#einstieg)
+  - P4 (Inhalt) Am Ende sage ich als meine Meinung, was ich von Nikas Satz halte, und begründe sie. Quelle: [/charakterisierung/aufbau/#bauplan](../../../charakterisierung/aufbau/#bauplan)
+- Musterantwort: In der Erzählung „Die Fahrradkette“, die für diese App geschrieben wurde, lernt man Lennart kennen. Er redet gern über sein neues Rad und nennt jedem die „Achtzehn Gänge“ (Z. 2). Deshalb nennt ihn die Klasse einen Angeber (vgl. Z. 4). Er lacht auch über Paulines Kette (vgl. Z. 8–9). Doch am nächsten Morgen kommt er vor allen anderen (vgl. Z. 10) und legt „die Kette auf die Zähne“ (Z. 12). Dabei wird seine neue Jacke schwarz (vgl. Z. 13). Er ist hilfsbereit und nimmt dafür sogar Schmutz in Kauf. Zugeben will er es nicht: Er sagt: „Ich habe genug mit meinem eigenen Rad zu tun“ (Z. 17), obwohl seine Finger noch schwarz sind (vgl. Z. 20). Offenbar soll niemand sehen, dass er geholfen hat. Ich finde, dass Nika zu schnell urteilt, weil Lennart heimlich hilft und dafür sogar seine Jacke schmutzig macht. Er prahlt, ist aber mehr als ein Angeber.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
-- Link: [../?via=tutor#mira-charakterisieren](../?via=tutor#mira-charakterisieren)
+- Link: [../?via=tutor#lennart-charakterisieren](../?via=tutor#lennart-charakterisieren)
