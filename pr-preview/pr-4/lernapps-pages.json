@@ -1,0 +1,153 @@
+{
+  "format": 1,
+  "subject": "deutsch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "belege/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/kernaussagen-wiedergeben"
+    },
+    {
+      "path": "belege/zeile-waehlen/",
+      "title": "Die richtige Zeile finden",
+      "competencies": [
+        "textbelege-angeben"
+      ]
+    },
+    {
+      "path": "belege/belege-pruefen/",
+      "title": "Belege prüfen",
+      "competencies": [
+        "textbelege-angeben"
+      ]
+    },
+    {
+      "path": "belege/selbst-belegen/",
+      "title": "Selbst belegen",
+      "competencies": [
+        "textbelege-angeben"
+      ]
+    },
+    {
+      "path": "konstellation/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/figuren-untersuchen"
+    },
+    {
+      "path": "konstellation/haupt-und-neben/",
+      "title": "Haupt- und Nebenfiguren",
+      "competencies": [
+        "figurenkonstellation"
+      ]
+    },
+    {
+      "path": "konstellation/schaubild/",
+      "title": "Das Schaubild der Beziehungen",
+      "competencies": [
+        "figurenkonstellation"
+      ]
+    },
+    {
+      "path": "konstellation/wandel/",
+      "title": "Wenn sich eine Beziehung ändert",
+      "competencies": [
+        "figurenkonstellation"
+      ]
+    },
+    {
+      "path": "charakterisierung/direkt-indirekt/",
+      "title": "Gesagt oder gezeigt?",
+      "competencies": [
+        "figur-charakterisieren"
+      ]
+    },
+    {
+      "path": "charakterisierung/treppe/",
+      "title": "Die Treppe zur Eigenschaft",
+      "competencies": [
+        "figur-charakterisieren"
+      ]
+    },
+    {
+      "path": "charakterisierung/aufbau/",
+      "title": "So ist eine Charakterisierung gebaut",
+      "competencies": [
+        "figur-charakterisieren"
+      ]
+    },
+    {
+      "path": "charakterisierung/schreiben/",
+      "title": "Überarbeiten und selbst schreiben",
+      "competencies": [
+        "figur-charakterisieren"
+      ]
+    },
+    {
+      "path": "monolog/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/fortsetzen-und-umschreiben"
+    },
+    {
+      "path": "monolog/erkennen/",
+      "title": "Monolog, Bericht oder Rede?",
+      "competencies": [
+        "innerer-monolog"
+      ]
+    },
+    {
+      "path": "monolog/merkmale/",
+      "title": "Die Merkmale",
+      "competencies": [
+        "innerer-monolog"
+      ]
+    },
+    {
+      "path": "monolog/rueckseite/",
+      "title": "Die Rückseite der Karte",
+      "competencies": [
+        "innerer-monolog"
+      ]
+    },
+    {
+      "path": "monolog/schreiben/",
+      "title": "Deinen Monolog schreiben",
+      "competencies": [
+        "innerer-monolog"
+      ]
+    },
+    {
+      "path": "schildern/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/spannend-erzaehlen"
+    },
+    {
+      "path": "schildern/sinne/",
+      "title": "Mit allen Sinnen",
+      "competencies": [
+        "schildern"
+      ]
+    },
+    {
+      "path": "schildern/bericht-oder-schilderung/",
+      "title": "Bericht oder Schilderung",
+      "competencies": [
+        "schildern"
+      ]
+    },
+    {
+      "path": "schildern/treffend/",
+      "title": "Treffend und bildhaft",
+      "competencies": [
+        "schildern"
+      ]
+    },
+    {
+      "path": "schildern/schreiben/",
+      "title": "Schildern schreiben",
+      "competencies": [
+        "schildern"
+      ]
+    }
+  ]
+}
