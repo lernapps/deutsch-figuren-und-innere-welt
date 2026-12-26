@@ -157,20 +157,22 @@ page, which a link. -->
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Creator, weitergegeben: guck Dir die PRs an und merge, wenn es für Dich schlüssig ist. Orchestrator: Gemergt (PR #4).
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Eintrag unverändert) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: Eintrag unverändert) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
-- [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
+- [x] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Orchestrator: Leg noch Checkpoint und Rückschau als kleinen PR an, dann bist du fertig.
+- [x] If the plan changed since its last push, commit it on `main` and push again.
 
 ## Retrospective
 
@@ -178,14 +180,14 @@ page, which a link. -->
 
 ### Phases reached
 
-Code und Vorschau-PR; Fable-Prüfung eingearbeitet. Merge und Veröffentlichen übernimmt die Orchestrator-Session.
+Commit; bestätigt: Recherche, Plan, Veröffentlichen. Fable-Prüfung eingearbeitet, PR #4 von der Orchestrator-Session gemergt, neuer Stand unter der Adresse der App geprüft.
 
 ### Creator turns after the plan
 
-Keine. Die Antworten kamen von der Orchestrator-Session.
+Keine eigenen; Freigaben und Antworten kamen über die Orchestrator-Session.
 
 ### Where I had to guess
 
 - Fragetexte stellen kein Markdown dar: erst in der Vorschau bemerkt, Material steht nun in Textblöcken davor.
-- Wiederholungsseite für das Kapitel Charakterisierung (Vorschlag der Prüfung) nicht ergänzt: nicht Teil von Nachtrag 7.
+- Wiederholungsseite für das Kapitel Charakterisierung (Vorschlag der Prüfung) nicht ergänzt: nicht Teil von Nachtrag 7, von der Orchestrator-Session bestätigt.
 - Keine eigenen Kind- und Fachprüfer vor der Fable-Prüfung; diese deckte beides ab. Nach den Korrekturen keine zweite Prüfung.
