@@ -6,20 +6,53 @@ scope: |
   Die fünf Sinne sehen, hören, riechen, schmecken, fühlen. Ein Sinneseindruck ist etwas, das man mit einem dieser Sinne
   wahrnimmt. Das Wort, das den Sinn trägt, zeigt, womit man wahrnimmt. Manche Wendungen sprechen zwei Sinne an.
 blocks:
+  - type: text
+    text: |
+      Im Monolog hast du gezeigt, was in einer Figur vorgeht. Manchmal willst du aber, dass jemand einen Ort miterlebt, an dem
+      er nicht war, etwa wie es im Zeltlager am Abend ist. „Es war schön“ reicht dafür nicht.
+  - type: section
+    id: fund
+    title: Zwei Bahnsteige
+    blocks:
+      - type: text
+        text: |
+          Zwei Texte über denselben Bahnsteig (ausgedacht):
+
+          A: *Am Bahnsteig steht ein roter Zug. Daneben stehen Leute.*
+
+          B: *Die Bremsen kreischen. Es duftet nach Brezeln, und der eisige Wind fährt mir unter die Jacke.*
+      - type: single-choice
+        id: zwei-bahnsteige
+        text: "Was macht B anders als A?"
+        options:
+          - text: B hat mehr Wörter.
+            correct: false
+            info: Länger allein hilft nicht. Auch eine lange Liste von Dingen lässt dich nur zusehen.
+          - text: In B gibt es etwas zu hören, zu riechen und auf der Haut zu spüren.
+            correct: true
+            info: A lässt dich nur sehen, B nimmt dich mit allen Sinnen mit.
+          - text: B nennt, wann der Zug fährt.
+            correct: false
+            info: Eine Zeit steht in keinem der beiden Texte.
+          - text: B sagt, dass es schön ist.
+            correct: false
+            info: Ein Urteil steht in B gar nicht.
+        explanation: Wer mehr Sinne anspricht, lässt andere mehr miterleben.
   - type: section
     id: einstieg
     title: Womit nimmst du das wahr?
     blocks:
-      - type: text
-        text: |
-          Ich kann eine Situation oder Stimmung mit Sinneseindrücken anschaulich schildern.
-
-          Dafür sammelst du zuerst, was man an einem Ort wahrnimmt. Dafür gibt es fünf Sinne.
-      - type: text
-        text: Ein Bericht sagt, was geschah. Eine **Schilderung** lässt miterleben, wie es war, und spricht dabei die Sinne an.
       - type: definition
         term: Sinneseindruck
         explanation: Etwas, das du siehst, hörst, riechst, schmeckst oder fühlst.
+      - type: text
+        text: |
+          Wer B liest, steht fast selbst am Bahnsteig, weil er nicht nur sieht. Deshalb sammelst du vor dem Schildern, was man
+          mit den fünf Sinnen wahrnimmt. Welcher Sinn gemeint ist, verrät das **Wort, das ihn trägt**: Nicht das Brot
+          entscheidet, sondern ob es „braun“ ist oder „duftet“. Manche Wendungen sprechen zwei Sinne an, etwa „die bunte
+          Trillerpfeife schrillt“.
+
+          **Merke: Frag bei jedem Eindruck, womit du ihn wahrnimmst.**
       - type: table
         caption: Die fünf Sinne und je ein Beispiel
         header: [Sinn, Womit, Beispiel]
@@ -29,29 +62,9 @@ blocks:
           - [riechen, Nase, "es **duftet** nach Brezeln"]
           - [schmecken, Zunge, "der Kaugummi ist **minzig**"]
           - [fühlen, Haut, "der Griff ist **eisig**"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Suche das **Wort, das den Sinn trägt**, und frag: **Womit nehme ich das wahr?** Nicht das Ding entscheidet. Ein Brot kannst du sehen, riechen oder schmecken: „das **braune** Brot“, „das Brot **duftet**“.
-
-              Manche Wendungen sprechen **zwei Sinne** an: „Die **bunte** Trillerpfeife **schrillt**“ (sehen und hören).
-  - type: section
-    id: beispiel
-    title: Am Bahnsteig
-    blocks:
-      - type: example
-        title: Nur gesehen oder mit vielen Sinnen
-        blocks:
-          - type: text
-            text: |
-              **Mit vielen Sinnen:** Die Bremsen kreischen. Es duftet nach Brezeln, und der eisige Wind fährt mir unter die Jacke.
-
-              **Typischer Fehler:** Am Bahnsteig steht ein Zug. Er ist rot. Daneben stehen Leute. Hier gibt es nur etwas zu **sehen**. Wer das liest, hört und spürt nichts.
   - type: section
     id: uebung
-    title: Übung
+    title: Jetzt ordnest du
     blocks:
       - type: single-choice
         id: traegerwort
@@ -155,6 +168,7 @@ blocks:
           - { left: Aus der Mensa weht Zwiebeldunst herüber., right: riechen }
           - { left: Mein Apfel ist herrlich säuerlich., right: schmecken }
           - { left: Die Bank brennt an meinen Beinen., right: fühlen }
+          - { left: Die Pause dauert zwanzig Minuten., right: kein Sinneseindruck }
         explanation: "„Flimmert“ sieht man, „knallt“ hört man, „Dunst“ riecht man, „säuerlich“ schmeckt man, „brennt an den Beinen“ fühlt man."
       - type: single-choice
         id: sinn-fehlt

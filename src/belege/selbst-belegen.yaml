@@ -5,20 +5,19 @@ competencies: [textbelege-angeben]
 scope: |
   Die eigene Aussage, dazu ein wörtliches Zitat in Anführungszeichen und die Zeile in Klammern.
 blocks:
+  - type: text
+    text: |
+      Du kannst Stellen suchen und prüfen. In einer Klassenarbeit oder wenn du jemandem widersprichst, musst du den Beleg
+      aber selbst aufschreiben, und zwar so, dass niemand raten muss, was du meinst.
   - type: section
-    id: einstieg
-    title: So schreibst du einen Beleg
+    id: fund
+    title: Welcher Satz lässt sich nachprüfen?
     blocks:
-      - type: text
-        text: |
-          Ich kann eine eigene Aussage mit Zitat und Zeilenangabe aufschreiben.
-
-          Ein Beleg im Satz hat drei Teile: deine **Aussage**, das **Zitat** in Anführungszeichen und die **Zeile** in Klammern. Zum Beispiel: Nele bereitet den Auftritt mit vor, denn neben Tim „ordnete Nele die Kostüme“ (Z. 3).
-
-          Das Zitat schreibst du genau so ab, wie es im Text steht. Hier übst du das Zitat. Später darfst du eine Stelle auch mit eigenen Worten wiedergeben, dann schreibst du (vgl. Z. …).
       - type: single-choice
         id: schreibweise
-        text: Welcher Satz belegt richtig?
+        text: |
+          Vier Kinder wollen dasselbe über Tim aus „Vor dem Auftritt“ sagen. Bei welchem Satz findest du die Stelle sofort
+          und siehst, welche Wörter aus der Geschichte stammen?
         options:
           - text: Tim ist unruhig, denn er knetet seine Mütze (Z. 2).
             correct: false
@@ -34,8 +33,20 @@ blocks:
             info: Die Zeilenangabe fehlt. So findet niemand die Stelle.
         explanation: Zitat in Anführungszeichen, unverändert, dahinter die Zeile. Der Satzpunkt steht nach der Klammer.
   - type: section
+    id: einstieg
+    title: Aussage, Zitat, Zeile
+    blocks:
+      - type: text
+        text: |
+          Der richtige Satz hat drei Teile: deine **Aussage** („Tim ist unruhig“), das **Zitat** in Anführungszeichen und die
+          **Zeile** in Klammern. Die Anführungszeichen sagen: Genau so steht es da. Deshalb änderst du im Zitat kein Wort,
+          auch nicht, wenn dir ein anderes besser gefällt. Gibst du eine Stelle mit eigenen Worten wieder, lässt du sie
+          weg und schreibst (vgl. Z. …). Der Satzpunkt steht nach der Klammer.
+
+          **Merke: In Anführungszeichen steht nur, was genau so im Text steht.**
+  - type: section
     id: schreiben
-    title: Text und dein Beleg
+    title: Deine Antwort an Mika
     blocks:
       - type: vue-component
         id: lesetext
@@ -51,15 +62,18 @@ blocks:
         nojs: { file: vor-dem-auftritt }
       - type: open-task
         id: eigener-beleg
-        task: Wie geht es Tim am Ende? Schreib eine Aussage darüber und belege sie mit einem Zitat aus den Zeilen 15 bis 19. Ein Satz oder zwei.
+        task: |
+          Nach der Aufführung schreibt Mika in den Chat der Theatergruppe (ausgedacht): „Nele war total genervt von Tim. Die
+          wollte nur, dass er endlich aufhört zu jammern.“ Du hast die Geschichte gelesen und siehst das anders. Antworte
+          Mika in drei bis vier Sätzen und zeig an zwei Stellen, warum.
         points:
-          - text: Die Aussage sagt etwas über Tim, das die Stelle zeigt.
+          - text: Ich sage, dass nirgends steht, Nele sei genervt oder wolle, dass Tim aufhört.
             source: /belege/zeile-waehlen/#einstieg
-          - text: Das Zitat steht genau so im Text und in Anführungszeichen.
-            source: /belege/selbst-belegen/#einstieg
-          - text: Die Zeilenangabe stimmt und steht in Klammern hinter dem Zitat.
-            source: /belege/zeile-waehlen/#beispiel
-          - text: Ein ganzer Satz mit Begründung (denn …, weil …, das sieht man daran, dass …).
+          - text: "Ich nenne zwei Dinge, die Nele für Tim tut, zum Beispiel die Hand auf der Schulter, „Du kannst das doch“ oder den Zettel mit seinem ersten Satz."
+            source: /belege/belege-pruefen/#einstieg
+          - text: "Ich sage dazu, was diese Stellen zeigen: Nele will Tim helfen und ihm Mut machen."
+            source: /belege/belege-pruefen/#einstieg
+          - text: Meine Zitate stehen genau so im Text, in Anführungszeichen und mit Zeile in Klammern.
             kind: form
         solution: |
-          Zum Beispiel: Tim nimmt sich zusammen, denn er „atmete dreimal tief ein“ (Z. 18). Oder: Tim traut sich nun, denn „Dann trat er als Erster auf die Bühne“ (Z. 19).
+          Das stimmt nicht, Mika. Nirgends steht, dass Nele genervt ist. Sie will ihm helfen: Als er stockt, legt sie ihm „die Hand auf die Schulter“ (Z. 10) und sagt: „Du kannst das doch“ (Z. 11). Außerdem zieht sie einen Zettel hervor, auf dem „sein erster Satz“ steht (Z. 14). Sie macht ihm also Mut.

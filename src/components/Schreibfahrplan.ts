@@ -5,7 +5,7 @@
 //
 // Die Logik von Schreibfahrplan.vue (Modus zuordnen): ein Schreibauftrag und drei bis sechs Karten aus dem Vorrat
 // seiner Schreibform. Antwort: je Karte die Station 1 bis 4. Richtig, wenn jede Karte an einer ihrer Stationen liegt.
-// Die Anzeige ohne Übung (Modus anzeigen der Beschreibung) ist SchreibfahrplanAnzeige.vue.
+// Die Anzeige ohne Übung (Modus anzeigen der Beschreibung) nutzt diese App nicht.
 
 import { fuellen, mischen, zufall } from "./Zufall.ts";
 

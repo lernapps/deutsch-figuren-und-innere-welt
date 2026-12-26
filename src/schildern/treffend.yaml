@@ -7,55 +7,46 @@ scope: |
   wahrnehmen (Ersatzprobe). Ein Vergleich mit „wie“ nimmt etwas, das man kennt, das diese Eigenschaft hat und zur
   Stimmung passt.
 blocks:
+  - type: text
+    text: |
+      Deine Sätze sprechen jetzt die Sinne an. Aber „macht Geräusche“ und „zwitschert“ sprechen beide das Ohr an, und nur
+      eines der beiden zeigt dir einen Vogel. Wer deine Schilderung liest, soll genau dieses Bild sehen.
+  - type: section
+    id: fund
+    title: Welcher Hund ist das?
+    blocks:
+      - type: single-choice
+        id: hund-fund
+        text: Ein nasser Hund kommt ins Haus. Welcher Satz zeigt dir am meisten, wie er das tut?
+        options:
+          - text: Der Hund kommt rein und macht etwas mit seinem Fell.
+            correct: false
+            info: „Kommt rein“ und „macht etwas“ passen fast immer. Du siehst nicht, wie.
+          - text: Der Hund tappt herein und schüttelt sein triefendes Fell.
+            correct: true
+            info: „Tappt“, „schüttelt“ und „triefend“ zeigen Schritte, Bewegung und Nässe.
+          - text: Der nasse Hund läuft ins Haus und ist sehr nass.
+            correct: false
+            info: „Sehr“ macht lauter, aber du siehst nicht mehr.
+          - text: Der schöne Hund kommt langsam durch die Tür ins Haus.
+            correct: false
+            info: „Schön“ ist ein Urteil und zeigt nichts.
+        explanation: Genaue Wörter zeigen, wie etwas ist, nicht nur, dass es so ist.
   - type: section
     id: einstieg
-    title: Blass oder treffend?
+    title: Blass oder treffend
     blocks:
       - type: text
         text: |
-          Ich kann blasse Wörter durch treffende ersetzen und einen Vergleich einbauen.
+          Wörter wie **gehen**, **machen**, **schön** oder **gut** passen fast überall, darum zeigen sie wenig. Ob ein neues Wort
+          wirklich besser ist, prüfst du mit der **Ersatzprobe**: Setz es in den Satz ein und frag erstens, ob es zu dem
+          **passt**, was passiert, und zweitens, ob du jetzt **mehr** siehst, hörst oder spürst. „Der erschöpfte Hund tänzelt
+          herein“ klingt schick, fällt aber schon bei der ersten Frage durch.
 
-          Wörter wie **gehen**, **machen**, **schön** oder **gut** passen fast überall. Darum zeigen sie wenig. Ein **treffendes** Wort zeigt genau, wie etwas ist.
-      - type: table
-        caption: Was zeigt mehr?
-        header: [Blass, Treffend]
-        rows:
-          - [Der Vogel **macht** Geräusche., Der Vogel **zwitschert**.]
-          - [Der Stoff ist **nicht schön**., Der Stoff ist **fleckig**.]
-      - type: note
-        title: Die Ersatzprobe
-        blocks:
-          - type: text
-            text: |
-              Setz das neue Wort in den Satz ein und stell zwei Fragen:
-
-              1. **Passt** es zu dem, was passiert?
-              2. Siehst, hörst oder spürst du jetzt **mehr** als vorher?
-
-              Nur wenn du zweimal Ja sagst, ist das Wort treffend.
-  - type: section
-    id: beispiel
-    title: Der Hund nach dem Regen
-    blocks:
-      - type: example
-        title: Vorher und nachher
-        blocks:
-          - type: text
-            text: |
-              **Blass:** Der Hund kommt rein. Er ist nass und macht etwas mit dem Fell.
-
-              **Treffend:** Der Hund **tappt** herein. Er **schüttelt** sein **triefendes** Fell, und Tropfen **prasseln** wie ein kleiner Schauer an die Wand.
-      - type: example
-        title: Typische Fehler
-        blocks:
-          - type: text
-            text: |
-              „Der Hund **tänzelt** erschöpft herein.“ Ein schickes Wort, aber wer erschöpft ist, tänzelt nicht: Frage 1 sagt Nein.
-
-              „Der Hund ist nass **wie etwas sehr Nasses**.“ Der Vergleich zeigt nichts Neues.
+          **Merke: Treffend ist ein Wort, wenn es passt und mehr zeigt.**
   - type: section
     id: uebung
-    title: Übung
+    title: Jetzt probierst du
     blocks:
       - type: single-choice
         id: verb-waehlen
@@ -118,12 +109,11 @@ blocks:
       - type: definition
         term: Vergleich
         explanation: Ein Bild mit „wie“, zum Beispiel „Der Schnee liegt wie eine dicke Decke auf dem Dach.“ Er zeigt etwas Unbekanntes mit etwas, das man kennt.
-      - type: note
-        title: Die Vergleichsprobe
-        blocks:
-          - type: text
-            text: |
-              Ein guter Vergleich besteht drei Fragen: Kennt man das Bild? Hat es genau die Eigenschaft, um die es geht? Passt es zur Stimmung?
+      - type: text
+        text: |
+          Manchmal reicht ein Wort nicht. Dann hilft ein Bild, etwa: „Die Pfütze glänzt wie ein Spiegel.“ Ein guter
+          Vergleich besteht drei Fragen: Kennt man das Bild? Hat es genau die Eigenschaft, um die es geht? Passt es zur
+          Stimmung? „Nass wie etwas sehr Nasses“ zeigt nichts Neues.
       - type: multiple-choice
         id: vergleich-probe
         text: "Ein stiller, eisiger See am Morgen. Welche Vergleiche bestehen die Vergleichsprobe? Kreuze alle an."
@@ -134,21 +124,28 @@ blocks:
           - text: Der See liegt glatt wie ein Trampolin.
             correct: false
             info: Ein Trampolin steht für Springen und Wippen. Das passt nicht zur stillen Stimmung.
-          - text: Die Luft ist kalt wie ein Eis am Stiel.
+          - text: Die Luft ist kalt wie flüssiger Stickstoff im Labor.
             correct: false
-            info: Ein Eis ist kalt, aber es klingt nach Sommer und Naschen. Das passt nicht zur stillen Stimmung am Morgen.
+            info: Flüssigen Stickstoff hat kaum jemand schon gespürt. Ein Vergleich braucht ein Bild, das man kennt.
           - text: Die Luft ist kalt wie ein Sommernachmittag.
             correct: false
             info: Ein Sommernachmittag ist nicht kalt. Die Eigenschaft fehlt.
         explanation: Ein Vergleich braucht ein bekanntes Bild mit der passenden Eigenschaft und Stimmung.
       - type: open-task
         id: vergleich-schreiben
-        task: "Mach aus dem blassen Satz „Der Baum im Wind war schön.“ einen bis zwei treffende Sätze mit einem Vergleich. Bleib im Präteritum."
+        task: |
+          Für das Klassenheft steht unter einem Foto: „Der Baum im Wind war schön.“ Aus der Redaktion kommt die Nachricht: „Da
+          sieht man gar nichts.“ Zum Foto hast du notiert: *alte Weide am Teich · Abend · leichter Wind · Blätter unten silbrig ·
+          Zweige streifen das Wasser*. Schreib eine neue Bildunterschrift aus ein bis zwei Sätzen im Präteritum, mit einem
+          Vergleich.
         points:
-          - { text: Ich habe blasse Wörter durch treffende ersetzt, source: /schildern/treffend/#einstieg }
-          - { text: Mein Vergleich mit „wie“ besteht die Vergleichsprobe, source: /schildern/treffend/#vergleich }
-          - { text: Alle Verben stehen im Präteritum, kind: form }
+          - text: "Aus den Notizen zeige ich, was der Wind tut, etwa dass sich die silbrigen Blätter drehen oder die Zweige das Wasser streifen."
+            source: /schildern/treffend/#einstieg
+          - text: Statt „war schön“ verwende ich Verben und Adjektive, die die Ersatzprobe bestehen.
+            source: /schildern/treffend/#einstieg
+          - text: "Mein Vergleich mit „wie“ passt zum ruhigen Abend: Das Bild kennt man, und es ist leise."
+            source: /schildern/treffend/#vergleich
+          - text: Alle Verben stehen im Präteritum.
+            kind: form
         solution: |
-          Der Baum bog sich im Wind, und seine Blätter rauschten wie eine ferne Brandung.
-
-          „Bog sich“ und „rauschten“ zeigen mehr als „war schön“. Die Brandung kennt man, sie rauscht, und sie passt zum Wind.
+          Am Abend strichen die Zweige der alten Weide leise über den Teich. Im Wind drehten sich die Blätter und blinkten silbrig wie kleine Fische.

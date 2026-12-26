@@ -21,7 +21,7 @@
     - { id: ch-k2, text: "Ich sammle zu meiner Figur Eigenschaften mit Belegen auf der Figurenkarte.", stationen: [2] }
     - { id: ch-k3, text: "Ich ordne meine Notizen: erst Äußeres, dann Verhalten, dann Beziehungen.", stationen: [2] }
     - { id: ch-k4, text: "Ich schreibe die Einleitung mit Titel, Autorin oder Autor und Figur.", stationen: [3] }
-    - { id: ch-k5, text: "Ich schreibe jede Eigenschaft mit ihrem Zitat und der Zeile auf.", stationen: [3] }
+    - { id: ch-k5, text: "Ich formuliere zu jeder Eigenschaft einen Satz mit Zitat und Zeile.", stationen: [3] }
     - { id: ch-k6, text: "Ich ändere ein ‚war‘ in ‚ist‘.", stationen: [4] }
     - { id: ch-k7, text: "Ich prüfe, ob jede Eigenschaft eine Zeile hat.", stationen: [4] }
 - id: monolog

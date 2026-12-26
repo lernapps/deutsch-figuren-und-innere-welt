@@ -8,39 +8,52 @@ scope: |
   sieht und was sich ändert. Im Märchen „Der alte Großvater und der Enkel“ (Grimm, KHM 78) führen der Sohn und dessen
   Frau den Großvater vom Tisch weg, bis das Tröglein des Enkels sie umstimmt.
 blocks:
+  - type: text
+    text: |
+      Du hast ein Schaubild gebaut, das zeigt, wie alle zueinander stehen. Beziehungen bleiben aber nicht so: Aus Streit
+      wird Freundschaft, oder jemand merkt, wie er einen anderen behandelt hat. Wer eine Geschichte erklärt, muss sagen, was
+      sich ändert und wodurch.
   - type: section
-    id: einstieg
-    title: Vorher und nachher
+    id: fund
+    title: Ein Pfeil zu wenig
     blocks:
       - type: text
         text: |
-          Ich kann eine Beziehung, die sich ändert, in zwei Schaubildern zeigen und erklären.
-
-          Geschichten erzählen oft, wie sich etwas zwischen Figuren ändert. Ein Schaubild zeigt aber immer nur **einen Augenblick**. Deshalb zeichnest du zwei: **vorher** und **nachher**. Dazwischen liegt der **Wendepunkt**, also das Ereignis, das die Änderung auslöst.
-      - type: table
-        caption: So erklärst du ein Schaubild in drei Sätzen
-        header: [Satz, Er sagt]
-        rows:
-          - ["1", "Wie die Figuren am Anfang zueinander stehen, mit Beleg."]
-          - ["2", "Was die Änderung auslöst."]
-          - ["3", "Wie sie danach zueinander stehen, mit Beleg."]
+          Lies (ausgedacht): *Noor und Leon wollten beide das letzte Beet im Schulgarten. Dann brach Leon beim Gießen die
+          Kanne. Noor hielt ihm ihre hin, und von da an gossen sie gemeinsam.*
+      - type: single-choice
+        id: ein-pfeil
+        text: "Jemand zeichnet zwischen den beiden nur einen Pfeil: befreundet. Was erfährt man dann nicht?"
+        options:
+          - text: Dass Noor und Leon zuerst beide dasselbe Beet wollten.
+            correct: true
+            info: Der Pfeil zeigt nur das Ende. Dass sie Rivalen waren, ist weg, und damit, was sich geändert hat.
+          - text: Dass Noor und Leon zusammen gießen.
+            correct: false
+            info: Genau das sagt „befreundet“.
+          - text: Dass es in der Geschichte zwei Figuren gibt.
+            correct: false
+            info: Beide Namen stehen ja am Pfeil.
+          - text: Dass die Kanne aus dem Schulgarten stammt.
+            correct: false
+            info: Das sagt kein Schaubild, und es ändert an der Beziehung nichts.
+        explanation: Ein Schaubild zeigt nur einen Augenblick.
   - type: section
-    id: beispiel
-    title: Beispiel und typischer Fehler
+    id: einstieg
+    title: Vorher, Wendepunkt, nachher
     blocks:
-      - type: example
-        title: Noor und Leon
-        blocks:
-          - type: text
-            text: |
-              *Noor und Leon wollten beide das letzte Beet im Schulgarten. Dann brach Leon beim Gießen die Kanne. Noor hielt ihm ihre hin, und von da an gossen sie gemeinsam.*
+      - type: text
+        text: |
+          Weil ein Schaubild nur einen Augenblick zeigt, zeichnest du für eine Änderung **zwei**: eines vorher und eines
+          nachher. Dazwischen liegt der **Wendepunkt**, also das Ereignis, das die Änderung auslöst. Bei Noor und Leon sind
+          das Rivalen, dann die Kanne, dann Freunde. Erklärst du so ein Bild, gehst du in derselben Reihenfolge: Wie stehen
+          die Figuren am Anfang zueinander, und woran sieht man das? Was passiert dann? Wie stehen sie danach zueinander, und
+          woran sieht man das?
 
-              **Vorher:** Noor und Leon sind Rivalen („wollten beide das letzte Beet“). **Wendepunkt:** Noor gibt Leon ihre Kanne. **Nachher:** Sie sind befreundet („gossen sie gemeinsam“).
-
-              **Falsch:** „Noor und Leon sind befreundet.“ Ein Schaubild für alles verschweigt, dass sie zuerst um das Beet stritten.
+          **Merke: Zeig den Anfang, den Wendepunkt und das Ende, jedes mit einer Stelle.**
   - type: section
     id: uebung
-    title: Märchen und Übung
+    title: Der alte Großvater und der Enkel
     blocks:
       - type: text
         text: Ein Märchen der Brüder Grimm. Ein **irdenes** Schüsselchen ist aus Ton, **Heller** sind kleine Münzen, **alsofort** heißt sofort, ein **Tröglein** ist ein kleiner Futtertrog.
@@ -73,7 +86,7 @@ blocks:
           - text: Das irdene Schüsselchen fällt zur Erde und zerbricht.
             correct: false
             info: Danach wird der Großvater noch schlechter behandelt.
-          - text: Die junge Frau schalt, und der Großvater seufzte nur.
+          - text: Die junge Frau schimpft, und der Großvater seufzt nur.
             correct: false
             info: Das zeigt den Stand vorher, nichts ändert sich dadurch.
           - text: Der Vater fragt den Enkel, warum er nicht mit am Tisch isst.
@@ -145,37 +158,34 @@ blocks:
         id: nachher-belege
         text: Welche Stellen zeigen, wie die Erwachsenen den Großvater jetzt anders behandeln? Wähle alle.
         options:
-          - text: „holten alsofort den alten Großvater an den Tisch“
+          - text: „holten alsofort den alten Großvater an den Tisch“ (Z. 30)
             correct: true
             info: Sie holen ihn zurück in ihre Runde.
-          - text: „und noch dazu nicht einmal satt“
+          - text: „und noch dazu nicht einmal satt“ (Z. 12)
             correct: false
             info: Das gehört in die Zeit davor, als er in der Ecke essen musste.
-          - text: „sagten auch nichts, wenn er ein wenig verschüttete“
+          - text: „sagten auch nichts, wenn er ein wenig verschüttete“ (Z. 32)
             correct: true
             info: Was früher Ekel auslöste, nehmen sie nun hin.
-          - text: „er sagte aber nichts und seufzte nur“
+          - text: „er sagte aber nichts und seufzte nur“ (Z. 19)
             correct: false
             info: Hier geht es um den Großvater, und zwar vor der Änderung.
         explanation: Die Änderung sieht man am Tun von Sohn und Frau nach dem Wendepunkt.
       - type: open-task
         id: schaubild-erklaeren
         task: |
-          Erkläre das Schaubild zu „Der alte Großvater und der Enkel“ in drei Sätzen: vorher, Wendepunkt, nachher. Nenne mindestens zwei Zeilen.
+          In den Klassenchat schreibt Jonte (ausgedacht): „Der Sohn und seine Frau haben den Großvater von Anfang an lieb
+          gehabt. Sie haben ihm sogar extra ein eigenes Schüsselchen gekauft. Nur der kleine Enkel hat sie mit seinem Gerede
+          geärgert.“ Antworte Jonte in vier bis sechs Sätzen. Nenne mindestens zwei Zeilen und stell richtig, was nicht stimmt: Wie stehen die drei vorher
+          zueinander, was ist der Wendepunkt, wie stehen sie nachher?
         points:
-          - {
-              text: "Vorher: Du sagst, wie Sohn und Frau zum Großvater stehen, und nennst eine Zeile.",
-              source: /konstellation/wandel/#einstieg,
-            }
-          - { text: "Wendepunkt: Du nennst, was der Enkel tut oder sagt.", source: /konstellation/wandel/#einstieg }
-          - {
-              text: "Nachher: Du sagst, was sich geändert hat, und nennst eine Zeile.",
-              source: /konstellation/wandel/#einstieg,
-            }
-          - {
-              text: "Du verwendest die Arten als Wörter für die Pfeile und nennst bei „abhängig“ die Richtung.",
-              source: /konstellation/schaubild/#regel,
-            }
-          - { text: "Ganze Sätze mit Zeilenangaben in Klammern, etwa (Z. 10).", kind: form }
+          - text: "Vorher behandeln Sohn und Frau den Großvater schlecht: Er muss hinter den Ofen und wird nicht satt. Er ist von ihnen abhängig (mit Zeile)."
+            source: /konstellation/wandel/#einstieg
+          - text: "Das hölzerne Schüsselchen ist kein Geschenk aus Liebe: Die Frau kauft es, nachdem das alte zerbrochen ist und sie geschimpft hat."
+            source: /konstellation/wandel/#einstieg
+          - text: "Der Enkel ärgert niemanden: Er will, dass Vater und Mutter später aus einem Tröglein essen, und das bringt die Eltern zum Umdenken."
+            source: /konstellation/wandel/#einstieg
+          - text: "Nachher holen sie ihn an den Tisch und schimpfen nicht mehr, wenn er etwas verschüttet."
+            source: /konstellation/wandel/#einstieg
         solution: |
-          Am Anfang stehen der Sohn und dessen Frau gegen den Großvater, der von ihnen abhängig ist: Er muss „hinter den Ofen in die Ecke“ (Z. 10). Dann baut der Enkel ein Tröglein und sagt, daraus sollten Vater und Mutter essen, wenn er groß sei (Z. 25–27). Daraufhin holen die Eltern den Großvater „an den Tisch“ (Z. 30) und gehen nun gut mit ihm um.
+          So war es nicht, Jonte. Am Anfang stehen Sohn und Frau gegen den Großvater, der auf sie angewiesen ist: Er muss „hinter den Ofen in die Ecke“ (Z. 10) und wird nicht satt. Das Holzschüsselchen kauft die Frau erst, nachdem das alte zerbrochen ist und sie geschimpft hat (Z. 18–21). Der Wendepunkt ist der Enkel: Er baut ein Tröglein, aus dem Vater und Mutter einmal essen sollen (Z. 25–27). Da weinen die Eltern, holen den Großvater „an den Tisch“ (Z. 30) und sagen nichts mehr, wenn er verschüttet (Z. 32).

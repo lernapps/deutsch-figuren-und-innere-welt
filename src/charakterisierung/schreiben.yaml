@@ -6,23 +6,49 @@ scope: |
   Checkliste der Charakterisierung: Die Einleitung nennt Titel, Autorin oder Autor und Figur. Jede Eigenschaft hat
   einen Beleg mit Zeile. Der Text steht im Präsens. Der Schluss trennt die eigene Einschätzung vom Text.
 blocks:
+  - type: text
+    text: |
+      Du kennst den Bauplan. Bevor jemand anderes deinen Text liest, liest du ihn selbst noch einmal. Beim Schreiben merkt
+      man nämlich oft nicht, was fehlt.
   - type: section
-    id: checkliste
-    title: Die Checkliste
+    id: fund
+    title: Was fehlt?
     blocks:
       - type: text
         text: |
-          Ich kann eine Charakterisierung prüfen, verbessern und selbst schreiben.
+          In einem Entwurf über eine Figur (ausgedacht) steht: *Lotta ist sehr mutig.*
+      - type: single-choice
+        id: nett-fund
+        text: "Die Figurenkarte zeigt, dass sie in der Geschichte vom Fünfmeterbrett springt. Was vermisst ein Leser am meisten?"
+        options:
+          - text: Eine Stelle, die zeigt, warum man Lotta mutig nennen kann.
+            correct: true
+            info: Ohne Stelle und Zeile muss der Leser dir einfach glauben.
+          - text: Ein stärkeres Wort als „mutig“.
+            correct: false
+            info: Ein lauteres Wort begründet nichts.
+          - text: Die Haarfarbe von Lotta.
+            correct: false
+            info: Das gehört zum Äußeren, belegt aber den Mut nicht.
+          - text: Ein Ausrufezeichen.
+            correct: false
+            info: Das macht den Satz lauter, nicht richtiger.
+        explanation: Jede Eigenschaft braucht eine Stelle mit Zeile.
+  - type: section
+    id: checkliste
+    title: Vier Fragen an deinen Text
+    blocks:
+      - type: text
+        text: |
+          Solche Lücken findest du, wenn du deinen Entwurf mit Fragen liest, die der Leser stellen würde. Weiß er, **um wen
+          und welchen Text** es geht? Kann er **jede Eigenschaft** an einem **Beleg mit Zeile** prüfen? Bleibst du im
+          **Präsens**, auch wenn die Geschichte in der Vergangenheit erzählt ist? Und merkt er, wo **deine Meinung**
+          anfängt?
 
-          Lies deinen Text mit vier Fragen:
-
-          - Nennt die Einleitung **Titel, Autorin oder Autor und Figur**?
-          - Hat **jede Eigenschaft** einen **Beleg mit Zeile**?
-          - Steht alles im **Präsens** (auch wenn die Geschichte in der Vergangenheit erzählt ist)?
-          - Trennt der Schluss **deine Einschätzung** vom Text?
+          **Merke: Lies deinen Text mit den Fragen eines Lesers, der die Geschichte nicht kennt.**
   - type: section
     id: fehler
-    title: Fehler finden und selbst schreiben
+    title: Fehler finden
     blocks:
       - type: vue-component
         id: lesen-bohnen
@@ -111,44 +137,44 @@ blocks:
             correct: false
             info: Das sind Angaben zur Figur, aber kein Schluss mit Einschätzung.
         explanation: Im Schluss steht deine begründete Einschätzung, als deine erkennbar.
-      - type: table
-        caption: Figurenkarte zu Mira, falls du deine nicht mehr hast
-        header: [Feld, Stellen]
-        rows:
-          - ["Aussehen", "grüner Pullover, lange Ärmel (Z. 2–3)"]
-          - [
-              "Eigenschaften",
-              "still (Z. 1); Haken auf dem Zettel (Z. 7–8); Steine (Z. 17); fragt trotz Rotwerden (Z. 21–22)",
-            ]
-          - ["Wünsche", "Alles soll noch grün sein (Z. 9)"]
-          - ["Beziehungen", "Frau Aydin (Z. 4–5), Bruder Jaro (Z. 12), Herr Wenzel (Z. 22–24)"]
+  - type: section
+    id: selbst
+    title: Ist Lennart nur ein Angeber?
+    blocks:
+      - type: text
+        text: Jetzt eine Figur, die du noch nicht kennst. Lies die Geschichte, bevor du schreibst.
+      - type: vue-component
+        id: lesen-fahrradkette
+        component: TextReader
+        props:
+          id: charakterisierung-fahrradkette
+          name: Die Fahrradkette
+          text: { file: charakterisierung-fahrradkette }
+          credit: { file: charakterisierung-fahrradkette, as: credit }
+          categories:
+            - { id: beleg, name: Beleg }
+        nojs: { file: charakterisierung-fahrradkette }
       - type: open-task
-        id: mira-charakterisieren
+        id: lennart-charakterisieren
         task: |
-          Schreibe eine Charakterisierung von **Mira** aus der Erzählung „Die Bohnenstangen“. Die Geschichte wurde für
-          diese App geschrieben: Schreib das an die Stelle von Autorin oder Autor. Nutze deine Figurenkarte als Plan.
-          Der Text steht oben auf dieser Seite.
+          In eurem Lesekreis schreibt Nika (ausgedacht): „Lennart ist ein Angeber. Mehr gibt es über ihn nicht zu sagen.“
+          Schreib für den Lesekreis eine Charakterisierung von Lennart, die prüft, ob das stimmt. Die Geschichte wurde für
+          diese App geschrieben. Plane zuerst: Was spricht für Nika, was dagegen? Schreib acht bis zwölf Sätze im Präsens. Nenne in der Einleitung
+          Titel, Herkunft und Figur. Über sein Aussehen sagt der Text fast nichts, das darfst du weglassen.
         points:
-          - {
-              text: "Die Einleitung nennt Titel, Autorin oder Autor und die Figur.",
-              source: /charakterisierung/aufbau/#bauplan,
-            }
-          - { text: Jede Eigenschaft hat einen Beleg mit Zeile., source: /charakterisierung/treppe/#prinzip }
-          - { text: "Auch das Äußere und die Beziehungen kommen vor.", source: /charakterisierung/aufbau/#bauplan }
-          - { text: Der Text steht im Präsens., kind: form }
-          - { text: Der Schluss trennt deine eigene Einschätzung vom Text., source: /charakterisierung/aufbau/#bauplan }
+          - text: "Ich sage mit Stelle, warum er als Angeber gilt: Er redet ständig von seinem Rad, und die Klasse nennt ihn so."
+            source: /charakterisierung/direkt-indirekt/#einstieg
+          - text: "Ich zeige mit Zeile, dass er früh kommt und Paulines Kette auflegt, und schließe daraus eine Eigenschaft wie hilfsbereit."
+            source: /charakterisierung/treppe/#prinzip
+          - text: "Ich erkläre, dass sein „genug mit meinem eigenen Rad zu tun“ nicht zu den schwarzen Fingern passt: Er will seine Hilfe verbergen."
+            source: /charakterisierung/direkt-indirekt/#einstieg
+          - text: "Am Ende sage ich als meine Meinung, was ich von Nikas Satz halte, und begründe sie."
+            source: /charakterisierung/aufbau/#bauplan
         solution: |
-          In der Erzählung „Die Bohnenstangen“, die für diese App geschrieben wurde, lernt man das Mädchen Mira kennen.
+          In der Erzählung „Die Fahrradkette“, die für diese App geschrieben wurde, lernt man Lennart kennen.
 
-          Mira trägt fast immer einen grünen Pullover, dessen Ärmel über ihre Hände hängen (vgl. Z. 2–3).
+          Er redet gern über sein neues Rad und nennt jedem die „Achtzehn Gänge“ (Z. 2). Deshalb nennt ihn die Klasse einen Angeber (vgl. Z. 4). Er lacht auch über Paulines Kette (vgl. Z. 8–9).
 
-          Sie ist still, denn sie ist ein Mädchen, „das lieber zuhörte als redete“ (Z. 1). Außerdem ist sie gewissenhaft: „Kein einziges Mal
-          fehlte ein Haken“ (Z. 8). Sie ist hartnäckig, denn als die Stange zum dritten Mal kippt, holt sie Steine
-          (vgl. Z. 17). Trotz ihrer Scheu ist sie mutig: Sie holt tief Luft und fragt Herrn Wenzel um Hilfe (vgl. Z. 22).
+          Doch am nächsten Morgen kommt er vor allen anderen (vgl. Z. 10) und legt „die Kette auf die Zähne“ (Z. 12). Dabei wird seine neue Jacke schwarz (vgl. Z. 13). Er ist hilfsbereit und nimmt dafür sogar Schmutz in Kauf. Zugeben will er es nicht: Er sagt: „Ich habe genug mit meinem eigenen Rad zu tun“ (Z. 17), obwohl seine Finger noch schwarz sind (vgl. Z. 20). Offenbar soll niemand sehen, dass er geholfen hat.
 
-          Mira hat ein gutes Verhältnis zu ihrer Nachbarin Frau Aydin, für die sie die Beete gießt (vgl. Z. 4–5). Ihr
-          Bruder Jaro nimmt die Sache leichter als sie (vgl. Z. 12). Den Nachbarn Herrn Wenzel traut sie sich um Hilfe
-          zu bitten, und er hilft ihr (vgl. Z. 22–24).
-
-          Ich finde Mira besonders rücksichtsvoll, weil sie Frau Aydin die umgefallenen Stangen verschweigt, damit
-          sie sich keine Sorgen macht (vgl. Z. 28–29).
+          Ich finde, dass Nika zu schnell urteilt, weil Lennart heimlich hilft und dafür sogar seine Jacke schmutzig macht. Er prahlt, ist aber mehr als ein Angeber.

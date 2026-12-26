@@ -1,24 +1,49 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Gesagt oder gezeigt?
-description: Direkte und indirekte Charakterisierung unterscheiden.
+description: "Unterscheiden, ob ein Text eine Eigenschaft sagt oder nur zeigt."
 competencies: [figur-charakterisieren]
 scope: |
   Direkte Charakterisierung: Der Erzähler oder eine Figur nennt die Eigenschaft mit einem Wort (geduldig, ängstlich).
   Indirekte Charakterisierung: Der Text zeigt die Figur durch das, was sie tut oder sagt, und du schließt auf die
   Eigenschaft. Was eine Figur über sich selbst sagt, muss nicht stimmen.
 blocks:
+  - type: text
+    text: |
+      Im Schaubild hast du gezeigt, wie Figuren zueinander stehen. Jetzt geht es um eine einzelne Figur: Wie ist sie? Sagst du
+      „Die ist geizig“, fragt vielleicht jemand, ob das so dasteht. Dann ist es gut zu wissen, ob der Text das Wort
+      nennt oder ob du selbst darauf gekommen bist.
   - type: section
-    id: einstieg
-    title: Zwei Wege zur Figur
+    id: fund
+    title: Zweimal Opa Rudi
     blocks:
       - type: text
         text: |
-          Ich kann unterscheiden, ob ein Text eine Eigenschaft **sagt** oder nur **zeigt**.
+          Zwei Sätze (ausgedacht):
 
-          Du kennst schon die Figurenkarte mit Aussehen, Eigenschaften, Wünschen und Beziehungen
-          ([Figuren untersuchen](https://lernapps.net/apps/map/deutsch/c/figuren-untersuchen/)). Und du belegst Aussagen
-          mit einer Stelle und der Zeile, etwa so (Opa Rudi ist ein erfundenes Beispiel): Opa Rudi friert, denn er „zieht den Schal höher“ (Z. 2). Wenn du
-          das auffrischen willst: [Die richtige Zeile finden](/belege/zeile-waehlen/).
+          A: „Opa Rudi ist sparsam“, sagt die Nachbarin.
+
+          B: Opa Rudi dreht die Heizung ab, sobald jemand aus dem Zimmer geht.
+      - type: single-choice
+        id: rudi-zweimal
+        text: "In welchem Satz musst du selbst darauf kommen, wie Opa Rudi ist?"
+        options:
+          - text: Nur in Satz A.
+            correct: false
+            info: Dort steht das Wort „sparsam“ schon. Du musst nichts erraten.
+          - text: Nur in Satz B.
+            correct: true
+            info: Du siehst, was er tut. Das Wort „sparsam“ findest du selbst.
+          - text: In beiden Sätzen.
+            correct: false
+            info: In Satz A sagt jemand, wie er ist.
+          - text: In keinem Satz.
+            correct: false
+            info: Satz B sagt nur, was Rudi tut, nicht, wie er ist.
+        explanation: Beide Sätze führen zu „sparsam“, aber auf verschiedenen Wegen.
+  - type: section
+    id: einstieg
+    title: Gesagt oder gezeigt
+    blocks:
       - type: definition
         term: Direkte Charakterisierung
         explanation: Der Erzähler oder eine Figur sagt mit einem Wort, wie jemand ist.
@@ -26,41 +51,19 @@ blocks:
         term: Indirekte Charakterisierung
         explanation: Der Text zeigt, was eine Figur tut oder sagt. Die Eigenschaft schließt du selbst daraus.
       - type: text
-        text: Die Texte zu Opa Rudi musst du nicht kennen.
-      - type: table
-        caption: Derselbe Opa Rudi, zweimal
-        header: [Satz, Weg]
-        rows:
-          - ["„Opa Rudi ist sparsam“, sagt die Nachbarin.", "direkt: Das Wort „sparsam“ steht da."]
-          - [
-              "Opa Rudi dreht die Heizung ab, sobald jemand aus dem Zimmer geht.",
-              "indirekt: Du schließt: Er ist sparsam.",
-            ]
-  - type: section
-    id: beispiel
-    title: So prüfst du es
-    blocks:
-      - type: text
         text: |
-          Die **Wort-Probe**: Steht im Satz ein Wort für die Eigenschaft, das der Erzähler oder eine Figur über
-          jemanden sagt? Dann ist es **direkt**. Musst du die Eigenschaft selbst finden? Dann ist es **indirekt**.
-      - type: example
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Jemand liest „Oma Lotte lachte so laut, dass die Tassen klirrten“ und nennt das direkt, weil man
-              sofort merkt, wie fröhlich sie ist. **Falsch:** Das Wort „fröhlich“ steht nicht da. Du hast es
-              geschlossen. Also ist der Satz indirekt.
+          Satz A ist direkt, Satz B indirekt. Du erkennst es, wenn du fragst: **Steht da ein Wort für die Eigenschaft, das
+          der Erzähler oder eine Figur über jemanden sagt?** Ein Satz wie „Oma Lotte lachte so laut, dass die Tassen
+          klirrten“ ist deshalb indirekt, auch wenn du sofort „fröhlich“ denkst, denn das Wort steht nicht da. Sagt eine
+          Figur etwas über sich selbst („Ich bin mutig“), ist das direkt. Ob es stimmt, zeigt erst ihr Verhalten.
 
-              Vorsicht auch hier: Sagt eine Figur etwas über sich selbst („Ich bin mutig“), ist das direkt. Ob es
-              stimmt, zeigt erst ihr Verhalten.
+          **Merke: Steht das Wort nicht da, hast du es selbst geschlossen.**
   - type: section
     id: uebung
-    title: Übung
+    title: Jetzt prüfst du
     blocks:
       - type: text
-        text: Prüfe jeden Satz mit der Wort-Probe.
+        text: "Frag bei jedem Satz: Steht das Wort für die Eigenschaft da?"
       - type: vue-component
         id: direkt-sortieren
         component: Sortieren
@@ -127,7 +130,7 @@ blocks:
         id: tun-eigenschaft
         text: Ordne jedem Verhalten die passende Eigenschaft zu.
         pairs:
-          - left: "Sie schraubt das alte Radio auf, um zu sehen, wie es klingt."
+          - left: "Sie schraubt das alte Radio auf, um zu sehen, wie es innen aussieht."
             right: neugierig
           - left: "Er bindet seinem Bruder zum fünften Mal den Schuh und lächelt."
             right: geduldig

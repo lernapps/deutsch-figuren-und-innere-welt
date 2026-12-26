@@ -7,6 +7,9 @@ scope: Wiederholung zum lebendigen Erzählen mit treffenden Wörtern. Hier wird 
 blocks:
   - type: text
     text: |
+      In diesem Kapitel lässt du andere einen Augenblick miterleben, an dem sie nicht waren. Dafür brauchst du etwas, das du
+      vom Erzählen kennst.
+
       Kannst du das schon? Ich kann eine Geschichte mit Spannungsbogen, wörtlicher Rede und treffenden Wörtern lebendig erzählen.
 
       Für dieses Kapitel brauchst du vor allem die **treffenden Wörter**. „Er ging zur Tür“ sagt wenig. „Er tappte zur Tür“ zeigt, wie er geht.
@@ -20,8 +23,4 @@ blocks:
           correct: false,
           info: "„Trampeln“ ist laut. Das passt nicht zu jemandem, der nicht gehört werden will.",
         }
-      - {
-          text: Ida macht sich über den Flur.,
-          correct: false,
-          info: "„Sich machen“ zeigt keine Bewegung, die man sehen oder hören kann.",
-        }
+      - { text: Ida läuft über den Flur., correct: false, info: "„Läuft“ sagt nicht, ob Ida leise ist." }

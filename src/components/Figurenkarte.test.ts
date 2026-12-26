@@ -187,7 +187,7 @@ test("Rückseite: im Vorrat steht kein Wunsch", () => {
 
 test("Merkmale: je Entwurf vier verschiedene Angebote, jedes Merkmal gleich oft", () => {
   const entwuerfe = parse(merkmaleRoh) as { merkmal: string; f1: string; f2: string; f3: string }[];
-  const angebote = ["Ich-Form", "Präsens", "kein Redebegleitsatz", "sprunghafte Gedanken"];
+  const angebote = ["Ich-Form", "Präsens", "kein Redebegleitsatz", "Gedanken und Gefühle"];
   for (const e of entwuerfe) expect([e.merkmal, e.f1, e.f2, e.f3].sort()).toEqual([...angebote].sort());
   for (const a of angebote) expect(entwuerfe.filter((e) => e.merkmal === a).length).toBe(entwuerfe.length / 4);
 });

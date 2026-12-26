@@ -7,15 +7,46 @@ scope: |
   dann Verhalten und Eigenschaften mit Belegen, dann Beziehungen) und einen Schluss mit einer eigenen Einschätzung,
   die vom Text getrennt wird. Sie steht im Präsens. Die gefüllte Figurenkarte ist der Plan.
 blocks:
+  - type: text
+    text: |
+      Du kannst Eigenschaften aus Stellen erschließen. Eine Charakterisierung reiht sie aber nicht einfach aneinander. Wer
+      sie liest, etwa im Lesetagebuch deiner Klasse, kennt die Figur vielleicht noch nicht.
+  - type: section
+    id: fund
+    title: Ein Anfang, mit dem niemand etwas anfängt
+    blocks:
+      - type: text
+        text: |
+          Ein Text über eine Figur beginnt so: *Er ist ängstlich (vgl. Z. 4).*
+      - type: single-choice
+        id: anfang-fund
+        text: "Was fragt sich ein Leser, der die Geschichte nicht kennt, zuerst?"
+        options:
+          - text: Wer ist „er“, und aus welcher Geschichte?
+            correct: true
+            info: Ohne das weiß niemand, von wem die Rede ist.
+          - text: Was hält die schreibende Person von ihm?
+            correct: false
+            info: Die Meinung ist spannend, aber erst muss man wissen, um wen es geht.
+          - text: Mit wem ist er befreundet?
+            correct: false
+            info: Beziehungen helfen, doch zuerst braucht man die Figur.
+          - text: Wie viele Zeilen hat die Geschichte?
+            correct: false
+            info: Das hilft niemandem, die Figur zu verstehen.
+        explanation: Zuerst muss klar sein, um wen es geht und aus welchem Text.
   - type: section
     id: bauplan
     title: Der Bauplan
     blocks:
       - type: text
         text: |
-          Ich kann die Teile einer Charakterisierung ordnen und mein Schreiben planen.
+          Darum geht eine Charakterisierung vom Allgemeinen zum Einzelnen und zum Schluss zu dir. Zuerst sagst du, um wen es
+          geht. Dann, was man sehen kann, weil sich jemand die Figur so vorstellt. Danach, wie sie ist, jedes Mal mit Beleg,
+          und zu wem sie wie steht. Deine eigene Einschätzung kommt am Ende, damit niemand sie mit dem Text verwechselt. Die
+          Figurenkarte ist dein **Plan**, und du schreibst im **Präsens**.
 
-          Die gefüllte Figurenkarte ist dein **Plan**. Du schreibst sie in einer festen Reihenfolge und im **Präsens**.
+          **Merke: Erst die Figur vorstellen, dann zeigen, wie sie ist, zuletzt urteilen.**
       - type: table
         caption: Die Teile in ihrer Reihenfolge
         header: [Teil, Was steht darin?]
@@ -29,29 +60,27 @@ blocks:
     id: beispiel
     title: Ein Beispiel
     blocks:
-      - type: text
-        text: Opa Rudi ist ein erfundenes Beispiel. Den Text dazu musst du nicht kennen.
       - type: example
-        title: Opa Rudi, kurz
+        title: Mira aus „Die Bohnenstangen“, ganz kurz
         blocks:
           - type: text
             text: |
-              **Einleitung:** In der Erzählung „Die kalte Stube“ aus dieser App lernt man Opa Rudi kennen.
+              **Einleitung:** In der Erzählung „Die Bohnenstangen“, die für diese App geschrieben wurde, lernt man Mira kennen.
 
-              **Äußeres:** Er trägt auch im Haus eine dicke Wollweste.
+              **Äußeres:** Sie trägt fast immer einen grünen Pullover (vgl. Z. 2).
 
-              **Verhalten:** Er ist sparsam, denn er „dreht die Heizung ab“ (Z. 6).
+              **Verhalten:** Sie ist gewissenhaft, denn „Kein einziges Mal fehlte ein Haken“ (Z. 8).
 
-              **Beziehungen:** Seine Enkelin Mia besucht er jede Woche.
+              **Beziehungen:** Für ihre Nachbarin Frau Aydin gießt sie die Beete (vgl. Z. 4–5).
 
-              **Schluss:** Ich finde, dass er zu streng mit sich ist.
+              **Schluss:** Ich finde Mira rücksichtsvoll, weil sie an die kranke Nachbarin denkt.
       - type: text
         text: |
-          **Typischer Fehler:** „Am Ende war Opa Rudi nett.“ Der Satz steht im Präteritum, hat keinen Beleg und sagt
-          nicht, wessen Meinung es ist. Besser: „Ich halte Opa Rudi für freundlich, weil er die Enkelin abholt.“
+          **Typischer Fehler:** „Am Ende war Mira nett.“ Der Satz steht im Präteritum, hat keinen Beleg und sagt nicht, dass
+          das deine Meinung ist.
   - type: section
     id: uebung
-    title: Übung
+    title: Jetzt du
     blocks:
       - type: text
         text: Gibst du eine Stelle mit eigenen Worten wieder, setzt du keine Anführungszeichen und schreibst „vgl.“ (vergleiche) vor die Zeile, zum Beispiel (vgl. Z. 4).
@@ -67,7 +96,7 @@ blocks:
             info: Anführungszeichen stehen nur um Wörter, die so im Text stehen.
           - text: Er stellt die Heizung ab (Z. 6).
             correct: false
-            info: Ohne „vgl.“ sieht es aus, als stünden diese Wörter im Text.
+            info: Bei eigenen Worten gehört „vgl.“ vor die Zeile.
           - text: Er stellt die Heizung ab (vgl.).
             correct: false
             info: Die Zeile fehlt.
@@ -76,9 +105,9 @@ blocks:
         id: teile-ordnen
         text: Diese Sätze über Paul sind durcheinandergeraten. Ordne sie nach dem Bauplan.
         items:
-          - Paul ist die Hauptfigur in „Das Zelt“, einer Geschichte aus dieser App.
+          - Paul ist die Hauptfigur in der ausgedachten Geschichte „Das Zelt“.
           - Er hat rote Haare.
-          - Er ist ängstlich (vgl. Z. 4).
+          - Er ist ängstlich.
           - Zu Ida hält er immer.
           - Ich finde ihn sympathisch.
         explanation: Erst weiß man, um wen es geht, dann wie er aussieht und ist, dann zu wem er steht, zuletzt kommt deine Meinung.
@@ -86,7 +115,7 @@ blocks:
         id: satz-teil
         text: Zu welchem Teil gehört jeder Satz aus einer Charakterisierung über Frau Kurz?
         pairs:
-          - left: "In der Geschichte „Der Brief“ aus dieser App spielt Frau Kurz eine wichtige Rolle."
+          - left: "In der ausgedachten Geschichte „Der Brief“ spielt Frau Kurz eine wichtige Rolle."
             right: Einleitung
           - left: "Sie hat graue Locken und trägt eine runde Brille."
             right: Äußere Merkmale
@@ -116,10 +145,6 @@ blocks:
             info: Das ist ein äußeres Merkmal.
         explanation: Im Schluss sagst du, was du über die Figur denkst, und kennzeichnest es als deine Sicht.
       - type: text
-        text: |
-          Bevor du schreibst, hilft der **Schreibfahrplan**: erst Ziel und Adressat, dann Plan, dann Schreiben, dann
-          Überarbeiten.
-      - type: text
         text: Zum Planen gibt es den **Schreibfahrplan** mit vier Stationen. Erst klärst du Ziel und Adressat, dann planst du (mit der Figurenkarte), dann schreibst du, zuletzt überarbeitest du.
       - type: vue-component
         id: fahrplan
@@ -137,7 +162,7 @@ blocks:
               - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
               - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
               - { nr: 3, name: Schreiben, frage: Wie sage ich meinen Plan in Sätzen? }
-              - { nr: 4, name: Überarbeiten, frage: Erfüllt mein Text jede Frage der Checkliste? }
+              - { nr: 4, name: Überarbeiten, frage: "Stimmt alles, was ein Leser nachprüfen würde?" }
             vorrat: Karten
             station: "Station {nr}, {name}, {n} Karten"
             leer: hier ablegen

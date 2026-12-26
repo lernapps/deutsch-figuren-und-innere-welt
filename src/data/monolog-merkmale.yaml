@@ -5,81 +5,81 @@
   merkmal: Ich-Form
   f1: Präsens
   f2: kein Redebegleitsatz
-  f3: sprunghafte Gedanken
-  hinweis: Hier steht „Mira“, obwohl Mira selbst denkt. Wie nennt man sich selbst in Gedanken?
+  f3: Gedanken und Gefühle
+  hinweis: Wer spricht hier über wen?
 - lage: Deniz wartet an der Tür auf den Paketboten.
   text: Er starrt auf die Straße. Wo bleibt das Paket nur? Er hält das nicht mehr aus!
   merkmal: Ich-Form
   f1: Präsens
   f2: kein Redebegleitsatz
-  f3: sprunghafte Gedanken
-  hinweis: Hier redet jemand mit „er“ über Deniz. Im inneren Monolog denkt Deniz selbst.
+  f3: Gedanken und Gefühle
+  hinweis: Wer spricht hier über wen?
 - lage: Frieda sitzt im Wartezimmer einer Ärztin für Seepferdchen.
   text: Warum schaut das Seepferdchen Frieda so an? Hat sie etwa Tang im Haar?
   merkmal: Ich-Form
   f1: Präsens
   f2: kein Redebegleitsatz
-  f3: sprunghafte Gedanken
-  hinweis: Hier steht „Frieda“ und „sie“, obwohl Frieda selbst denkt. Wie nennt sie sich in Gedanken?
+  f3: Gedanken und Gefühle
+  hinweis: Wer spricht hier über wen?
 - lage: Ali sucht in diesem Augenblick seinen Schlüssel.
   text: Wo war bloß mein Schlüssel? In der Jacke war er nicht! Ich wurde langsam nervös.
   merkmal: Präsens
   f1: Ich-Form
   f2: kein Redebegleitsatz
-  f3: sprunghafte Gedanken
+  f3: Gedanken und Gefühle
   hinweis: Lies die Verben des Entwurfs. Wann passiert das, was Ali erlebt?
 - lage: Ida steht jetzt gerade am Beckenrand.
   text: War das Wasser kalt? Ich traute mich nicht! Alle schauten her.
   merkmal: Präsens
   f1: Ich-Form
   f2: kein Redebegleitsatz
-  f3: sprunghafte Gedanken
+  f3: Gedanken und Gefühle
   hinweis: Lies die Verben des Entwurfs. Wann passiert das, was Ida erlebt?
 - lage: Theo sieht in diesem Augenblick den Bus kommen.
   text: Da kam er! Hatte ich genug Geld dabei? Oh nein, mir fehlte ein Euro!
   merkmal: Präsens
   f1: Ich-Form
   f2: kein Redebegleitsatz
-  f3: sprunghafte Gedanken
+  f3: Gedanken und Gefühle
   hinweis: Lies die Verben des Entwurfs. Wann passiert das, was Theo erlebt?
 - lage: Lia wartet darauf, dass sie im Chor allein singen muss.
   text: „Gleich bin ich dran“, sage ich leise. Hoffentlich treffe ich den Ton!
   merkmal: kein Redebegleitsatz
   f1: Ich-Form
   f2: Präsens
-  f3: sprunghafte Gedanken
-  hinweis: "Lies Wort für Wort: Welche Wörter denkt man wirklich, wenn man still denkt? Prüfe auch „sage ich“."
+  f3: Gedanken und Gefühle
+  hinweis: "Lies Wort für Wort: Welche Wörter denkt man wirklich, wenn man still denkt?"
 - lage: Ben merkt, dass er zu spät zum Training kommt.
   text: Schon so spät? „Das schaffe ich nie“, rufe ich. Los, die Schuhe!
   merkmal: kein Redebegleitsatz
   f1: Ich-Form
   f2: Präsens
-  f3: sprunghafte Gedanken
-  hinweis: "Lies Wort für Wort: Welche Wörter denkt man wirklich, wenn man still denkt? Prüfe auch „rufe ich“."
+  f3: Gedanken und Gefühle
+  hinweis: "Lies Wort für Wort: Welche Wörter denkt man wirklich, wenn man still denkt?"
 - lage: Juri entdeckt, dass sein Toaster Briefe schreibt.
   text: „Was will der Toaster von mir?“, murmele ich. Lieber lese ich nicht weiter … oder doch?
   merkmal: kein Redebegleitsatz
   f1: Ich-Form
   f2: Präsens
-  f3: sprunghafte Gedanken
-  hinweis: "Lies Wort für Wort: Welche Wörter denkt man wirklich, wenn man still denkt? Prüfe auch „murmele ich“."
-- lage: Nora merkt kurz vor der Abfahrt, dass ihre Fahrkarte weg ist.
-  text: Ich stehe am Gleis. Ich suche in meiner Tasche. Ich finde dort keine Fahrkarte. Ich gehe zum Schalter.
-  merkmal: sprunghafte Gedanken
+  f3: Gedanken und Gefühle
+  hinweis: "Lies Wort für Wort: Welche Wörter denkt man wirklich, wenn man still denkt?"
+- lage: Nora merkt am Ende der Sportstunde, dass ihr Armband weg ist.
+  text: Ich gehe in die Umkleide. Ich schaue unter die Bank. Ich hebe meine Schuhe hoch. Ich frage am Ausgang.
+  merkmal: Gedanken und Gefühle
   f1: Ich-Form
   f2: Präsens
   f3: kein Redebegleitsatz
-  hinweis: Die Sätze zählen der Reihe nach auf, was passiert. Wo fragt, stockt oder erschrickt Nora?
+  hinweis: Die Sätze zählen der Reihe nach auf, was Nora tut. Was geht ihr dabei durch den Kopf?
 - lage: Sami sieht, dass sein Drachen davonfliegt.
   text: Ich sehe den Drachen. Er fliegt über das Feld. Ich laufe hinterher. Der Wind ist stark.
-  merkmal: sprunghafte Gedanken
+  merkmal: Gedanken und Gefühle
   f1: Ich-Form
   f2: Präsens
   f3: kein Redebegleitsatz
   hinweis: Das klingt wie eine Aufzählung. Wo merkt man, was Sami durch den Kopf schießt?
 - lage: Ella findet auf ihrem Pausenbrot einen Zettel von ihrem Vater.
   text: Ich öffne die Dose. Auf dem Brot liegt ein Zettel. Ich lese den Zettel. Er ist von Papa.
-  merkmal: sprunghafte Gedanken
+  merkmal: Gedanken und Gefühle
   f1: Ich-Form
   f2: Präsens
   f3: kein Redebegleitsatz
