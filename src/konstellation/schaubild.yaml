@@ -25,7 +25,7 @@ blocks:
         options:
           - text: verwandt
             correct: false
-            info: Das stimmt, erklärt aber nicht, warum die beiden in der Geschichte etwas miteinander zu tun haben.
+            info: Das stimmt, erklärt aber nicht, worum es zwischen beiden geht.
           - text: Rivalen
             correct: true
             info: Beide wollen dasselbe, und nur einer kann es bekommen. Darum geht es hier.

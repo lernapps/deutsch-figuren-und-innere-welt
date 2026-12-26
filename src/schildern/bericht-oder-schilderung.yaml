@@ -7,46 +7,50 @@ scope: |
   Sinneseindrücken. Die Miterleben-Probe fragt: Kann ich etwas sehen, hören, riechen, schmecken oder fühlen, oder
   erfahre ich nur, was geschah? Ein Gefühl nur zu benennen reicht nicht.
 blocks:
+  - type: text
+    text: |
+      Du weißt, welche Sinne es gibt. Trotzdem klingen viele Sätze mit Farben und Größen nur wie eine Mitteilung. Wenn du für
+      die Schülerzeitung schreiben willst, wie es war, musst du beides auseinanderhalten können.
+  - type: section
+    id: fund
+    title: Stehst du am Bordstein?
+    blocks:
+      - type: single-choice
+        id: bus-zweimal
+        text: Zweimal derselbe Morgen. Bei welchem Satz stehst du mit am Bordstein?
+        options:
+          - text: Um halb acht kam der große rote Bus.
+            correct: false
+            info: Du erfährst, wann ein Bus kam und wie er aussieht, mehr nicht.
+          - text: Zischend klappt die Tür auf, und warme, dumpfe Luft schlägt mir entgegen.
+            correct: true
+            info: Du hörst die Tür und spürst die Luft.
+          - text: Der Bus war pünktlich, und alle sind eingestiegen.
+            correct: false
+            info: Das sagt, was geschah, ohne etwas zum Miterleben.
+          - text: Es war ein ganz normaler und langweiliger Morgen.
+            correct: false
+            info: Das ist ein Urteil. Du erlebst nicht mit, woran man die Langeweile merkt.
+        explanation: Adjektive allein machen noch keine Schilderung. Es braucht etwas, das du wahrnimmst.
   - type: section
     id: einstieg
-    title: Was geschah oder wie war es?
+    title: Was geschah oder wie war es
     blocks:
-      - type: text
-        text: |
-          Ich kann eine Schilderung von einem Bericht unterscheiden.
-
-          Der **Bericht** sagt, was geschah. Die **Schilderung** lässt miterleben, wie es war. Beide können dasselbe Ereignis erzählen.
       - type: definition
         term: Schilderung
         explanation: Ein Text, der einen Augenblick oder eine Stimmung mit Sinneseindrücken beschreibt, sodass andere sie miterleben. Die Handlung tritt zurück.
-      - type: note
-        title: Die Miterleben-Probe
-        blocks:
-          - type: text
-            text: |
-              Frag bei jedem Satz: **Kann ich etwas sehen, hören, riechen, schmecken oder fühlen?** Oder erfahre ich nur, wer wann was tat?
+      - type: text
+        text: |
+          Der Satz mit dem roten Bus **berichtet**: Er sagt, was wann geschah. Der Satz mit der Tür **schildert**: Er lässt dich
+          miterleben, wie es war. Du prüfst das mit der **Miterleben-Probe**: Kann ich etwas sehen, hören, riechen, schmecken
+          oder fühlen, oder erfahre ich nur, wer wann was tat? „Ich stand an der Haltestelle und dann kam der Bus und dann stieg
+          ich ein“ zählt bloß Handlungen auf. Und „Es war ungemütlich“ nennt nur ein Gefühl. Zeig, woran man es merkt, etwa:
+          „Der Regen läuft mir in den Kragen.“
 
-              Ein Adjektiv allein macht noch keine Schilderung: „ein **großer** Bus“ lässt dich wenig erleben. Und „Es war toll“ nennt nur ein Urteil.
-  - type: section
-    id: beispiel
-    title: An der Haltestelle
-    blocks:
-      - type: table
-        caption: Derselbe Morgen in zwei Fassungen
-        header: [Bericht, Schilderung]
-        rows:
-          - ["Um halb acht kam der Bus.", "Zischend klappt die Tür auf, und warme, dumpfe Luft schlägt mir entgegen."]
-      - type: example
-        title: Ein typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              „Ich stand an der Haltestelle und dann kam der Bus und dann stieg ich ein. Es war sehr ungemütlich.“
-
-              Hier werden Handlungen aufgezählt. „Sehr ungemütlich“ nennt nur das Gefühl. **Besser** zeigst du, woran man es merkt: „Der Regen läuft mir in den Kragen.“
+          **Merke: Nenne nicht nur das Gefühl, zeig, woran man es merkt.**
   - type: section
     id: uebung
-    title: Übung
+    title: Jetzt unterscheidest du
     blocks:
       - type: vue-component
         id: paare-sortieren

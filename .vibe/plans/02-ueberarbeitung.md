@@ -131,7 +131,7 @@ page, which a link. -->
 - [x] Kapitel Figurenkonstellation nach Nachtrag 7, Überlappung der Beziehungsarten als Übung, neue offene Aufgabe; ich selbst
 - [x] Kapitel Charakterisierung nach Nachtrag 7, erfundene Titel ersetzen, Text Die Fahrradkette, neue offene Aufgaben; ich selbst
 - [x] Kapitel Innerer Monolog nach Nachtrag 7, Merkmale trennen (Pflicht, typisch), Kemals Monolog; ich selbst
-- [ ] Kapitel Schildern nach Nachtrag 7, Anzeige entfernen, offene Aufgaben mit Notizen als Material; ich selbst
+- [x] Kapitel Schildern nach Nachtrag 7, Anzeige entfernen, offene Aufgaben mit Notizen als Material; ich selbst
 <!-- tasks: slices (5 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its

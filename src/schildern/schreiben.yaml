@@ -7,66 +7,53 @@ scope: |
   Sinne, treffende Adjektive und Verben, ein Bild oder Vergleich, gleiche Zeitform (Präsens oder Präteritum).
   Die Handlung tritt zurück, die Stimmung tritt vor.
 blocks:
+  - type: text
+    text: |
+      Du kannst Sinne ansprechen, Bericht und Schilderung unterscheiden und treffende Wörter wählen. Jetzt setzt du alles
+      zusammen, für jemanden, der nicht dabei war.
+  - type: section
+    id: fund
+    title: Auf dem Sprungturm
+    blocks:
+      - type: single-choice
+        id: turm-zweimal
+        text: |
+          Zwei Texte über einen Sprung (ausgedacht):
+
+          A: *Ich stieg auf den Turm. Dann schaute ich runter. Dann bin ich gesprungen und das war schön.*
+
+          B: *Der raue Beton kratzt an meinen Zehen. Unten glitzert das Wasser. Es riecht nach Chlor. Mein Herz hämmert.*
+
+          Was macht B zu einer Schilderung?
+        options:
+          - text: B erzählt, was der Reihe nach passiert.
+            correct: false
+            info: Das tut eher A.
+          - text: B bleibt in einem Augenblick und lässt ihn spüren.
+            correct: true
+            info: Zehen, Wasser, Chlor und Herz gehören alle zu den Sekunden vor dem Sprung.
+          - text: B steht in der Vergangenheit.
+            correct: false
+            info: B steht im Präsens, A in der Vergangenheit.
+          - text: B sagt am Ende, dass es schön war.
+            correct: false
+            info: Das sagt A. B zeigt, statt zu urteilen.
+        explanation: Eine Schilderung hält einen Augenblick fest und lässt ihn miterleben.
   - type: section
     id: einstieg
     title: Vom Augenblick zum Text
     blocks:
       - type: text
         text: |
-          Ich kann eine Situation so schildern, dass andere sie miterleben.
+          B bleibt in **einem Augenblick**, die Handlung tritt zurück. So planst du: Zuerst überlegst du, wer es liest und welche
+          Stimmung er spüren soll. Dann sammelst du Eindrücke mit den Sinnen und ordnest sie, etwa von außen nach innen. Erst
+          dann schreibst du ganze Sätze, alle in **derselben Zeitform**, im Präsens oder im Präteritum, nur nicht gemischt. Zum
+          Schluss liest du laut und prüfst.
 
-          Du schreibst wie bei einer Fahrt mit vier Stationen. Die Handlung tritt zurück: Ein Augenblick genügt.
-      - type: vue-component
-        component: SchreibfahrplanAnzeige
-        props:
-          auftrag:
-            anlass: Die Schülerzeitung sucht Schilderungen von Augenblicken, die man nicht vergisst.
-            adressat: die Leserinnen und Leser der Schülerzeitung
-            schreibform: Schilderung
-          texte:
-            anlass: Anlass
-            adressat: Adressat
-            schreibform: Schreibform
-            duBistHier: Du bist hier
-            stationen:
-              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
-              - { nr: 2, name: Plan, frage: "Welche Ideen brauche ich, und in welcher Reihenfolge?" }
-              - { nr: 3, name: Schreiben, frage: "Wie sage ich meinen Plan in Sätzen?" }
-              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Text jede Frage der Checkliste?" }
-          zusatz:
-            - Welche Stimmung sollen sie spüren?
-            - Eindrücke zu den fünf Sinnen sammeln und ordnen, zum Beispiel von außen nach innen.
-            - Ganze Sätze, eine Zeitform, wenig Handlung.
-            - Lies laut und prüfe jede Frage.
-          checkliste:
-            - Kommen mindestens drei Sinne vor?
-            - Verwendest du treffende Adjektive und Verben?
-            - Gibt es ein Bild oder einen Vergleich?
-            - Bleibt die Zeitform gleich?
-        nojs: |
-          Schreibauftrag: Die Schülerzeitung sucht Schilderungen von Augenblicken, die man nicht vergisst. Du schreibst für die Leserinnen und Leser.
-
-          1. Ziel und Adressat: Für wen schreibe ich, und wozu?
-          2. Plan: Welche Ideen brauche ich, und in welcher Reihenfolge?
-          3. Schreiben: Wie sage ich meinen Plan in Sätzen?
-          4. Überarbeiten: Erfüllt mein Text jede Frage der Checkliste? Kommen mindestens drei Sinne vor? Verwendest du treffende Adjektive und Verben? Gibt es ein Bild oder einen Vergleich? Bleibt die Zeitform gleich?
-  - type: section
-    id: beispiel
-    title: Auf dem Sprungturm
-    blocks:
-      - type: example
-        title: Geschildert und nur erzählt
-        blocks:
-          - type: text
-            text: |
-              **Geschildert:** Der raue Beton kratzt an meinen Zehen. Unten glitzert das Wasser so blau wie ein Bonbon, und die Rufe der anderen klingen weit weg. Es riecht nach Chlor. Mein Herz hämmert.
-
-              **Typischer Fehler:** Ich stieg auf den Turm. Dann schaue ich runter. Dann bin ich gesprungen und das war schön. Hier wird nur erzählt, was geschah, und die Zeitform springt zwischen „stieg“, „schaue“ und „bin gesprungen“.
-      - type: text
-        text: Schreib **alles in derselben Zeitform**. Im Beispiel steht alles im Präsens. Das Präteritum geht auch, nur gemischt nicht.
+          **Merke: Ein Augenblick genügt, wenn man ihn miterlebt.**
   - type: section
     id: uebung
-    title: Übung
+    title: Erst üben
     blocks:
       - type: vue-component
         id: fahrplan
@@ -131,21 +118,27 @@ blocks:
         explanation: Prüfe jede Frage der Checkliste einzeln.
   - type: section
     id: selbst
-    title: Jetzt schilderst du
+    title: Schreib an Milo
     blocks:
       - type: open-task
         id: schildern-selbst
         task: |
-          Schildere den Augenblick vor einem Auftritt (oder vor einem Wettkampf oder Start) in sechs bis zehn Sätzen.
+          Milo lag beim Sportfest mit Fieber im Bett und schreibt (ausgedacht): „Wie war es kurz vor dem Staffellauf?“ Deine
+          Notizen: *Bus um acht · Bahn riecht warm nach Gummi · Lautsprecher knackt und ruft unsere Klasse · Staffelholz glatt,
+          klebt in der Hand · Anmeldung am Zelt · Knie weich · Zuschauer klatschen im Takt · mittags Käsebrötchen*
 
-          Plane erst: Wer soll das lesen, und welche Stimmung soll er spüren? Sammle dann zu den fünf Sinnen Eindrücke und ordne sie.
-        hint: "Frag bei jedem Sinn: Was nehme ich in diesem Augenblick wahr? Schreib erst danach ganze Sätze."
+          Schildere Milo diesen Augenblick in sechs bis zehn Sätzen.
+        hint: "Frag zuerst: Welche Notizen gehören in die Sekunden vor dem Start? Mit welchem Sinn nimmst du sie wahr?"
         points:
-          - { text: Mindestens drei Sinne kommen vor, source: /schildern/sinne/#einstieg }
-          - { text: Ich verwende treffende Adjektive und Verben, source: /schildern/treffend/#einstieg }
-          - { text: Es gibt ein Bild oder einen Vergleich, source: /schildern/treffend/#vergleich }
-          - { text: Die Zeitform bleibt gleich, kind: form }
+          - text: "Ich bleibe kurz vor dem Start. Bus, Anmeldung und Käsebrötchen lasse ich weg."
+            source: /schildern/schreiben/#einstieg
+          - text: "Ich spreche mindestens drei Sinne an, etwa mit dem Geruch der Bahn, dem knackenden Lautsprecher und dem klebrigen Staffelholz."
+            source: /schildern/sinne/#einstieg
+          - text: "Die Aufregung sieht oder spürt man, etwa an den weichen Knien. Ich schreibe nicht nur „Ich war aufgeregt“."
+            source: /schildern/bericht-oder-schilderung/#einstieg
+          - text: "Ein Vergleich mit „wie“ passt zur Anspannung."
+            source: /schildern/treffend/#vergleich
+          - text: Alle Sätze stehen in derselben Zeitform.
+            kind: form
         solution: |
-          Hinter dem Vorhang ist es dunkel und warm. Ich rieche Staub und das alte Holz der Bretter. Durch einen Spalt fällt ein schmaler Streifen Licht, er liegt wie ein gelbes Band auf meinen Schuhen. Im Saal raunt und hustet es, ein Stuhl schabt über den Boden. Mein Mund ist trocken und schmeckt nach Pfefferminz. Meine Finger kneten den Saum der Weste, bis er feucht ist. Gleich wird es still.
-
-          Hier sind mehrere Sinne dabei (sehen, hören, riechen, schmecken, fühlen), „raunt“ und „schabt“ sind treffend, der Vergleich ist das gelbe Band, und alles steht im Präsens. Dein Text darf ganz anders sein.
+          Die Bahn riecht warm nach Gummi. Der Lautsprecher knackt, dann dröhnt der Name unserer Klasse über den Platz. Hinter mir klatschen die Zuschauer im Takt, immer schneller. Meine Finger kleben am glatten Staffelholz. Die Knie sind weich wie Pudding. Ich starre auf die weiße Linie und höre nur noch mein eigenes Atmen.
